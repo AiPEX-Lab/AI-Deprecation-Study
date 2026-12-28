@@ -1,0 +1,1001 @@
+Paper_Row,File,name,family,error_type,original_word,changed_word,position,outside_the_rule,recovered
+17716,iclr_2025/7873_DistRL-An-Asynchronous-Distributed-Reinforcement-Learning-Framework-for-On-Device-Control-Agent,gpt-4v,gpt,deletion,GPT,PT,0,first letter,0
+13068,iclr_2024/ICLR2024_poster,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+15720,iclr_2025/13187_Agent-Oriented-Planning-in-Multi-Agent-Systems,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+17792,iclr_2025/8256_X-ALMA-Plug-Play-Modules-and-Adaptive-Rejection-for-Quality-Translation-at-Scale,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+13054,iclr_2024/ICLR2024_poster,gpt-4,gpt,insertion,GPT,GPFT,2,three letter non transposition,0
+39438,neurips_2025/20064_Can-Large-Language-Models-Master-Complex-Card-Games,gpt-4o,gpt,insertion,GPT,GPTN,3,three letter non transposition,0
+42199,neurips_2025/9026_Bisecle-Binding-and-Separation-in-Continual-Learning-for-Video-Language-Understanding,gpt-4o-mini,gpt,insertion,GPT,GKPT,1,three letter non transposition,0
+17593,iclr_2025/7537_XLand-100B-A-Large-Scale-Multi-Task-Dataset-for-In-Context-Reinforcement-Learning,gpt-3,gpt,deletion,GPT,PT,0,first letter,0
+39170,neurips_2025/18194_4KAgent-Agentic-Any-Image-to-4K-Super-Resolution,gpt-4o,gpt,substitution,GPT,YPT,0,first letter,0
+38367,neurips_2025/15073_PeRL-Permutation-Enhanced-Reinforcement-Learning-for-Interleaved-Vision-Language-Reasoning,gpt-4o,gpt,insertion,GPT,GPYT,2,three letter non transposition,0
+39738,neurips_2025/21403_Mitigating-Hallucination-in-VideoLLMs-via-Temporal-Aware-Activation-Engineering,gpt-4o,gpt,substitution,GPT,GCT,1,three letter non transposition,0
+11951,iclr_2023/ICLR_2023_jlAjNL8z5cs,gpt-3,gpt,insertion,GPT,GPTR,3,three letter non transposition,0
+21722,icml_2024/ICML_2024_Case,gpt-3.5-turbo,gpt,insertion,GPT,GPTT,2,three letter non transposition,0
+26256,icml_2025/6191_On-Zero-Initialized-Attention-Optimal-Prompt-and-Gating-Factor-Estimation,gpt-3.5,gpt,insertion,GPT,VGPT,0,first letter,0
+5709,aaai_2024/AAAI_2024_29890,gpt-3,gpt,deletion,GPT,PT,0,first letter,0
+12733,iclr_2024/ICLR2024_poster,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+40161,neurips_2025/23514_Training-a-Scientific-Reasoning-Model-for-Chemistry,gemini-2.5-pro,gemini,substitution,Gemini,Gemqni,3,,1
+7169,aaai_2025/AAAI_2025_32725,gpt-3,gpt,insertion,GPT,TGPT,0,first letter,0
+12909,iclr_2024/ICLR2024_poster,gpt-3.5-turbo,turbo,insertion,turbo,tgurbo,1,,1
+18071,iclr_2025/9564_GeoILP-A-Synthetic-Dataset-to-Guide-Large-Scale-Rule-Induction,gpt-4,gpt,transposition,GPT,GTP,1,,1
+24805,icml_2025/12855_Benign-Samples-Matter-Fine-tuning-On-Outlier-Benign-Samples-Severely-Breaks-Safety,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+5675,aaai_2024/AAAI_2024_29856,gpt-4,gpt,insertion,GPT,GPKT,2,three letter non transposition,0
+21436,icml_2024/ICML_2024_A,gpt-3.5-turbo,turbo,deletion,Turbo,Turo,3,,1
+10770,iclr_2022/ICLR_2022_yfe1VMYAXa4,gpt-3,gpt,deletion,GPT,GT,1,three letter non transposition,0
+39982,neurips_2025/22711_Utility-Engineering-Analyzing-and-Controlling-Emergent-Value-Systems-in-AIs,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+22201,icml_2024/ICML_2024_Flora,gpt-3,gpt,transposition,GPT,GTP,1,,1
+21775,icml_2024/ICML_2024_Covert,gpt-3.5-turbo,turbo,substitution,Turbo,Turbf,4,,1
+16020,iclr_2025/2006_LongVILA-Scaling-Long-Context-Visual-Language-Models-for-Long-Videos,gpt-4v,gpt,insertion,GPT,NGPT,0,first letter,0
+36311,neurips_2024/NeurIPS_2024_d0aafec03d59db29a92fa683bd783374,gpt-4,gpt,substitution,GPT,GPM,2,three letter non transposition,0
+22048,icml_2024/ICML_2024_Efficient,gemini-pro,gemini,insertion,Gemini,yGemini,0,first letter,0
+42296,neurips_2025/9763_RL-Tango-Reinforcing-Generator-and-Verifier-Together-for-Language-Reasoning,gpt-4o,gpt,substitution,GPT,RPT,0,first letter,0
+25308,icml_2025/15721_STAMP-Your-Content-Proving-Dataset-Membership-via-Watermarked-Rephrasings,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+6315,aaai_2024/AAAI_2024_30258,gpt-3,gpt,substitution,GPT,WPT,0,first letter,0
+39851,neurips_2025/22290_Evaluating-LLM-contaminated-Crowdsourcing-Data-Without-Ground-Truth,gpt-4,gpt,insertion,GPT,GPPT,2,three letter non transposition,0
+7902,aaai_2025/AAAI_2025_33558,gpt-3.5-turbo,turbo,deletion,turbo,tubo,2,,1
+9406,aaai_2025/AAAI_2025_34963,gpt-4,gpt,substitution,GPT,GPY,2,three letter non transposition,0
+41854,neurips_2025/7777_Sampling-Efficient-Test-Time-Scaling-Self-Estimating-the-Best-of-N-Sampling-in-Early-Decoding,gpt-4-turbo,turbo,substitution,Turbo,Turho,3,,1
+6252,aaai_2024/AAAI_2024_30185,gpt-4,gpt,insertion,GPT,GPTG,3,three letter non transposition,0
+14817,iclr_2025/10021_AgentSquare-Automatic-LLM-Agent-Search-in-Modular-Design-Space,gpt-3.5,gpt,transposition,GPT,GTP,1,,1
+9043,aaai_2025/AAAI_2025_34599,gpt-4,gpt,transposition,GPT,GTP,1,,1
+25354,icml_2025/16211_BaxBench-Can-LLMs-Generate-Correct-and-Secure-Backends,claude-3-5-sonnet,claude,substitution,CLAUDE,CLZUDE,2,,1
+27438,neurips_2022/NeurIPS_2022_1be5bc25d50895ee656b8c2d9eb89d6a,gpt-3,gpt,deletion,GPT,PT,0,first letter,0
+26765,icml_2025/7937_Overcoming-Multi-step-Complexity-in-Multimodal-Theory-of-Mind-Reasoning-A-Scalable-Bayesian-Planner,gpt-4v,gpt,transposition,GPT,PGT,0,first letter,0
+14721,iclr_2025/0756_Jailbreaking-as-a-Reward-Misspecification-Problem,gpt-3.5-turbo,turbo,transposition,turbo,trubo,1,,1
+15061,iclr_2025/10777_Combining-Induction-and-Transduction-for-Abstract-Reasoning,gpt-4o-mini,gpt,deletion,GPT,GT,1,three letter non transposition,0
+18061,iclr_2025/9033_Controllable-Generation-via-Locally-Constrained-Resampling,gpt-4o-mini,gpt,transposition,GPT,PGT,0,first letter,0
+9233,aaai_2025/AAAI_2025_34800,gpt-3.5-turbo,turbo,transposition,Turbo,Trubo,1,,1
+39250,neurips_2025/19073_Agentic-Plan-Caching-Test-Time-Memory-for-Fast-and-Cost-Efficient-LLM-Agents,claude-3-5-sonnet-20240620,sonnet,substitution,sonnet,sobnet,2,,1
+15860,iclr_2025/13785_Be-More-Diverse-than-the-Most-Diverse-Optimal-Mixtures-of-Generative-Models-via-Mixture-UCB-Bandit-Algorithms,gpt-4o,gpt,insertion,GPT,GTPT,1,three letter non transposition,0
+17282,iclr_2025/6959_The-Rise-and-Down-of-Babel-Tower-Investigating-the-Evolution-Process-of-Multilingual-Code-Large-Language-Model,gpt-4o,gpt,substitution,GPT,NPT,0,first letter,0
+34186,neurips_2024/NeurIPS_2024_401ece9f5d1cfa8600c22049ef43930e,gpt-4,gpt,transposition,gpt,pgt,0,first letter,0
+40014,neurips_2025/22332_DynamicRAG-Leveraging-Outputs-of-Large-Language-Model-as-Feedback-for-Dynamic-Reranking-in-Retrieval-Augmented-Generatio,gpt-4,gpt,substitution,GPT,GPA,2,three letter non transposition,0
+35408,neurips_2024/NeurIPS_2024_94d13c2401fe119e57ba325b6fe526e0,gpt-4,gpt,substitution,GPT,GQT,1,three letter non transposition,0
+6028,aaai_2024/AAAI_2024_29990,gpt-3.5-turbo,gpt,deletion,GPT,PT,0,first letter,0
+14610,iclr_2025/0417_Dynamic-Low-Rank-Sparse-Adaptation-for-Large-Language-Models,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+35406,neurips_2024/NeurIPS_2024_94bbcb744bbada8808fda05b9d9290d6,gpt-4,gpt,substitution,GPT,HPT,0,first letter,0
+42383,neurips_2025/9573_Weaver-Shrinking-the-Generation-Verification-Gap-by-Scaling-Compute-for-Verification,claude-3-5-haiku,haiku,deletion,Haiku,Haku,2,,1
+31681,neurips_2023/NeurIPS_2023_8fd1a81c882cd45f64958da6284f4a3f,gpt-3.5-turbo,turbo,substitution,turbo,turzo,3,,1
+23447,icml_2024/ICML_2024_Scaling,gpt-3,gpt,insertion,GPT,GPTV,3,three letter non transposition,0
+38633,neurips_2025/16523_Promptable-3-D-Object-Localization-with-Latent-Diffusion-Models,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+36538,neurips_2024/NeurIPS_2024_dc06d4d2792265fb5454a6092bfd5c6a,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+4528,aaai_2024/AAAI_2024_28715,gpt-3.5,gpt,deletion,GPT,GT,1,three letter non transposition,0
+33844,neurips_2024/NeurIPS_2024_30732ddb12d9faf7180f5d0e8b5b5da7,gpt-4,gpt,insertion,GPT,DGPT,0,first letter,0
+39233,neurips_2025/18682_WeatherPrompt-Multi-modality-Representation-Learning-for-All-Weather-Drone-Visual-Geo-Localization,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+26814,icml_2025/7152_MapEval-A-Map-Based-Evaluation-of-Geo-Spatial-Reasoning-in-Foundation-Models,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+14481,iclr_2024/ICLR2024_spotlight,claude-2,claude,deletion,Claude,Claud,5,,1
+21528,icml_2024/ICML_2024_BBox,gpt-3.5-turbo,turbo,transposition,turbo,turob,3,,1
+38760,neurips_2025/1659_G-Memory-Tracing-Hierarchical-Memory-for-Multi-Agent-Systems,gpt-4o-mini,gpt,substitution,gpt,npt,0,first letter,0
+22335,icml_2024/ICML_2024_How,gpt-4-turbo,gpt,insertion,GPT,GQPT,1,three letter non transposition,0
+18156,iclr_2025/9424_Neuron-based-Personality-Trait-Induction-in-Large-Language-Models,gpt-4o-2024-08-06,gpt,transposition,gpt,pgt,0,first letter,0
+39810,neurips_2025/21867_Improving-Generalization-of-Neural-Combinatorial-Optimization-for-Vehicle-Routing-Problems-via-Test-Time-Projection-Lear,gpt-4o-mini,gpt,deletion,GPT,PT,0,first letter,0
+16916,iclr_2025/4907_Can-a-Large-Language-Model-be-a-Gaslighter,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+16161,iclr_2025/2888_Self-Introspective-Decoding-Alleviating-Hallucinations-for-Large-Vision-Language-Models,gpt-4,gpt,transposition,GPT,GTP,1,,1
+41055,neurips_2025/28165_AceSearcher-Bootstrapping-Reasoning-and-Search-for-LLMs-via-Reinforced-Self-Play,gpt-4.1,gpt,deletion,GPT,GT,1,three letter non transposition,0
+37891,neurips_2025/13002_From-Bytes-to-Ideas-Language-Modeling-with-Autoregressive-U-Nets,gpt-4o,gpt,insertion,GPT,GTPT,1,three letter non transposition,0
+22974,icml_2024/ICML_2024_Position,gpt-4,gpt,substitution,GPT,GBT,1,three letter non transposition,0
+42028,neurips_2025/8022_Gaze-VLM-Bridging-Gaze-and-VLMs-through-Attention-Regularization-for-Egocentric-Understanding,gpt-4v,gpt,deletion,GPT,GP,2,three letter non transposition,0
+40796,neurips_2025/27527_Noise-Injection-Reveals-Hidden-Capabilities-of-Sandbagging-Language-Models,claude-3-5-sonnet,claude,transposition,Claude,lCaude,0,first letter,0
+34490,neurips_2024/NeurIPS_2024_54024fca0cef9911be36319e622cde38,gpt-4,gpt,substitution,GPT,GUT,1,three letter non transposition,0
+17828,iclr_2025/8390_HQ-Edit-A-High-Quality-Dataset-for-Instruction-based-Image-Editing,gpt-4,gpt,insertion,GPT,GZPT,1,three letter non transposition,0
+21761,icml_2024/ICML_2024_DFA,gpt-4,gpt,transposition,GPT,GTP,1,,1
+5067,aaai_2024/AAAI_2024_29269,gpt-3,gpt,insertion,GPT,PGPT,0,first letter,0
+40762,neurips_2025/26975_LogicTree-Improving-Complex-Reasoning-of-LLMs-via-Instantiated-Multi-step-Synthetic-Logical-Data,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+8047,aaai_2025/AAAI_2025_33673,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+27190,icml_2025/9398_NoLiMa-Long-Context-Evaluation-Beyond-Literal-Matching,gpt-4o,gpt,substitution,GPT,GWT,1,three letter non transposition,0
+34802,neurips_2024/NeurIPS_2024_707a2d58641b2192203b4bf4c532cfe1,gpt-3,gpt,substitution,GPT,GPF,2,three letter non transposition,0
+25644,icml_2025/2660_Idiosyncrasies-in-Large-Language-Models,claude-3-5-sonnet,claude,insertion,Claude,Clauwde,4,,1
+8875,aaai_2025/AAAI_2025_34521,gpt-4,gpt,insertion,GPT,GPTB,3,three letter non transposition,0
+17185,iclr_2025/6033_Justice-or-Prejudice-Quantifying-Biases-in-LLM-as-a-Judge,gpt-4-turbo,gpt,substitution,GPT,GYT,1,three letter non transposition,0
+13628,iclr_2024/ICLR2024_poster,gpt-4,gpt,insertion,GPT,RGPT,0,first letter,0
+13588,iclr_2024/ICLR2024_poster,gpt-3,gpt,transposition,GPT,GTP,1,,1
+34626,neurips_2024/NeurIPS_2024_617ffb01ea5b57769b0d63d5e9fefd3f,gpt-4-turbo,turbo,substitution,Turbo,Furbo,0,first letter,0
+38568,neurips_2025/16277_FastLongSpeech-Enhancing-Large-Speech-Language-Models-for-Efficient-Long-Speech-Processing,gpt-4o,gpt,insertion,GPT,GCPT,1,three letter non transposition,0
+16840,iclr_2025/4592_Text2PDE-Latent-Diffusion-Models-for-Accessible-Physics-Simulation,claude-3-5-sonnet,sonnet,transposition,Sonnet,Sonnte,4,,1
+15142,iclr_2025/1099_HaDeMiF-Hallucination-Detection-and-Mitigation-in-Large-Language-Models,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+16199,iclr_2025/2852_Benchmarking-Agentic-Workflow-Generation,gpt-4,gpt,substitution,GPT,RPT,0,first letter,0
+18003,iclr_2025/9232_Which-Tasks-Should-Be-Compressed-Together-A-Causal-Discovery-Approach-for-Efficient-Multi-Task-Representation-Compressio,gpt-4,gpt,substitution,GPT,ZPT,0,first letter,0
+21460,icml_2024/ICML_2024_A,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+36682,neurips_2024/NeurIPS_2024_e46fc33e80e9fa2febcdb058fba4beca,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+36674,neurips_2024/NeurIPS_2024_ed2dad593d87ca474a636cba610a29d3,gpt-4v,gpt,deletion,GPT,GP,2,three letter non transposition,0
+37292,neurips_2025/0072_RoboRefer-Towards-Spatial-Referring-with-Reasoning-in-Vision-Language-Models-for-Robotics,gemini-2.5-pro,gemini,deletion,Gemini,Geini,2,,1
+10098,iclr_2022/ICLR_2022_Q42f0dfjECO,gpt-3,gpt,deletion,GPT,PT,0,first letter,0
+28390,neurips_2022/NeurIPS_2022_6e4df3406bcf04443ea26d5695454355,gpt-3,gpt,insertion,GPT,GPFT,2,three letter non transposition,0
+30054,neurips_2023/NeurIPS_2023_1456560769bbc38e4f8c5055048ea712,gpt-4,gpt,substitution,GPT,GPM,2,three letter non transposition,0
+25333,icml_2025/16287_ShieldAgent-Shielding-Agents-via-Verifiable-Safety-Policy-Reasoning,gpt-4o,gpt,substitution,GPT,GPM,2,three letter non transposition,0
+14522,iclr_2024/ICLR2024_spotlight,gpt-3.5,gpt,insertion,GPT,GPOT,2,three letter non transposition,0
+24767,icml_2025/13113_RULEBREAKERS-Challenging-LLMs-at-the-Crossroads-between-Formal-Logic-and-Human-like-Reasoning,gpt-3.5-turbo,gpt,deletion,gpt,pt,0,first letter,0
+21075,icml_2023/ICML_2023_TRAK,gpt-3,gpt,substitution,GPT,TPT,0,first letter,0
+7336,aaai_2025/AAAI_2025_32902,gpt-3.5,gpt,deletion,GPT,GT,1,three letter non transposition,0
+27825,neurips_2022/NeurIPS_2022_3c44405d619a6920384a45bce876b41e,gpt-3,gpt,transposition,GPT,GTP,1,,1
+14613,iclr_2025/0255_Latent-Space-Chain-of-Embedding-Enables-Output-free-LLM-Self-Evaluation,gpt-4,gpt,substitution,GPT,GZT,1,three letter non transposition,0
+12158,iclr_2023/ICLR_2023_sckjveqlCZ,gpt-3,gpt,transposition,GPT,GTP,1,,1
+27391,neurips_2022/NeurIPS_2022_15cc8e4a46565dab0c1a1220884bd503,gpt-3,gpt,insertion,GPT,GPTF,3,three letter non transposition,0
+24090,icml_2025/10045_CASE-Bench-Context-Aware-SafEty-Benchmark-for-Large-Language-Models,gpt-4o,gpt,transposition,GPT,PGT,0,first letter,0
+41255,neurips_2025/4155_RelationAdapter-Learning-and-Transferring-Visual-Relation-with-Diffusion-Transformers,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+13262,iclr_2024/ICLR2024_poster,text-davinci-003,davinci,substitution,davinci,djvinci,1,,1
+30232,neurips_2023/NeurIPS_2023_1eeacdf8770e6dd5164cdeec8bcfa8cc,gpt-3,gpt,insertion,GPT,GTPT,1,three letter non transposition,0
+42328,neurips_2025/9646_Adaptive-Preference-Arithmetic-A-Personalized-Agent-with-Adaptive-Preference-Arithmetic-for-Dynamic-Preference-Modeling,gpt-4o,gpt,substitution,GPT,GPN,2,three letter non transposition,0
+23456,icml_2024/ICML_2024_Self,gpt-3.5-turbo-0613,gpt,transposition,GPT,GTP,1,,1
+25154,icml_2025/14733_On-Exact-Bit-level-Reversible-Transformers-Without-Changing-Architecture,gpt-4,gpt,insertion,GPT,GTPT,1,three letter non transposition,0
+14569,iclr_2025/0135_An-Evolved-Universal-Transformer-Memory,gpt-4,gpt,insertion,GPT,JGPT,0,first letter,0
+40163,neurips_2025/23528_Scalable-In-context-Ranking-with-Generative-Models,gemini-2.0-flash,gemini,transposition,Gemini,eGmini,0,first letter,0
+12665,iclr_2024/ICLR2024_poster,gpt-4,gpt,insertion,GPT,GPJT,2,three letter non transposition,0
+33339,neurips_2024/NeurIPS_2024_122ea6470232ee5e79a2649243348005,gpt-4,gpt,insertion,GPT,GPTQ,3,three letter non transposition,0
+33139,neurips_2024/NeurIPS_2024_0356216f73660e15670510f5e42b5fa6,gpt-4,gpt,insertion,GPT,GPPT,1,three letter non transposition,0
+16479,iclr_2025/3309_OmniEdit-Building-Image-Editing-Generalist-Models-Through-Specialist-Supervision,gpt-4o,gpt,insertion,GPT,GGPT,0,first letter,0
+6799,aaai_2025/AAAI_2025_32365,gpt-3.5,gpt,insertion,GPT,GLPT,1,three letter non transposition,0
+19453,icml_2022/ICML_2022_Unified,gpt-3,gpt,deletion,GPT,PT,0,first letter,0
+36943,neurips_2024/NeurIPS_2024_f5198bc255e1d5f959edd6d1d1a86fab,gpt-4-turbo,turbo,transposition,Turbo,Tubro,2,,1
+5614,aaai_2024/AAAI_2024_29823,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+14112,iclr_2024/ICLR2024_poster,gpt-4,gpt,transposition,GPT,GTP,1,,1
+42324,neurips_2025/9901_RUAGO-Effective-and-Practical-Retain-Free-Unlearning-via-Adversarial-Attack-and-OOD-Generator,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+25393,icml_2025/16368_Towards-Practical-Defect-Focused-Automated-Code-Review,gpt-4,gpt,transposition,GPT,GTP,1,,1
+14376,iclr_2024/ICLR2024_spotlight,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+17708,iclr_2025/8169_Can-We-Talk-Models-Into-Seeing-the-World-Differently,gpt-4v,gpt,insertion,GPT,GFPT,1,three letter non transposition,0
+41279,neurips_2025/4219_Learning-Spatial-Aware-Manipulation-Ordering,gpt-4o,gpt,deletion,GPT,GT,1,three letter non transposition,0
+38231,neurips_2025/14318_A-Unified-Reasoning-Framework-for-Holistic-Zero-Shot-Video-Anomaly-Analysis,gpt-4.1,gpt,deletion,GPT,GP,2,three letter non transposition,0
+25741,icml_2025/3589_Revealing-Weaknesses-in-Text-Watermarking-Through-Self-Information-Rewrite-Attacks,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+33232,neurips_2024/NeurIPS_2024_074f42212be2c8ee651db00f17965ec4,gemini-pro,gemini,substitution,Gemini,Nemini,0,first letter,0
+12899,iclr_2024/ICLR2024_poster,gpt-4,gpt,insertion,GPT,GPTH,3,three letter non transposition,0
+6662,aaai_2025/AAAI_2025_32168,gpt-3.5,gpt,insertion,GPT,GPHT,2,three letter non transposition,0
+13931,iclr_2024/ICLR2024_poster,gpt-3,gpt,transposition,GPT,GTP,1,,1
+40582,neurips_2025/26009_Multimodal-Tabular-Reasoning-with-Privileged-Structured-Information,gemini-2.5-pro,gemini,substitution,Gemini,Demini,0,first letter,0
+12729,iclr_2024/ICLR2024_poster,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+18143,iclr_2025/9152_MMDT-Decoding-the-Trustworthiness-and-Safety-of-Multimodal-Foundation-Models,gpt-4o,gpt,insertion,GPT,GPTJ,3,three letter non transposition,0
+34092,neurips_2024/NeurIPS_2024_468c9ec4215e05b6488ac307d377662e,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+26152,icml_2025/5102_FactTest-Factuality-Testing-in-Large-Language-Models-with-Finite-Sample-and-Distribution-Free-Guarantees,claude-3-5-sonnet,sonnet,insertion,Sonnet,Sodnnet,2,,1
+31135,neurips_2023/NeurIPS_2023_5d570ed1708bbe19cb60f7a7aff60575,gpt-4,gpt,insertion,GPT,DGPT,0,first letter,0
+15294,iclr_2025/11935_Turning-Up-the-Heat-Min-p-Sampling-for-Creative-and-Coherent-LLM-Outputs,gpt-4.5,gpt,deletion,GPT,GP,2,three letter non transposition,0
+21457,icml_2024/ICML_2024_A,gpt-3,gpt,substitution,GPT,KPT,0,first letter,0
+37349,neurips_2025/0979_GRAVER-Generative-Graph-Vocabularies-for-Robust-Graph-Foundation-Models-Fine-tuning,gpt-4,gpt,insertion,GPT,KGPT,0,first letter,0
+25713,icml_2025/3803_Reward-Translation-via-Reward-Machine-in-Semi-Alignable-MDPs,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+41505,neurips_2025/5467_Vision-centric-Token-Compression-in-Large-Language-Model,gpt-3,gpt,insertion,GPT,HGPT,0,first letter,0
+25905,icml_2025/2942_Unifying-2D-and-3D-Vision-Language-Understanding,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+24970,icml_2025/1396_Probing-Visual-Language-Priors-in-VLMs,gpt-4o,gpt,deletion,GPT,GT,1,three letter non transposition,0
+25654,icml_2025/2414_MAS-GPT-Training-LLMs-to-Build-LLM-based-Multi-Agent-Systems,gpt-4o-mini-2024-07-18,gpt,deletion,GPT,GT,1,three letter non transposition,0
+40408,neurips_2025/25361_Collaborative-Reasoner-Self-Improving-Social-Agents-with-Synthetic-Conversations,claude-3-7-sonnet,claude,insertion,Claude,Clauvde,4,,1
+7158,aaai_2025/AAAI_2025_32734,gpt-4,gpt,transposition,GPT,GTP,1,,1
+16495,iclr_2025/4038_TIS-DPO-Token-level-Importance-Sampling-for-Direct-Preference-Optimization-With-Estimated-Weights,gpt-4,gpt,insertion,GPT,WGPT,0,first letter,0
+15933,iclr_2025/13982_SimulPL-Aligning-Human-Preferences-in-Simultaneous-Machine-Translation,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+38558,neurips_2025/1573_Rare-Text-Semantics-Were-Always-There-in-Your-Diffusion-Transformer,gpt-4o,gpt,insertion,GPT,GUPT,1,three letter non transposition,0
+16884,iclr_2025/5480_Chain-of-Action-Faithful-and-Multimodal-Question-Answering-through-Large-Language-Models,gpt-4,gpt,insertion,GPT,GJPT,1,three letter non transposition,0
+38972,neurips_2025/17847_Eliciting-Reasoning-in-Language-Models-with-Cognitive-Tools,gpt-4.1,gpt,substitution,GPT,GPZ,2,three letter non transposition,0
+17735,iclr_2025/8059_MetaOOD-Automatic-Selection-of-OOD-Detection-Models,gpt-4o-mini,gpt,transposition,GPT,GTP,1,,1
+11450,iclr_2023/ICLR_2023_SMa9EAovKMC,code-davinci-002,davinci,transposition,davinci,davinic,5,,1
+38087,neurips_2025/13654_Generate-but-Verify-Reducing-Hallucination-in-Vision-Language-Models-with-Retrospective-Resampling,gemini-1.5-pro,gemini,deletion,Gemini,Gemii,4,,1
+34484,neurips_2024/NeurIPS_2024_5367f6d58cc98dc929e1b27fcaf2b0a6,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+25734,icml_2025/3776_Learning-Strategic-Language-Agents-in-the-Werewolf-Game-with-Iterative-Latent-Space-Policy-Optimization,gpt-3.5,gpt,transposition,gpt,gtp,1,,1
+16341,iclr_2025/3239_Beyond-Model-Collapse-Scaling-Up-with-Synthesized-Data-Requires-Verification,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+8611,aaai_2025/AAAI_2025_34157,gpt-4-turbo,gpt,substitution,GPT,GPI,2,three letter non transposition,0
+35618,neurips_2024/NeurIPS_2024_9f2b171fd3f4ca8dd71d1998f65c356a,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+23761,icml_2024/ICML_2024_Unified,gpt-3.5,gpt,insertion,GPT,GAPT,1,three letter non transposition,0
+12241,iclr_2023/ICLR_2023_udNhDCr2KQe,gpt-3,gpt,substitution,GPT,GST,1,three letter non transposition,0
+6614,aaai_2025/AAAI_2025_32140,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+16838,iclr_2025/4589_Unleashing-the-Potential-of-Vision-Language-Pre-Training-for-3D-Zero-Shot-Lesion-Segmentation-via-Mask-Attribute-Alignme,gpt-4,gpt,insertion,GPT,GPTO,3,three letter non transposition,0
+15258,iclr_2025/11678_ForecastBench-A-Dynamic-Benchmark-of-AI-Forecasting-Capabilities,gemini-1.5-pro,gemini,substitution,Gemini,Xemini,0,first letter,0
+27227,icml_2025/9895_The-Missing-Alignment-Link-of-In-context-Learning-on-Sequences,claude-3-7-sonnet,sonnet,insertion,Sonnet,wSonnet,0,first letter,0
+36870,neurips_2024/NeurIPS_2024_e06f8704aca42f1ed8619165892e1195,gpt-3.5-turbo-0125,turbo,insertion,turbo,turbom,5,,1
+5242,aaai_2024/AAAI_2024_29475,gpt-3,gpt,insertion,GPT,GPTK,3,three letter non transposition,0
+16588,iclr_2025/4441_Beyond-Autoregression-Discrete-Diffusion-for-Complex-Reasoning-and-Planning,gpt-4,gpt,transposition,GPT,GTP,1,,1
+38927,neurips_2025/17606_Theoretically-Grounded-Framework-for-LLM-Watermarking-A-Distribution-Adaptive-Approach,gpt-3,gpt,transposition,GPT,GTP,1,,1
+33221,neurips_2024/NeurIPS_2024_06a52a54c8ee03cd86771136bc91eb1f,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+938,aaai_2022/AAAI_2022_20512,gpt-3,gpt,insertion,GPT,GOPT,1,three letter non transposition,0
+15096,iclr_2025/11135_DEPT-Decoupled-Embeddings-for-Pre-training-Language-Models,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+17979,iclr_2025/8877_Is-Your-Multimodal-Language-Model-Oversensitive-to-Safe-Queries,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+41868,neurips_2025/7645_CAD-Coder-Text-to-CAD-Generation-with-Chain-of-Thought-and-Geometric-Reward,claude-3-7-sonnet,sonnet,transposition,sonnet,osnnet,0,first letter,0
+23574,icml_2024/ICML_2024_Stay,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+37308,neurips_2025/10067_ShapeLLM-Omni-A-Native-Multimodal-LLM-for-3D-Generation-and-Understanding,gpt-4o,gpt,substitution,GPT,GET,1,three letter non transposition,0
+33464,neurips_2024/NeurIPS_2024_171291d8fed723c6dfc76330aa827ff8,gpt-3.5-turbo,gpt,insertion,GPT,GPNT,2,three letter non transposition,0
+15402,iclr_2025/12379_Reducing-Hallucinations-in-Large-Vision-Language-Models-via-Latent-Space-Steering,gpt-4,gpt,substitution,GPT,GAT,1,three letter non transposition,0
+17224,iclr_2025/6222_Everything-is-Editable-Extend-Knowledge-Editing-to-Unstructured-Data-in-Large-Language-Models,gpt-3.5-turbo,turbo,substitution,turbo,kurbo,0,first letter,0
+17233,iclr_2025/6595_Collaborative-Discrete-Continuous-Black-Box-Prompt-Learning-for-Language-Models,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+38793,neurips_2025/16922_Omni-DNA-A-Genomic-Model-Supporting-Sequence-Understanding-Long-context-and-Textual-Annotation,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+23598,icml_2024/ICML_2024_Successor,gpt-3,gpt,substitution,GPT,GPX,2,three letter non transposition,0
+12797,iclr_2024/ICLR2024_poster,gpt-4,gpt,insertion,GPT,GPAT,2,three letter non transposition,0
+39826,neurips_2025/21892_Matching-Markets-Meet-LLMs-Algorithmic-Reasoning-with-Ranked-Preferences,gemini-2.0-flash,gemini,transposition,Gemini,Geimni,2,,1
+26440,icml_2025/6787_On-Understanding-Attention-Based-In-Context-Learning-for-Categorical-Data,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+13105,iclr_2024/ICLR2024_poster,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+40778,neurips_2025/27069_A-Semantic-Parsing-Framework-for-End-to-End-Time-Normalization,claude-3,claude,insertion,Claude,Clauode,4,,1
+38606,neurips_2025/15912_Advancing-Expert-Specialization-for-Better-MoE,gpt-4o,gpt,deletion,GPT,PT,0,first letter,0
+34770,neurips_2024/NeurIPS_2024_6ba9e7ddd48e6db2dcaa7ec3806714b3,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+17656,iclr_2025/7755_Generative-Monoculture-in-Large-Language-Models,claude-3-sonnet,sonnet,deletion,Sonnet,Sonnt,4,,1
+37993,neurips_2025/13249_Analog-Foundation-Models,gpt-4,gpt,insertion,GPT,GPTX,3,three letter non transposition,0
+26280,icml_2025/6282_GeoPixel-Pixel-Grounding-Large-Multimodal-Model-in-Remote-Sensing,gpt-4o,gpt,substitution,GPT,GZT,1,three letter non transposition,0
+12865,iclr_2024/ICLR2024_poster,gpt-3,gpt,deletion,GPT,PT,0,first letter,0
+12316,iclr_2024/ICLR2024_poster,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+21331,icml_2023/ICML_2023_mPLUG,gpt-3,gpt,substitution,GPT,TPT,0,first letter,0
+24976,icml_2025/13525_GSM-infty-How-Do-your-LLMs-Behave-over-Infinitely-Increasing-Reasoning-Complexity-and-Context-Length,gpt-4o,gpt,substitution,GPT,GPW,2,three letter non transposition,0
+5599,aaai_2024/AAAI_2024_29808,gpt-3,gpt,deletion,GPT,GT,1,three letter non transposition,0
+3280,aaai_2023/AAAI_2023_26572,gpt-3,gpt,insertion,GPT,YGPT,0,first letter,0
+24700,icml_2025/12726_Tuning-LLM-Judge-Design-Decisions-for-1-1000-of-the-Cost,claude-opus,claude,deletion,Claude,laude,0,first letter,0
+11642,iclr_2023/ICLR_2023_YgC62m4CY3r,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+41002,neurips_2025/29012_From-Euler-to-AI-Unifying-Formulas-for-Mathematical-Constants,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+17971,iclr_2025/8842_ReGenesis-LLMs-can-Grow-into-Reasoning-Generalists-via-Self-Improvement,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+15018,iclr_2025/10524_Bridging-Context-Gaps-Leveraging-Coreference-Resolution-for-Long-Contextual-Understanding,gpt-4o-mini,gpt,insertion,GPT,GPNT,2,three letter non transposition,0
+18250,iclr_2025/9741_Lightweight-Neural-App-Control,gpt-4,gpt,insertion,GPT,GPTV,3,three letter non transposition,0
+24203,icml_2025/10697_Evaluating-LLMs-Across-Multi-Cognitive-Levels-From-Medical-Knowledge-Mastery-to-Scenario-Based-Problem-Solving,gpt-4o,gpt,deletion,GPT,GT,1,three letter non transposition,0
+11777,iclr_2023/ICLR_2023_hH36JeQZDaO,gpt-3,gpt,transposition,gpt,pgt,0,first letter,0
+38144,neurips_2025/13724_AION-1-Omnimodal-Foundation-Model-for-Astronomical-Sciences,claude-3,claude,deletion,Claude,Caude,1,,1
+8853,aaai_2025/AAAI_2025_34509,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+19395,icml_2022/ICML_2022_The,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+38990,neurips_2025/1764_iFinder-Structured-Zero-Shot-Vision-Based-LLM-Grounding-for-Dash-Cam-Video-Reasoning,gpt-4o-mini,gpt,transposition,GPT,GTP,1,,1
+12632,iclr_2024/ICLR2024_poster,gpt-4,gpt,substitution,GPT,RPT,0,first letter,0
+40612,neurips_2025/2557_Wan-Move-Motion-controllable-Video-Generation-via-Latent-Trajectory-Guidance,gpt-4o,gpt,transposition,GPT,PGT,0,first letter,0
+42269,neurips_2025/9604_LiteReality-Graphic-Ready-3D-Scene-Reconstruction-from-RGB-D-Scans,gpt-4o,gpt,insertion,GPT,GPTN,3,three letter non transposition,0
+39307,neurips_2025/19381_Improving-LLM-General-Preference-Alignment-via-Optimistic-Online-Mirror-Descent,gpt-4-turbo,gpt,insertion,GPT,GPTH,3,three letter non transposition,0
+14731,iclr_2025/0811_Understanding-Long-Videos-with-Multimodal-Language-Models,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+6966,aaai_2025/AAAI_2025_32522,gpt-4v,gpt,transposition,GPT,PGT,0,first letter,0
+15812,iclr_2025/12977_DataMan-Data-Manager-for-Pre-training-Large-Language-Models,gpt-4-0125-preview,gpt,substitution,GPT,GMT,1,three letter non transposition,0
+35679,neurips_2024/NeurIPS_2024_aeae9df8e6bfe7350160bb42965dbd44,gpt-3.5-turbo,gpt,insertion,GPT,GPWT,2,three letter non transposition,0
+38338,neurips_2025/14894_DeepDiver-Adaptive-Web-Search-Intensity-Scaling-via-Reinforcement-Learning,gpt-4o,gpt,substitution,GPT,GVT,1,three letter non transposition,0
+21407,icml_2024/ICML_2024_A,gpt-3,gpt,transposition,GPT,GTP,1,,1
+14359,iclr_2024/ICLR2024_spotlight,gpt-4,gpt,transposition,GPT,GTP,1,,1
+40363,neurips_2025/24561_Bifrost-1-Bridging-Multimodal-LLMs-and-Diffusion-Models-with-Patch-level-CLIP-Latents,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+13724,iclr_2024/ICLR2024_poster,gpt-4,gpt,substitution,gpt,gpg,2,three letter non transposition,0
+9216,aaai_2025/AAAI_2025_34763,gpt-4o,gpt,deletion,gpt,gp,2,three letter non transposition,0
+15234,iclr_2025/11595_TULIP-Token-length-Upgraded-CLIP,gpt-4v,gpt,insertion,GPT,PGPT,0,first letter,0
+10785,iclr_2023/ICLR_2023_4rXMRuoJlai,gpt-3,gpt,insertion,GPT,GEPT,1,three letter non transposition,0
+34780,neurips_2024/NeurIPS_2024_6e4cdfdd909ea4e34bfc85a12774cba0,gpt-4,gpt,insertion,GPT,GUPT,1,three letter non transposition,0
+17045,iclr_2025/5615_A-transfer-learning-framework-for-weak-to-strong-generalization,gpt-3.5-turbo-0125,gpt,substitution,GPT,GPQ,2,three letter non transposition,0
+21760,icml_2024/ICML_2024_Contrastive,gpt-4,gpt,substitution,GPT,HPT,0,first letter,0
+16953,iclr_2025/5140_Building-Math-Agents-with-Multi-Turn-Iterative-Preference-Learning,gpt-4,gpt,transposition,GPT,GTP,1,,1
+5929,aaai_2024/AAAI_2024_30444,gpt-4,gpt,transposition,GPT,GTP,1,,1
+40345,neurips_2025/24501_Flick-Empowering-Federated-Learning-with-Commonsense-Knowledge,gpt-4o,gpt,deletion,gpt,pt,0,first letter,0
+9254,aaai_2025/AAAI_2025_34821,gpt-4o,gpt,substitution,GPT,LPT,0,first letter,0
+35572,neurips_2024/NeurIPS_2024_9a16935bf54c4af233e25d998b7f4a2c,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+9408,aaai_2025/AAAI_2025_34965,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+33786,neurips_2024/NeurIPS_2024_3191170938b6102e5c203b036b7c16dd,gpt-3.5-turbo,turbo,insertion,turbo,turboy,5,,1
+30040,neurips_2023/NeurIPS_2023_123a18dfd821c8b440f42a00a27648d6,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+39151,neurips_2025/18711_Beyond-Expectations-Quantile-Guided-Alignment-for-Risk-Calibrated-Language-Models,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+12304,iclr_2024/ICLR2024_oral,text-davinci-003,davinci,deletion,DAVINCI,DAVINI,5,,1
+38870,neurips_2025/17485_Salient-Concept-Aware-Generative-Data-Augmentation,claude-3-sonnet,claude,substitution,Claude,Claede,3,,1
+7110,aaai_2025/AAAI_2025_32716,gpt-3,gpt,substitution,GPT,TPT,0,first letter,0
+34137,neurips_2024/NeurIPS_2024_40954ac18a457dd5f11145bae6454cdf,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+22975,icml_2024/ICML_2024_Position,gpt-4,gpt,substitution,GPT,GFT,1,three letter non transposition,0
+12476,iclr_2024/ICLR2024_poster,gpt-3,gpt,substitution,GPT,FPT,0,first letter,0
+15855,iclr_2025/13760_Look-Before-You-Leap-Universal-Emergent-Mechanism-for-Retrieval-in-Language-Models,gpt-4,gpt,transposition,GPT,GTP,1,,1
+18083,iclr_2025/8448_Data-adaptive-Differentially-Private-Prompt-Synthesis-for-In-Context-Learning,gpt-4o-mini,gpt,deletion,GPT,GP,2,three letter non transposition,0
+33089,neurips_2024/NeurIPS_2024_01025a4e79355bb37a10ba39605944b5,gpt-4,gpt,insertion,GPT,GPTX,3,three letter non transposition,0
+32548,neurips_2023/NeurIPS_2023_d664de48bf5ad8e8e48c77e175eb0e80,gpt-3,gpt,substitution,GPT,GPM,2,three letter non transposition,0
+41018,neurips_2025/3283_MindJourney-Test-Time-Scaling-with-World-Models-for-Spatial-Reasoning,gpt-4.1,gpt,insertion,GPT,GPKT,2,three letter non transposition,0
+15072,iclr_2025/1085_See-What-You-Are-Told-Visual-Attention-Sink-in-Large-Multimodal-Models,gpt-4,gpt,insertion,GPT,OGPT,0,first letter,0
+36489,neurips_2024/NeurIPS_2024_da5498f88193ff61f0daea1940b819da,gpt-3.5,gpt,transposition,GPT,PGT,0,first letter,0
+34955,neurips_2024/NeurIPS_2024_7cb04f510593c9ba30da398f5e0a7e7b,gpt-3.5,gpt,transposition,GPT,PGT,0,first letter,0
+29361,neurips_2022/NeurIPS_2022_ca3b1f24fc0238edf5ed1ad226b9d655,gpt-3,gpt,transposition,GPT,GTP,1,,1
+26767,icml_2025/7947_How-to-Evaluate-and-Mitigate-IP-Infringement-in-Visual-Generative-AI,gpt-4o,gpt,substitution,GPT,SPT,0,first letter,0
+26087,icml_2025/4863_PaperBench-Evaluating-AIs-Ability-to-Replicate-AI-Research,claude-3-5-sonnet,sonnet,substitution,Sonnet,Qonnet,0,first letter,0
+33721,neurips_2024/NeurIPS_2024_29d319f7c1513c9ecd81d3a6e9632a6e,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+38262,neurips_2025/14647_Storyboard-guided-Alignment-for-Fine-grained-Video-Action-Recognition,gpt-4o,gpt,insertion,GPT,QGPT,0,first letter,0
+37170,neurips_2025/0933_Do-LVLMs-Truly-Understand-Video-Anomalies-Revealing-Hallucination-via-Co-Occurrence-Patterns,gpt-4,gpt,substitution,GPT,JPT,0,first letter,0
+41041,neurips_2025/28488_OpenCUA-Open-Foundations-for-Computer-Use-Agents,claude-sonnet-4,claude,substitution,Claude,Cgaude,1,,1
+17271,iclr_2025/6437_Erasing-Concept-Combination-from-Text-to-Image-Diffusion-Model,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+31904,neurips_2023/NeurIPS_2023_a2cf225ba392627529efef14dc857e22,gpt-4,gpt,transposition,gpt,gtp,1,,1
+17453,iclr_2025/7075_TODO-Enhancing-LLM-Alignment-with-Ternary-Preferences,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+3038,aaai_2023/AAAI_2023_26549,gpt-3,gpt,deletion,GPT,PT,0,first letter,0
+40948,neurips_2025/28077_EvaLearn-Quantifying-the-Learning-Capability-and-Efficiency-of-LLMs-via-Sequential-Problem-Solving,gpt-4o,gpt,substitution,GPT,GPS,2,three letter non transposition,0
+40726,neurips_2025/26941_Towards-Understanding-Safety-Alignment-A-Mechanistic-Perspective-from-Safety-Neurons,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+26864,icml_2025/8003_Reward-Guided-Prompt-Evolving-in-Reinforcement-Learning-for-LLMs,claude-3-opus,opus,deletion,opus,pus,0,first letter,0
+31436,neurips_2023/NeurIPS_2023_8249b30d877c91611fd8c7aa6ac2b5fe,gpt-3,gpt,insertion,GPT,GKPT,1,three letter non transposition,0
+34708,neurips_2024/NeurIPS_2024_6ddc001d07ca4f319af96a3024f6dbd1,gpt-3.5-turbo,gpt,insertion,GPT,GGPT,1,three letter non transposition,0
+7296,aaai_2025/AAAI_2025_32852,gpt-4o,gpt,transposition,GPT,PGT,0,first letter,0
+25195,icml_2025/14809_Graph-World-Model,gpt-4o-mini,gpt,deletion,gpt,gp,2,three letter non transposition,0
+32230,neurips_2023/NeurIPS_2023_b914a8fcea5c176cf1ed75c762ce27fd,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+15852,iclr_2025/13752_LLaVA-Mini-Efficient-Image-and-Video-Large-Multimodal-Models-with-One-Vision-Token,gpt-3.5-turbo,gpt,deletion,gpt,gp,2,three letter non transposition,0
+31330,neurips_2023/NeurIPS_2023_6fcbfb3721c1781728b10c6685cc2f6c,gpt-3,gpt,substitution,GPT,EPT,0,first letter,0
+38560,neurips_2025/15747_VLM-in-a-flash-I-O-Efficient-Sparsification-of-Vision-Language-Model-via-Neuron-Chunking,gpt-4o-mini-2024-07-18,gpt,insertion,gpt,wgpt,0,first letter,0
+30807,neurips_2023/NeurIPS_2023_359ddb9caccb4c54cc915dceeacf4892,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+22842,icml_2024/ICML_2024_Monitoring,gpt-3.5,gpt,transposition,GPT,PGT,0,first letter,0
+33461,neurips_2024/NeurIPS_2024_1704ddd0bb89f159dfe609b32c889995,gpt-4v,gpt,insertion,GPT,GPZT,2,three letter non transposition,0
+42272,neurips_2025/9623_Pairwise-Calibrated-Rewards-for-Pluralistic-Alignment,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+26662,icml_2025/7463_DOLPHIN-A-Programmable-Framework-for-Scalable-Neurosymbolic-Learning,gpt-4,gpt,insertion,GPT,FGPT,0,first letter,0
+21957,icml_2024/ICML_2024_Do,gpt-3.5-turbo,turbo,transposition,Turbo,uTrbo,0,first letter,0
+25907,icml_2025/2947_Understanding-the-Emergence-of-Multimodal-Representation-Alignment,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+33927,neurips_2024/NeurIPS_2024_34ec1286b2ccd4794c5ca4ad078b7150,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+38889,neurips_2025/17525_LORE-Lagrangian-Optimized-Robust-Embeddings-for-Visual-Encoders,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+23032,icml_2024/ICML_2024_Position,gemini-pro,gemini,insertion,Gemini,Geamini,2,,1
+25662,icml_2025/3151_Generative-Modeling-Reinvents-Supervised-Learning-Label-Repurposing-with-Predictive-Consistency-Learning,text-davinci-003,davinci,transposition,davinci,daivnci,2,,1
+11926,iclr_2023/ICLR_2023_kPPVmUF6bM,gpt-3,gpt,substitution,GPT,LPT,0,first letter,0
+17525,iclr_2025/7051_Is-Your-Model-Really-A-Good-Math-Reasoner-Evaluating-Mathematical-Reasoning-with-Checklist,gpt-4-turbo,turbo,substitution,TURBO,TURBI,4,,1
+26907,icml_2025/8647_AutoML-Agent-A-Multi-Agent-LLM-Framework-for-Full-Pipeline-AutoML,gpt-4o,gpt,insertion,GPT,GPTG,3,three letter non transposition,0
+16947,iclr_2025/5337_JudgeBench-A-Benchmark-for-Evaluating-LLM-Based-Judges,claude-3-5-sonnet,claude,deletion,Claude,Caude,1,,1
+41770,neurips_2025/6888_Towards-Interpretability-Without-Sacrifice-Faithful-Dense-Layer-Decomposition-with-Mixture-of-Decoders,gemini-2.0-flash,gemini,substitution,gemini,gemine,5,,1
+17327,iclr_2025/6479_Unposed-Sparse-Views-Room-Layout-Reconstruction-in-the-Age-of-Pretrain-Model,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+40338,neurips_2025/24649_REASONING-COMPILER-LLM-Guided-Optimizations-for-Efficient-Model-Serving,gpt-4o-mini,gpt,deletion,GPT,GT,1,three letter non transposition,0
+4970,aaai_2024/AAAI_2024_29142,text-davinci-003,davinci,deletion,davinci,dvinci,1,,1
+16350,iclr_2025/3277_Synthio-Augmenting-Small-Scale-Audio-Classification-Datasets-with-Synthetic-Data,gpt-4-turbo,gpt,substitution,GPT,GOT,1,three letter non transposition,0
+7028,aaai_2025/AAAI_2025_32594,gpt-3.5-turbo,gpt,substitution,GPT,NPT,0,first letter,0
+17831,iclr_2025/8625_Pedestrian-Motion-Reconstruction-A-Large-scale-Benchmark-via-Mixed-Reality-Rendering-with-Multiple-Perspectives-and-Moda,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+37210,neurips_2025/10047_MoonCast-High-Quality-Zero-Shot-Podcast-Generation,gemini-2.0,gemini,transposition,Gemini,Geimni,2,,1
+23267,icml_2024/ICML_2024_Position,gpt-4,gpt,transposition,GPT,GTP,1,,1
+8403,aaai_2025/AAAI_2025_34009,gpt-3.5,gpt,transposition,GPT,GTP,1,,1
+37890,neurips_2025/12770_BeliefMapNav-3D-Voxel-Based-Belief-Map-for-Zero-Shot-Object-Navigation,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+7938,aaai_2025/AAAI_2025_33594,gpt-3.5-turbo,turbo,substitution,turbo,ttrbo,1,,1
+39018,neurips_2025/18223_Training-Language-Models-to-Reason-Efficiently,gemini-2.0-flash-thinking,gemini,substitution,Gemini,Zemini,0,first letter,0
+8696,aaai_2025/AAAI_2025_34372,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+21371,icml_2024/ICML_2024_A,gpt-4,gpt,insertion,GPT,GPTF,3,three letter non transposition,0
+6516,aaai_2025/AAAI_2025_31992,gpt-3.5-turbo,turbo,substitution,turbo,tprbo,1,,1
+36333,neurips_2024/NeurIPS_2024_cdf00c97c0cb2cc35179f03363da6c4f,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+14969,iclr_2025/10211_Sketch2Diagram-Generating-Vector-Diagrams-from-Hand-Drawn-Sketches,claude-3,claude,transposition,Claude,Claued,4,,1
+39020,neurips_2025/18232_Improved-Representation-Steering-for-Language-Models,gpt-4o-mini-2024-07-18,gpt,substitution,gpt,gpy,2,three letter non transposition,0
+32535,neurips_2023/NeurIPS_2023_d862f7f5445255090de13b825b880d59,gpt-3,gpt,insertion,GPT,UGPT,0,first letter,0
+42313,neurips_2025/9278_Advancing-Machine-Generated-Text-Detection-from-an-Easy-to-Hard-Supervision-Perspective,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+26588,icml_2025/7088_Hyperband-based-Bayesian-Optimization-for-Black-box-Prompt-Selection,claude-3-haiku,claude,deletion,Claude,laude,0,first letter,0
+32302,neurips_2023/NeurIPS_2023_c1f0b856a35986348ab3414177266f75,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+35970,neurips_2024/NeurIPS_2024_b8700a8a005032fe869c741b0a75274b,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+12668,iclr_2024/ICLR2024_poster,code-davinci-001,davinci,substitution,davinci,iavinci,0,first letter,0
+40799,neurips_2025/27544_Cooperative-Retrieval-Augmented-Generation-for-Question-Answering-Mutual-Information-Exchange-and-Ranking-by-Contrasting,gpt-4o-mini,gpt,substitution,GPT,GPK,2,three letter non transposition,0
+33545,neurips_2024/NeurIPS_2024_1cb5b3d64bdf3c6642c8d9a8fbecd019,gpt-4,gpt,insertion,GPT,GIPT,1,three letter non transposition,0
+17966,iclr_2025/8937_Scaling-and-evaluating-sparse-autoencoders,gpt-4,gpt,substitution,GPT,GPH,2,three letter non transposition,0
+15811,iclr_2025/12972_EditRoom-LLM-parameterized-Graph-Diffusion-for-Composable-3D-Room-Layout-Editing,gpt-4o,gpt,substitution,GPT,GPF,2,three letter non transposition,0
+8478,aaai_2025/AAAI_2025_34034,gpt-4o,gpt,substitution,GPT,GKT,1,three letter non transposition,0
+37731,neurips_2025/12224_Time-R1-Post-Training-Large-Vision-Language-Model-for-Temporal-Video-Grounding,gemini-2.5-pro,gemini,deletion,Gemini,Gemni,3,,1
+41201,neurips_2025/3829_DesignX-Human-Competitive-Algorithm-Designer-for-Black-Box-Optimization,gemini-1.5,gemini,insertion,Gemini,Gemwini,3,,1
+24407,icml_2025/11149_A-Hitchhiker-s-Guide-to-Scaling-Law-Estimation,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+12301,iclr_2024/ICLR2024_oral,gpt-3.5-turbo-0613,gpt,insertion,gpt,gcpt,1,three letter non transposition,0
+14121,iclr_2024/ICLR2024_poster,gpt-3,gpt,substitution,GPT,GPK,2,three letter non transposition,0
+41499,neurips_2025/5691_SAVVY-Spatial-Awareness-via-Audio-Visual-LLMs-through-Seeing-and-Hearing,gemini-2.5-flash,gemini,substitution,Gemini,Gemidi,4,,1
+2154,aaai_2023/AAAI_2023_25582,gpt-3,gpt,substitution,GPT,APT,0,first letter,0
+15104,iclr_2025/11079_RobustKV-Defending-Large-Language-Models-against-Jailbreak-Attacks-via-KV-Eviction,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+24019,icml_2025/0774_KABB-Knowledge-Aware-Bayesian-Bandits-for-Dynamic-Expert-Coordination-in-Multi-Agent-Systems,gpt-4-turbo,turbo,insertion,Turbo,Turboc,5,,1
+22240,icml_2024/ICML_2024_From,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+40989,neurips_2025/28364_Towards-Accurate-Time-Series-Forecasting-via-Implicit-Decoding,gpt-4o,gpt,transposition,GPT,PGT,0,first letter,0
+12630,iclr_2024/ICLR2024_poster,gpt-4,gpt,insertion,GPT,GPPT,1,three letter non transposition,0
+20721,icml_2023/ICML_2023_PromptBoosting,gpt-3,gpt,substitution,GPT,LPT,0,first letter,0
+38176,neurips_2025/14486_GraphChain-Large-Language-Models-for-Large-scale-Graph-Analysis-via-Tool-Chaining,claude-3-sonnet,claude,deletion,Claude,Caude,1,,1
+25415,icml_2025/1861_Test-Time-Learning-for-Large-Language-Models,gpt-4,gpt,substitution,GPT,MPT,0,first letter,0
+20196,icml_2023/ICML_2023_Guiding,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+39238,neurips_2025/18699_Delving-into-Large-Language-Models-for-Effective-Time-Series-Anomaly-Detection,gpt-4o,gpt,insertion,GPT,GPTH,3,three letter non transposition,0
+6220,aaai_2024/AAAI_2024_30566,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+21820,icml_2024/ICML_2024_DE,claude-2.1,claude,substitution,Claude,Rlaude,0,first letter,0
+22396,icml_2024/ICML_2024_How,gpt-4,gpt,transposition,GPT,GTP,1,,1
+24378,icml_2025/11311_Dataflow-Guided-Neuro-Symbolic-Language-Models-for-Type-Inference,gpt-4,gpt,transposition,GPT,GTP,1,,1
+35880,neurips_2024/NeurIPS_2024_b6b4906c1334656e97cc9968ccfca073,gpt-3.5-turbo,gpt,insertion,gpt,gprt,2,three letter non transposition,0
+25188,icml_2025/14554_Mitigating-Object-Hallucination-in-Large-Vision-Language-Models-via-Image-Grounded-Guidance,gpt-3.5,gpt,transposition,GPT,PGT,0,first letter,0
+8333,aaai_2025/AAAI_2025_33899,text-davinci-003,davinci,transposition,davinci,daivnci,2,,1
+25027,icml_2025/1438_Boosting-Virtual-Agent-Learning-and-Reasoning-A-Step-Wise-Multi-Dimensional-and-Generalist-Reward-Model-with-Benchmark,gpt-4o,gpt,substitution,GPT,GPU,2,three letter non transposition,0
+37213,neurips_2024/NeurIPS_2024_ff997469ac66cf893c4183efeb22212a,gpt-3,gpt,insertion,GPT,RGPT,0,first letter,0
+39572,neurips_2025/20214_Jury-and-Judge-Chain-of-Thought-for-Uncovering-Toxic-Data-in-3D-Visual-Grounding,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+41864,neurips_2025/7626_Knowledge-based-Visual-Question-Answer-with-Multimodal-Processing-Retrieval-and-Filtering,gpt-4v,gpt,insertion,GPT,GPTM,3,three letter non transposition,0
+37493,neurips_2025/11719_Whose-Instructions-Count-Resolving-Preference-Bias-in-Instruction-Fine-Tuning,gpt-3.5,gpt,substitution,GPT,YPT,0,first letter,0
+40867,neurips_2025/2770_StreamForest-Efficient-Online-Video-Understanding-with-Persistent-Event-Memory,claude-3-5-sonnet,claude,transposition,Claude,lCaude,0,first letter,0
+29295,neurips_2022/NeurIPS_2022_c7201deff8d507a8fe2e86d34094e154,gpt-3,gpt,substitution,GPT,GKT,1,three letter non transposition,0
+34605,neurips_2024/NeurIPS_2024_5a7c947568c1b1328ccc5230172e1e7c,gpt-4-turbo,turbo,insertion,Turbo,nTurbo,0,first letter,0
+34622,neurips_2024/NeurIPS_2024_6164b6e5352c139e9ddc1a98c09e4e4a,gpt-4,gpt,substitution,GPT,YPT,0,first letter,0
+15091,iclr_2025/11124_World-Model-on-Million-Length-Video-And-Language-With-Blockwise-RingAttention,gemini-1.5,gemini,transposition,Gemini,Gmeini,1,,1
+37057,neurips_2024/NeurIPS_2024_fa54b0edce5eef0bb07654e8ee800cb4,gpt-3.5,gpt,substitution,GPT,NPT,0,first letter,0
+41360,neurips_2025/4784_SeCon-RAG-A-Two-Stage-Semantic-Filtering-and-Conflict-Free-Framework-for-Trustworthy-RAG,gpt-4o,gpt,deletion,GPT,PT,0,first letter,0
+16594,iclr_2025/4266_Multimodal-Situational-Safety,gpt-4o,gpt,substitution,GPT,TPT,0,first letter,0
+39169,neurips_2025/1818_Multi-Agent-Collaboration-via-Evolving-Orchestration,gpt-4-turbo,gpt,insertion,GPT,GLPT,1,three letter non transposition,0
+14563,iclr_2025/0119_Recognize-Any-Surgical-Object-Unleashing-the-Power-of-Weakly-Supervised-Data,gpt-4o,gpt,transposition,GPT,PGT,0,first letter,0
+17908,iclr_2025/8994_VLMaterial-Procedural-Material-Generation-with-Large-Vision-Language-Models,gpt-4o,gpt,substitution,GPT,GPI,2,three letter non transposition,0
+35478,neurips_2024/NeurIPS_2024_98a29475083c502c34949f9baa1aa2ef,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+15927,iclr_2025/2031_RDT-1B-a-Diffusion-Foundation-Model-for-Bimanual-Manipulation,gpt-4-turbo,gpt,deletion,GPT,PT,0,first letter,0
+38732,neurips_2025/16404_SoFar-Language-Grounded-Orientation-Bridges-Spatial-Reasoning-and-Object-Manipulation,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+9182,aaai_2025/AAAI_2025_34749,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+37650,neurips_2025/12088_RvLLM-LLM-Runtime-Verification-with-Domain-Knowledge,gemini-2.0-flash-lite,gemini,insertion,Gemini,Gemigni,4,,1
+17313,iclr_2025/6650_SELF-EVOLVED-REWARD-LEARNING-FOR-LLMS,gpt-4o,gpt,deletion,GPT,GT,1,three letter non transposition,0
+42060,neurips_2025/8636_Preference-Optimization-by-Estimating-the-Ratio-of-the-Data-Distribution,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+38080,neurips_2025/14317_KORGym-A-Dynamic-Game-Platform-for-LLM-Reasoning-Evaluation,claude-3,claude,insertion,Claude,Claaude,2,,1
+37126,neurips_2025/0443_Sherlock-Self-Correcting-Reasoning-in-Vision-Language-Models,gpt-4o,gpt,substitution,GPT,GPX,2,three letter non transposition,0
+36026,neurips_2024/NeurIPS_2024_bcfcf7232cb74e1ef82d751880ff835b,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+18334,iclr_2025/9669_Progressive-Compositionality-in-Text-to-Image-Generative-Models,gpt-4,gpt,substitution,GPT,GPA,2,three letter non transposition,0
+35146,neurips_2024/NeurIPS_2024_8340b085045cf13f1f0b6c2c4cc0a89c,gpt-3.5,gpt,insertion,GPT,GPTV,3,three letter non transposition,0
+12976,iclr_2024/ICLR2024_poster,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+1453,aaai_2022/AAAI_2022_21423,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+14070,iclr_2024/ICLR2024_poster,text-davinci-003,davinci,insertion,Davinci,Davxinci,3,,1
+38120,neurips_2025/13494_Best-of-N-Jailbreaking,gpt-4o,gpt,insertion,GPT,GPPT,2,three letter non transposition,0
+6533,aaai_2025/AAAI_2025_32089,claude-3,claude,deletion,Claude,Clude,2,,1
+14866,iclr_2025/10332_Learn-Your-Reference-Model-for-Real-Good-Alignment,gpt-4-1106-preview,gpt,deletion,GPT,PT,0,first letter,0
+13904,iclr_2024/ICLR2024_poster,gpt-3,gpt,substitution,GPT,GET,1,three letter non transposition,0
+14751,iclr_2025/0489_CycleResearcher-Improving-Automated-Research-via-Automated-Review,claude-3-5-sonnet,claude,substitution,Claude,Clauve,4,,1
+36073,neurips_2024/NeurIPS_2024_cbae8efcc23a0cb6d15a20f245514020,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+15184,iclr_2025/11824_PortLLM-Personalizing-Evolving-Large-Language-Models-with-Training-Free-and-Portable-Model-Patches,gpt-4,gpt,substitution,GPT,GPZ,2,three letter non transposition,0
+16249,iclr_2025/2223_OMNI-EPIC-Open-endedness-via-Models-of-human-Notions-of-Interestingness-with-Environments-Programmed-in-Code,gpt-4o-2024-05-13,gpt,substitution,gpt,ght,1,three letter non transposition,0
+26751,icml_2025/8290_Efficiently-Serving-Large-Multimodal-Models-Using-EPD-Disaggregation,gpt-4v,gpt,deletion,GPT,GT,1,three letter non transposition,0
+14334,iclr_2024/ICLR2024_spotlight,gpt-4,gpt,insertion,GPT,EGPT,0,first letter,0
+39969,neurips_2025/22686_Constrained-Entropic-Unlearning-A-Primal-Dual-Framework-for-Large-Language-Models,gpt-4.1-mini-2025-04-14,gpt,transposition,gpt,gtp,1,,1
+16715,iclr_2025/4402_Text4Seg-Reimagining-Image-Segmentation-as-Text-Generation,gpt-4,gpt,substitution,GPT,GPR,2,three letter non transposition,0
+17341,iclr_2025/6554_Tell-me-about-yourself-LLMs-are-aware-of-their-learned-behaviors,gpt-4o,gpt,transposition,GPT,PGT,0,first letter,0
+1268,aaai_2022/AAAI_2022_21398,gpt-3,gpt,substitution,GPT,GPH,2,three letter non transposition,0
+35073,neurips_2024/NeurIPS_2024_82acbbc04435f6c1e7f656b1cbe4ad82,gpt-4,gpt,transposition,GPT,GTP,1,,1
+15094,iclr_2025/11128_Harnessing-Webpage-UIs-for-Text-Rich-Visual-Understanding,gpt-4v,gpt,insertion,GPT,XGPT,0,first letter,0
+37429,neurips_2025/1099_Guard-Me-If-You-Know-Me-Protecting-Specific-Face-Identity-from-Deepfakes,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+28099,neurips_2022/NeurIPS_2022_5762c579d09811b7639be2389b3d07be,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+15724,iclr_2025/13402_LiveCodeBench-Holistic-and-Contamination-Free-Evaluation-of-Large-Language-Models-for-Code,gpt-3.5-turbo-0301,turbo,substitution,Turbo,Tuybo,2,,1
+41940,neurips_2025/7542_Large-Language-Models-Think-Too-Fast-To-Explore-Effectively,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+32482,neurips_2023/NeurIPS_2023_d56b84c063265da949fe0feb815dcce8,gpt-3,gpt,deletion,GPT,GT,1,three letter non transposition,0
+22004,icml_2024/ICML_2024_End,gpt-4,gpt,insertion,GPT,GPTU,3,three letter non transposition,0
+7961,aaai_2025/AAAI_2025_33597,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+37376,neurips_2025/10489_Enhancing-Temporal-Understanding-in-Video-LLMs-through-Stacked-Temporal-Attention-in-Vision-Encoders,gpt-4o,gpt,deletion,GPT,PT,0,first letter,0
+17280,iclr_2025/6460_Bootstrapping-Language-Models-with-DPO-Implicit-Rewards,gemini-pro,gemini,insertion,Gemini,gGemini,0,first letter,1
+25736,icml_2025/3779_G-Designer-Architecting-Multi-agent-Communication-Topologies-via-Graph-Neural-Networks,gpt-3.5-turbo,turbo,deletion,turbo,turo,3,,1
+27428,neurips_2022/NeurIPS_2022_17a234c91f746d9625a75cf8a8731ee2,gpt-3,gpt,insertion,GPT,OGPT,0,first letter,0
+21849,icml_2024/ICML_2024_Cell2Sentence,gpt-3.5-turbo-1106,turbo,substitution,Turbo,Surbo,0,first letter,0
+11056,iclr_2023/ICLR_2023_92gvk82DE,gpt-3,gpt,insertion,GPT,GPTC,3,three letter non transposition,0
+34950,neurips_2024/NeurIPS_2024_77f089cd16dbc36ddd1caeb18446fbdd,gpt-3.5,gpt,substitution,GPT,GAT,1,three letter non transposition,0
+40248,neurips_2025/23693_ReliabilityRAG-Effective-and-Provably-Robust-Defense-for-RAG-based-Web-Search,gpt-4o,gpt,substitution,GPT,GPJ,2,three letter non transposition,0
+26529,icml_2025/7225_video-SALMONN-o1-Reasoning-enhanced-Audio-visual-Large-Language-Model,gemini-1.5-pro,gemini,deletion,Gemini,Gemii,4,,1
+41708,neurips_2025/6450_Personalized-Visual-Content-Generation-in-Conversational-Systems,gpt-4o,gpt,transposition,GPT,PGT,0,first letter,0
+17270,iclr_2025/6104_u-mu-P-The-Unit-Scaled-Maximal-Update-Parametrization,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+25199,icml_2025/14836_Federated-In-Context-Learning-Iterative-Refinement-for-Improved-Answer-Quality,gpt-4o-mini,gpt,substitution,GPT,PPT,0,first letter,0
+37679,neurips_2025/12129_Stab-SGD-Noise-Adaptivity-in-Smooth-Optimization-with-Stability-Ratios,gpt-3,gpt,insertion,GPT,GTPT,1,three letter non transposition,0
+42138,neurips_2025/8307_texttt-BetaConform-Efficient-MAP-Estimation-of-LLM-Ensemble-Judgment-Performance-with-Prior-Transfer,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+16252,iclr_2025/3486_GeoX-Geometric-Problem-Solving-Through-Unified-Formalized-Vision-Language-Pre-training,gpt-4o,gpt,deletion,GPT,GT,1,three letter non transposition,0
+12659,iclr_2024/ICLR2024_poster,gpt-3.5,gpt,substitution,GPT,JPT,0,first letter,0
+14501,iclr_2025/0159_ImagineNav-Prompting-Vision-Language-Models-as-Embodied-Navigator-through-Scene-Imagination,gpt-4o-mini,gpt,insertion,GPT,GPTU,3,three letter non transposition,0
+37324,neurips_2025/10546_BTL-UI-Blink-Think-Link-Reasoning-Model-for-GUI-Agent,gpt-4o,gpt,transposition,GPT,PGT,0,first letter,0
+38336,neurips_2025/14879_MOOSE-Chem2-Exploring-LLM-Limits-in-Fine-Grained-Scientific-Hypothesis-Discovery-via-Hierarchical-Search,gemini-1.5-flash,gemini,insertion,Gemini,Gewmini,2,,1
+14986,iclr_2025/10453_MLLM-as-Retriever-Interactively-Learning-Multimodal-Retrieval-for-Embodied-Agents,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+18166,iclr_2025/9546_SeCom-On-Memory-Construction-and-Retrieval-for-Personalized-Conversational-Agents,gpt-3.5-turbo,gpt,insertion,GPT,BGPT,0,first letter,0
+6287,aaai_2024/AAAI_2024_30341,gpt-3,gpt,substitution,GPT,YPT,0,first letter,0
+38268,neurips_2025/14677_Abstract-Counterfactuals-for-Language-Model-Agents,gpt-4o-mini,gpt,deletion,gpt,gt,1,three letter non transposition,0
+13010,iclr_2024/ICLR2024_poster,gpt-3.5-turbo,gpt,deletion,GPT,PT,0,first letter,0
+38329,neurips_2025/13919_Contact-Map-Transfer-with-Conditional-Diffusion-Model-for-Generalizable-Dexterous-Grasp-Generation,gpt-4o,gpt,insertion,GPT,GGPT,1,three letter non transposition,0
+40833,neurips_2025/27289_Quantifying-Elicitation-of-Latent-Capabilities-in-Language-Models,claude-3-5-haiku,claude,deletion,Claude,Clude,2,,1
+5489,aaai_2024/AAAI_2024_29728,gpt-3.5-turbo,turbo,substitution,turbo,turbs,4,,1
+36687,neurips_2024/NeurIPS_2024_e4be7e9867ef163563f4a5e90cec478f,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+25184,icml_2025/14542_KernelBench-Can-LLMs-Write-Efficient-GPU-Kernels,claude-3-5-sonnet,sonnet,transposition,sonnet,sonent,3,,1
+36508,neurips_2024/NeurIPS_2024_d81cb1f4dc6e13aeb45553f80b3d6837,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+17770,iclr_2025/8010_AgentTrek-Agent-Trajectory-Synthesis-via-Guiding-Replay-with-Web-Tutorials,gpt-4,gpt,insertion,GPT,GPVT,2,three letter non transposition,0
+13156,iclr_2024/ICLR2024_poster,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+21743,icml_2024/ICML_2024_Coarse,gpt-3.5-turbo,turbo,deletion,Turbo,Turb,4,,1
+23021,icml_2024/ICML_2024_PARDEN,claude-2.1,claude,transposition,Claude,Cladue,3,,1
+40712,neurips_2025/26060_Behavior-Injection-Preparing-Language-Models-for-Reinforcement-Learning,gpt-4,gpt,transposition,GPT,GTP,1,,1
+34632,neurips_2024/NeurIPS_2024_60960ad78868fce5c165295fbd895060,gpt-4,gpt,substitution,GPT,GPL,2,three letter non transposition,0
+562,aaai_2022/AAAI_2022_20466,gpt-3,gpt,substitution,GPT,WPT,0,first letter,0
+14988,iclr_2025/10459_CHASE-SQL-Multi-Path-Reasoning-and-Preference-Optimized-Candidate-Selection-in-Text-to-SQL,gemini-1.5-pro,gemini,substitution,Gemini,Grmini,1,,1
+9095,aaai_2025/AAAI_2025_34691,gpt-4o,gpt,deletion,GPT,PT,0,first letter,0
+39709,neurips_2025/21350_Program-Synthesis-via-Test-Time-Transduction,claude-sonnet-4,sonnet,transposition,Sonnet,Sonnte,4,,1
+18099,iclr_2025/9316_Iterative-Label-Refinement-Matters-More-than-Preference-Optimization-under-Weak-Supervision,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+40022,neurips_2025/22599_HCRMP-An-LLM-Hinted-Contextual-Reinforcement-Learning-Framework-for-Autonomous-Driving,gemini-2.5-pro,gemini,substitution,Gemini,Femini,0,first letter,0
+23241,icml_2024/ICML_2024_Repoformer,gpt-4,gpt,insertion,GPT,GKPT,1,three letter non transposition,0
+14891,iclr_2025/10627_MathGAP-Out-of-Distribution-Evaluation-on-Problems-with-Arbitrarily-Complex-Proofs,gpt-4o-2024-05-13,gpt,substitution,gpt,gpi,2,three letter non transposition,0
+42096,neurips_2025/8376_Lessons-Learned-A-Multi-Agent-Framework-for-Code-LLMs-to-Learn-and-Improve,gpt-4o-mini,gpt,transposition,GPT,GTP,1,,1
+37491,neurips_2025/11712_Dual-Stage-Value-Guided-Inference-with-Margin-Based-Reward-Adjustment-for-Fast-and-Faithful-VLM-Captioning,gpt-4o,gpt,deletion,GPT,PT,0,first letter,0
+35744,neurips_2024/NeurIPS_2024_9d88b87b31986f8293bb0067a841579e,gpt-4,gpt,substitution,GPT,GVT,1,three letter non transposition,0
+9126,aaai_2025/AAAI_2025_34743,gpt-4,gpt,substitution,GPT,GPV,2,three letter non transposition,0
+7823,aaai_2025/AAAI_2025_33389,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+6814,aaai_2025/AAAI_2025_32400,gpt-4v,gpt,substitution,GPT,JPT,0,first letter,0
+38452,neurips_2025/15340_Recurrent-Attention-based-Token-Selection-for-Efficient-Streaming-Video-LLMs,gpt-3.5-turbo-0613,turbo,deletion,turbo,tubo,2,,1
+10349,iclr_2022/ICLR_2022_dwg5rXg1WS,gpt-3,gpt,transposition,GPT,GTP,1,,1
+38442,neurips_2025/15426_Synthesize-Privacy-Preserving-High-Resolution-Images-via-Private-Textual-Intermediaries,gpt-4o-mini,gpt,deletion,GPT,GT,1,three letter non transposition,0
+24476,icml_2025/11580_Boosting-Multi-Domain-Fine-Tuning-of-Large-Language-Models-through-Evolving-Interactions-between-Samples,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+11612,iclr_2023/ICLR_2023_XSRSWxyJIC,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+12366,iclr_2024/ICLR2024_poster,gpt-4,gpt,substitution,GPT,DPT,0,first letter,0
+15809,iclr_2025/13888_How-new-data-permeates-LLM-knowledge-and-how-to-dilute-it,gemini-1.5-pro,gemini,insertion,Gemini,Gemqini,3,,1
+14451,iclr_2024/ICLR2024_spotlight,gpt-4,gpt,insertion,GPT,LGPT,0,first letter,0
+16527,iclr_2025/3335_Planning-in-Natural-Language-Improves-LLM-Search-for-Code-Generation,claude-3-5-sonnet,sonnet,substitution,Sonnet,Sonnej,5,,1
+33604,neurips_2024/NeurIPS_2024_20dcab0f14046a5c6b02b61da9f13229,gpt-4-turbo,turbo,transposition,turbo,utrbo,0,first letter,0
+41824,neurips_2025/6954_Transcending-Cost-Quality-Tradeoff-in-Agent-Serving-via-Session-Awareness,gpt-4o,gpt,insertion,GPT,GPTO,3,three letter non transposition,0
+39505,neurips_2025/2056_PIPE-Physics-Informed-Position-Encoding-for-Alignment-of-Satellite-Images-and-Time-Series-in-Typhoon-Forecasting,gemini-2.5-flash,gemini,deletion,Gemini,Geini,2,,1
+39007,neurips_2025/17990_Searching-Latent-Program-Spaces,gpt-4.5,gpt,substitution,GPT,GRT,1,three letter non transposition,0
+31219,neurips_2023/NeurIPS_2023_6b9aa8f418bde2840d5f4ab7a02f663b,gpt-3,gpt,substitution,GPT,GBT,1,three letter non transposition,0
+30258,neurips_2023/NeurIPS_2023_257be12f31dfa7cc158dda99822c6fd1,gpt-4,gpt,substitution,GPT,GLT,1,three letter non transposition,0
+13995,iclr_2024/ICLR2024_poster,claude-2,claude,insertion,Claude,Claudpe,5,,1
+16490,iclr_2025/3690_HMoRA-Making-LLMs-More-Effective-with-Hierarchical-Mixture-of-LoRA-Experts,gpt-3,gpt,deletion,GPT,GT,1,three letter non transposition,0
+40691,neurips_2025/26397_Learning-Interestingness-in-Automated-Mathematical-Theory-Formation,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+35093,neurips_2024/NeurIPS_2024_8147a43d030b43a01020774ae1d3e3bb,gpt-4o,gpt,substitution,GPT,GET,1,three letter non transposition,0
+22936,icml_2024/ICML_2024_Position,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+37455,neurips_2025/10923_AdaReasoner-Adaptive-Reasoning-Enables-More-Flexible-Thinking,claude-3-5-sonnet,claude,substitution,Claude,Claudm,5,,1
+11753,iclr_2023/ICLR_2023_bAz2DBS35i,gpt-3,gpt,transposition,GPT,GTP,1,,1
+14732,iclr_2025/0814_Unhackable-Temporal-Reward-for-Scalable-Video-MLLMs,gemini-pro,gemini,insertion,Gemini,Geminmi,5,,1
+17443,iclr_2025/7173_Do-Large-Language-Models-Truly-Understand-Geometric-Structures,gpt-3.5-turbo,gpt,deletion,GPT,GT,1,three letter non transposition,0
+37172,neurips_2024/NeurIPS_2024_fb82011040977c7712409fbdb5456647,claude-3,claude,deletion,Claude,Caude,1,,1
+38516,neurips_2025/15795_Generative-Pre-trained-Autoregressive-Diffusion-Transformer,gpt-4o,gpt,insertion,GPT,GPST,2,three letter non transposition,0
+24463,icml_2025/11789_LAuReL-Learned-Augmented-Residual-Layer,gemini-1.5-flash,gemini,insertion,Gemini,Geminai,5,,1
+36184,neurips_2024/NeurIPS_2024_bc808cf2d2444b0abcceca366b771389,claude-3-opus,claude,insertion,Claude,Ctlaude,1,,1
+8181,aaai_2025/AAAI_2025_33637,gpt-3.5-turbo,turbo,transposition,turbo,tubro,2,,1
+14645,iclr_2025/0211_OLMoE-Open-Mixture-of-Experts-Language-Models,gemini-1.5,gemini,substitution,Gemini,Gnmini,1,,1
+17166,iclr_2025/5907_CogCoM-A-Visual-Language-Model-with-Chain-of-Manipulations-Reasoning,gpt-4-turbo,gpt,deletion,GPT,GP,2,three letter non transposition,0
+26205,icml_2025/5999_Vision-Language-Model-Selection-and-Reuse-for-Downstream-Adaptation,gpt-4,gpt,substitution,GPT,HPT,0,first letter,0
+24468,icml_2025/11808_The-Devil-Is-in-the-Details-Tackling-Unimodal-Spurious-Correlations-for-Generalizable-Multimodal-Reward-Models,gpt-4o,gpt,insertion,GPT,GPLT,2,three letter non transposition,0
+21613,icml_2024/ICML_2024_CHEMREASONER,gpt-3.5-turbo,gpt,transposition,GPT,PGT,0,first letter,0
+15399,iclr_2025/12101_Self-Improvement-in-Language-Models-The-Sharpening-Mechanism,gpt-3.5-turbo-instruct,gpt,substitution,gpt,rpt,0,first letter,0
+8933,aaai_2025/AAAI_2025_34559,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+12859,iclr_2024/ICLR2024_poster,gpt-4,gpt,insertion,GPT,TGPT,0,first letter,0
+36715,neurips_2024/NeurIPS_2024_eb1a323fa10d4102ff13422476a744ff,gpt-4,gpt,insertion,GPT,GDPT,1,three letter non transposition,0
+3572,aaai_2024/AAAI_2024_27758,gpt-4,gpt,insertion,GPT,GPCT,2,three letter non transposition,0
+16835,iclr_2025/4573_Dynamic-LLaVA-Efficient-Multimodal-Large-Language-Models-via-Dynamic-Vision-language-Context-Sparsification,gpt-4v,gpt,insertion,GPT,GPGT,2,three letter non transposition,0
+33826,neurips_2024/NeurIPS_2024_37664246a1e07e212ddacea6e5a523f2,gpt-4,gpt,substitution,GPT,CPT,0,first letter,0
+24433,icml_2025/11080_Progressively-Label-Enhancement-for-Large-Language-Model-Alignment,claude-sonnet,sonnet,insertion,Sonnet,Soennet,2,,1
+14724,iclr_2025/0773_TimeSuite-Improving-MLLMs-for-Long-Video-Understanding-via-Grounded-Tuning,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+40638,neurips_2025/26754_Let-s-Revise-Step-by-Step-A-Unified-Local-Search-Framework-for-Code-Generation-with-LLMs,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+35041,neurips_2024/NeurIPS_2024_7aae9e3ec211249e05bd07271a6b1441,gpt-4,gpt,insertion,GPT,GPJT,2,three letter non transposition,0
+7087,aaai_2025/AAAI_2025_32643,gpt-4,gpt,substitution,GPT,GPL,2,three letter non transposition,0
+12661,iclr_2024/ICLR2024_poster,gpt-4,gpt,transposition,gpt,gtp,1,,1
+24281,icml_2025/1085_Look-Twice-Before-You-Answer-Memory-Space-Visual-Retracing-for-Hallucination-Mitigation-in-Multimodal-Large-Language-Mod,gpt-4,gpt,substitution,GPT,ZPT,0,first letter,0
+15915,iclr_2025/1838_LongWriter-Unleashing-10000-Word-Generation-from-Long-Context-LLMs,gpt-4-turbo,gpt,insertion,GPT,GPTD,3,three letter non transposition,0
+39554,neurips_2025/20531_ARM-Adaptive-Reasoning-Model,gpt-4o-2024-11-20,gpt,deletion,gpt,gp,2,three letter non transposition,0
+18107,iclr_2025/9351_Solving-Token-Gradient-Conflict-in-Mixture-of-Experts-for-Large-Vision-Language-Model,gpt-4,gpt,transposition,GPT,GTP,1,,1
+24975,icml_2025/13514_Improving-Model-Alignment-Through-Collective-Intelligence-of-Open-Source-Models,claude-3-5-sonnet-20240620,sonnet,transposition,Sonnet,Sonent,3,,1
+15081,iclr_2025/11182_Seeing-Eye-to-AI-Human-Alignment-via-Gaze-Based-Response-Rewards-for-Large-Language-Models,gpt-4,gpt,transposition,GPT,GTP,1,,1
+31804,neurips_2023/NeurIPS_2023_97faedc90260eae5c400f92d5831c3d7,gpt-3.5-turbo,gpt,substitution,GPT,GPU,2,three letter non transposition,0
+16905,iclr_2025/5351_Rational-Decision-Making-Agent-with-Learning-Internal-Utility-Judgment,gpt-4,gpt,insertion,GPT,HGPT,0,first letter,0
+39673,neurips_2025/2103_Hierarchical-Fine-grained-Preference-Optimization-for-Physically-Plausible-Video-Generation,gpt-4o,gpt,deletion,GPT,GT,1,three letter non transposition,0
+40853,neurips_2025/28102_Unveiling-the-Uncertainty-in-Embodied-and-Operational-Carbon-of-Large-AI-Models-through-a-Probabilistic-Carbon-Accountin,gpt-3,gpt,insertion,GPT,GEPT,1,three letter non transposition,0
+23159,icml_2024/ICML_2024_Parameter,gpt-3.5,gpt,insertion,GPT,GPST,2,three letter non transposition,0
+4536,aaai_2024/AAAI_2024_28764,gpt-3.5-turbo,turbo,substitution,turbo,tprbo,1,,1
+22937,icml_2024/ICML_2024_Position,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+8982,aaai_2025/AAAI_2025_34648,gpt-3.5-turbo,turbo,transposition,Turbo,Tubro,2,,1
+14952,iclr_2025/10684_Instant-Policy-In-Context-Imitation-Learning-via-Graph-Diffusion,gpt-3,gpt,insertion,GPT,OGPT,0,first letter,0
+15008,iclr_2025/10258_Neuron-based-Multifractal-Analysis-of-Neuron-Interaction-Dynamics-in-Large-Models,gpt-3,gpt,deletion,GPT,PT,0,first letter,0
+35763,neurips_2024/NeurIPS_2024_a7ebe2e8d8cfd2fcec6cd77f9e6fd34d,gpt-4o,gpt,insertion,GPT,GPTD,3,three letter non transposition,0
+9909,iclr_2022/ICLR_2022_KmtVD97J43e,gpt-3,gpt,substitution,GPT,GFT,1,three letter non transposition,0
+34845,neurips_2024/NeurIPS_2024_6aebba00fff5b6de7b488e496f80edd7,gemini-1.0-pro,gemini,insertion,Gemini,jGemini,0,first letter,0
+31762,neurips_2023/NeurIPS_2023_9a17c1eb808cf012065e9db47b7ca80d,gpt-4,gpt,transposition,GPT,GTP,1,,1
+23111,icml_2024/ICML_2024_Position,gpt-3.5,gpt,transposition,GPT,PGT,0,first letter,0
+36884,neurips_2024/NeurIPS_2024_ee71a4b14ec26710b39ee6be113d7750,claude-3,claude,deletion,Claude,Clade,3,,0
+37716,neurips_2025/1256_MURKA-Multi-Reward-Reinforcement-Learning-with-Knowledge-Alignment-for-Optimization-Tasks,gpt-4,gpt,insertion,GPT,GPTT,3,three letter non transposition,0
+38562,neurips_2025/16251_Flex-Judge-Text-Only-Reasoning-Unleashes-Zero-Shot-Multimodal-Evaluators,claude-3-opus,claude,substitution,Claude,Clauje,4,,1
+40767,neurips_2025/26995_Table-as-a-Modality-for-Large-Language-Models,gpt-4,gpt,transposition,GPT,GTP,1,,1
+36542,neurips_2024/NeurIPS_2024_deeb4d6bdb5860fd7faf321dd5486d25,gpt-4v,gpt,substitution,GPT,DPT,0,first letter,0
+26775,icml_2025/8232_Generative-Social-Choice-The-Next-Generation,gpt-4o,gpt,substitution,GPT,QPT,0,first letter,0
+6623,aaai_2025/AAAI_2025_32119,gpt-3.5-turbo,gpt,insertion,gpt,gprt,2,three letter non transposition,0
+13662,iclr_2024/ICLR2024_poster,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+37988,neurips_2025/13422_SAO-Instruct-Free-form-Audio-Editing-using-Natural-Language-Instructions,gpt-4o,gpt,insertion,GPT,GPOT,2,three letter non transposition,0
+17158,iclr_2025/6288_CollabEdit-Towards-Non-destructive-Collaborative-Knowledge-Editing,gpt-3.5-turbo,turbo,deletion,turbo,trbo,1,,1
+23738,icml_2024/ICML_2024_Understanding,gpt-4,gpt,insertion,GPT,JGPT,0,first letter,0
+17749,iclr_2025/7975_DataGen-Unified-Synthetic-Dataset-Generation-via-Large-Language-Models,claude-3-opus,opus,insertion,Opus,cOpus,0,first letter,0
+24786,icml_2025/12369_Mastering-Board-Games-by-External-and-Internal-Planning-with-Language-Models,gpt-3.5-turbo-instruct,gpt,substitution,gpt,apt,0,first letter,0
+15211,iclr_2025/11685_From-Models-to-Microtheories-Distilling-a-Model-s-Topical-Knowledge-for-Grounded-Question-Answering,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+38407,neurips_2025/15147_Think-or-Not-Selective-Reasoning-via-Reinforcement-Learning-for-Vision-Language-Models,gpt-4o,gpt,deletion,GPT,GT,1,three letter non transposition,0
+31344,neurips_2023/NeurIPS_2023_77e59fafe99e94f822e79bf9308ec377,gpt-3,gpt,deletion,GPT,GT,1,three letter non transposition,0
+21248,icml_2023/ICML_2023_Tuning,gpt-3,gpt,substitution,GPT,GPA,2,three letter non transposition,0
+8126,aaai_2025/AAAI_2025_33662,gpt-4o,gpt,insertion,gpt,gkpt,1,three letter non transposition,0
+33454,neurips_2024/NeurIPS_2024_195c4e2910bedabd813f9fe4e70c642c,gpt-4,gpt,transposition,GPT,GTP,1,,1
+26899,icml_2025/8608_One-Image-is-Worth-a-Thousand-Words-A-Usability-Preservable-Text-Image-Collaborative-Erasing-Framework,gpt-4,gpt,transposition,GPT,GTP,1,,1
+18222,icml_2022/ICML_2022_A3T,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+14016,iclr_2024/ICLR2024_poster,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+14329,iclr_2024/ICLR2024_spotlight,gpt-3,gpt,deletion,GPT,GT,1,three letter non transposition,0
+31951,neurips_2023/NeurIPS_2023_a627810151be4d13f907ac898ff7e948,gpt-3,gpt,insertion,GPT,GPBT,2,three letter non transposition,0
+38086,neurips_2025/13652_Solving-Neural-Min-Max-Games-The-Role-of-Architecture-Initialization-Dynamics,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+42360,neurips_2025/9315_Personalized-Decision-Modeling-Utility-Optimization-or-Textualized-Symbolic-Reasoning,gpt-4o,gpt,substitution,GPT,FPT,0,first letter,0
+10668,iclr_2022/ICLR_2022_vfsRB5MImo9,gpt-3,gpt,deletion,GPT,PT,0,first letter,0
+31227,neurips_2023/NeurIPS_2023_73bf692447f174984f30499ec9b20e04,gpt-4,gpt,substitution,GPT,GPR,2,three letter non transposition,0
+9068,aaai_2025/AAAI_2025_34644,gpt-4,gpt,transposition,GPT,GTP,1,,1
+23376,icml_2024/ICML_2024_RigorLLM,gpt-3.5,gpt,deletion,GPT,GP,2,three letter non transposition,0
+41175,neurips_2025/3738_SSR-Enhancing-Depth-Perception-in-Vision-Language-Models-via-Rationale-Guided-Spatial-Reasoning,claude-3-5-haiku,claude,insertion,Claude,Clahude,3,,1
+30954,neurips_2023/NeurIPS_2023_4f3820576130a8f796ddbf204c841487,gpt-3.5-turbo,turbo,transposition,turbo,utrbo,0,first letter,0
+37531,neurips_2025/11756_Towards-Effective-Federated-Graph-Foundation-Model-via-Mitigating-Knowledge-Entanglement,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+30093,neurips_2023/NeurIPS_2023_13250eb13871b3c2c0a0667b54bad165,gpt-3.5-turbo,gpt,substitution,GPT,GWT,1,three letter non transposition,0
+26629,icml_2025/7432_Thinking-LLMs-General-Instruction-Following-with-Thought-Generation,gpt-4,gpt,substitution,GPT,MPT,0,first letter,0
+38381,neurips_2025/15164_Inference-Time-Text-to-Video-Alignment-with-Diffusion-Latent-Beam-Search,gpt-4o-2024-11-20,gpt,substitution,gpt,gpi,2,three letter non transposition,0
+35454,neurips_2024/NeurIPS_2024_96b8167534ef3cc30c230bbeb55a524d,gpt-3,gpt,transposition,GPT,GTP,1,,1
+14771,iclr_2025/0631_Interpretable-Vision-Language-Survival-Analysis-with-Ordinal-Inductive-Bias-for-Computational-Pathology,gpt-4o,gpt,transposition,GPT,PGT,0,first letter,0
+23715,icml_2024/ICML_2024_Transolver,gpt-4,gpt,insertion,GPT,GPJT,2,three letter non transposition,0
+10174,iclr_2022/ICLR_2022_RdJVFCHjUMI,gpt-3,gpt,substitution,GPT,GPS,2,three letter non transposition,0
+34062,neurips_2024/NeurIPS_2024_3ea832724870c700f0a03c665572e2a9,gpt-3.5-turbo,turbo,deletion,Turbo,Tubo,2,,1
+8937,aaai_2025/AAAI_2025_34563,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+38595,neurips_2025/1593_Codifying-Character-Logic-in-Role-Playing,gpt-4.1,gpt,substitution,gpt,gut,1,three letter non transposition,0
+25152,icml_2025/1468_MMedPO-Aligning-Medical-Vision-Language-Models-with-Clinical-Aware-Multimodal-Preference-Optimization,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+6670,aaai_2025/AAAI_2025_32176,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+17969,iclr_2025/8952_MatryoshkaKV-Adaptive-KV-Compression-via-Trainable-Orthogonal-Projection,gpt-4,gpt,transposition,GPT,GTP,1,,1
+17944,iclr_2025/8409_Steering-Large-Language-Models-between-Code-Execution-and-Textual-Reasoning,gpt-3.5,gpt,insertion,GPT,VGPT,0,first letter,0
+16051,iclr_2025/13798_Long-Context-Compression-with-Activation-Beacon,gpt-3.5-turbo,gpt,substitution,GPT,GPO,2,three letter non transposition,0
+7228,aaai_2025/AAAI_2025_32774,gpt-4-1106-preview,gpt,transposition,GPT,GTP,1,,1
+37212,neurips_2024/NeurIPS_2024_ff9783ec29688387d44779d67d06ef66,gpt-4,gpt,transposition,GPT,GTP,1,,1
+35655,neurips_2024/NeurIPS_2024_a45296e83b19f656392e0130d9e53cb1,gpt-4,gpt,insertion,GPT,GPTV,3,three letter non transposition,0
+19782,icml_2023/ICML_2023_Conditional,gpt-3.5-turbo,gpt,deletion,GPT,GP,2,three letter non transposition,0
+38307,neurips_2025/14607_Enhancing-Consistency-of-Flow-Based-Image-Editing-through-Kalman-Control,gpt-4v,gpt,deletion,GPT,GP,2,three letter non transposition,0
+24095,icml_2025/10068_CursorCore-Assist-Programming-through-Aligning-Anything,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+13347,iclr_2024/ICLR2024_poster,gpt-3,gpt,insertion,GPT,XGPT,0,first letter,0
+22636,icml_2024/ICML_2024_Leveraging,gpt-4,gpt,transposition,GPT,GTP,1,,1
+40689,neurips_2025/26534_CCL-Causal-aware-In-context-Learning-for-Out-of-Distribution-Generalization,gpt-4o-mini,gpt,deletion,GPT,GP,2,three letter non transposition,0
+20356,icml_2023/ICML_2023_HyperTuning,gpt-3,gpt,deletion,GPT,GT,1,three letter non transposition,0
+22455,icml_2024/ICML_2024_In,claude-3-haiku,claude,deletion,Claude,Clude,2,,1
+37232,neurips_2025/0350_Doctor-Approved-Generating-Medically-Accurate-Skin-Disease-Images-through-AI-Expert-Feedback,gpt-4o,gpt,deletion,GPT,PT,0,first letter,0
+36500,neurips_2024/NeurIPS_2024_d7ae378b9dfa7ff7bed35105fab03838,gpt-3,gpt,transposition,GPT,GTP,1,,1
+27447,icml_2025/8831_MCU-An-Evaluation-Framework-for-Open-Ended-Game-Agents,gpt-4o,gpt,substitution,GPT,IPT,0,first letter,0
+13565,iclr_2024/ICLR2024_poster,gpt-4,gpt,substitution,GPT,TPT,0,first letter,0
+15882,iclr_2025/1718_Generalized-Video-Moment-Retrieval,gpt-3.5-turbo,gpt,insertion,gpt,qgpt,0,first letter,0
+12699,iclr_2024/ICLR2024_poster,gpt-4,gpt,substitution,GPT,OPT,0,first letter,0
+33930,neurips_2024/NeurIPS_2024_350e718ff74062b4bac2c6ffd9e1ac66,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+13410,iclr_2024/ICLR2024_poster,gpt-3.5,gpt,deletion,GPT,GP,2,three letter non transposition,0
+40295,neurips_2025/24248_Towards-Self-Refinement-of-Vision-Language-Models-with-Triangular-Consistency,gpt-4v,gpt,insertion,GPT,GPTY,3,three letter non transposition,0
+27082,icml_2025/9439_Token-Signature-Predicting-Chain-of-Thought-Gains-with-Token-Decoding-Feature-in-Large-Language-Models,gpt-4o,gpt,deletion,GPT,PT,0,first letter,0
+39540,neurips_2025/19716_VAGEN-Reinforcing-World-Model-Reasoning-for-Multi-Turn-VLM-Agents,gpt-5,gpt,substitution,GPT,GPY,2,three letter non transposition,0
+17582,iclr_2025/7566_OpenHands-An-Open-Platform-for-AI-Software-Developers-as-Generalist-Agents,gpt-3.5-turbo-16k-0613,turbo,deletion,turbo,urbo,0,first letter,0
+17767,iclr_2025/7998_MuirBench-A-Comprehensive-Benchmark-for-Robust-Multi-image-Understanding,gemini-pro,gemini,insertion,Gemini,Guemini,1,,1
+42122,neurips_2025/8112_VimoRAG-Video-based-Retrieval-augmented-3D-Motion-Generation-for-Motion-Language-Models,gpt-4,gpt,insertion,GPT,YGPT,0,first letter,0
+25999,icml_2025/5092_TUMTraf-VideoQA-Dataset-and-Benchmark-for-Unified-Spatio-Temporal-Video-Understanding-in-Traffic-Scenes,gpt-4o,gpt,substitution,GPT,GPF,2,three letter non transposition,0
+10941,iclr_2023/ICLR_2023_8IN,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+21586,icml_2024/ICML_2024_Auto,gpt-3.5,gpt,transposition,GPT,GTP,1,,1
+17741,iclr_2025/7955_Generalization-v-s-Memorization-Tracing-Language-Models-Capabilities-Back-to-Pretraining-Data,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+32811,neurips_2023/NeurIPS_2023_ed3fea9033a80fea1376299fa7863f4a,gpt-3.5,gpt,insertion,GPT,GPCT,2,three letter non transposition,0
+12379,iclr_2024/ICLR2024_poster,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+28717,neurips_2022/NeurIPS_2022_8b465dd58ac50e1b0b22894fd581f62f,gpt-3,gpt,insertion,GPT,GPTM,3,three letter non transposition,0
+34256,neurips_2024/NeurIPS_2024_43d8e5fc816c692f342493331d5e98fc,gpt-3.5,gpt,insertion,GPT,CGPT,0,first letter,0
+22449,icml_2024/ICML_2024_Improving,gpt-4,gpt,insertion,GPT,GPTT,3,three letter non transposition,0
+15439,iclr_2025/12616_Correlated-Proxies-A-New-Definition-and-Improved-Mitigation-for-Reward-Hacking,gpt-4o-mini,gpt,deletion,GPT,GT,1,three letter non transposition,0
+40432,neurips_2025/24872_The-Illusion-of-Thinking-Understanding-the-Strengths-and-Limitations-of-Reasoning-Models-via-the-Lens-of-Problem-Complex,claude-3-7-sonnet,claude,substitution,Claude,Clmude,2,,1
+18749,icml_2022/ICML_2022_GLaM,gpt-3,gpt,substitution,GPT,GPF,2,three letter non transposition,0
+27129,icml_2025/9311_Grammar-Forced-Translation-of-Natural-Language-to-Temporal-Logic-using-LLMs,gpt-4,gpt,transposition,GPT,GTP,1,,1
+13468,iclr_2024/ICLR2024_poster,gpt-4-0314,gpt,substitution,gpt,gpq,2,three letter non transposition,0
+36677,neurips_2024/NeurIPS_2024_ed45d6a03de84cc650cae0655f699356,gpt-4,gpt,insertion,GPT,GPTD,3,three letter non transposition,0
+19176,icml_2022/ICML_2022_Prioritized,gpt-3,gpt,deletion,GPT,GT,1,three letter non transposition,0
+41297,neurips_2025/4471_CoT-lized-Diffusion-Let-s-Reinforce-T2I-Generation-Step-by-step,gpt-4,gpt,transposition,GPT,GTP,1,,1
+23990,icml_2025/0255_RBench-Graduate-level-Multi-disciplinary-Benchmarks-for-LLM-MLLM-Complex-Reasoning-Evaluation,gpt-4o,gpt,insertion,GPT,GQPT,1,three letter non transposition,0
+34869,neurips_2024/NeurIPS_2024_76954b4a44e158e738b4c64494977c6a,gpt-3.5,gpt,substitution,GPT,GPZ,2,three letter non transposition,0
+30746,neurips_2023/NeurIPS_2023_3eb7ca52e8207697361b2c0fb3926511,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+39016,neurips_2025/18220_Training-Language-Models-to-Generate-Quality-Code-with-Program-Analysis-Feedback,gpt-4.1,gpt,transposition,GPT,GTP,1,,1
+15999,iclr_2025/1711_Rare-to-Frequent-Unlocking-Compositional-Generation-Power-of-Diffusion-Models-on-Rare-Concepts-with-LLM-Guidance,gpt-4o,gpt,insertion,GPT,GUPT,1,three letter non transposition,0
+24979,icml_2025/13533_Do-Vision-Language-Models-Really-Understand-Visual-Language,gpt-4v,gpt,insertion,GPT,GPTI,3,three letter non transposition,0
+24066,icml_2024/ICML_2024_Watermarks,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+24514,icml_2025/11692_MM-RLHF-The-Next-Step-Forward-in-Multimodal-LLM-Alignment,claude-3-5-sonnet,sonnet,transposition,sonnet,osnnet,0,first letter,0
+15862,iclr_2025/1940_Draw-and-Understand-Leveraging-Visual-Prompts-to-Enable-MLLMs-to-Comprehend-What-You-Want,gpt-4v,gpt,transposition,GPT,GTP,1,,1
+24756,icml_2025/13249_What-If-We-Recaption-Billions-of-Web-Images-with-LLaMA-3,gpt-4v,gpt,substitution,GPT,GPM,2,three letter non transposition,0
+39392,neurips_2025/19917_Recognition-through-Reasoning-Reinforcing-Image-Geo-localization-with-Large-Vision-Language-Models,gpt-4.1,gpt,deletion,GPT,PT,0,first letter,0
+16404,iclr_2025/3456_LoCA-Location-Aware-Cosine-Adaptation-for-Parameter-Efficient-Fine-Tuning,gpt-4,gpt,substitution,GPT,LPT,0,first letter,0
+7047,aaai_2025/AAAI_2025_32613,gpt-3.5,gpt,insertion,GPT,GPIT,2,three letter non transposition,0
+14119,iclr_2024/ICLR2024_poster,gpt-3.5-turbo,gpt,insertion,GPT,HGPT,0,first letter,0
+39475,neurips_2025/20500_rStar-Coder-Scaling-Competitive-Code-Reasoning-with-a-Large-Scale-Verified-Dataset,gpt-4o,gpt,substitution,GPT,GIT,1,three letter non transposition,0
+17740,iclr_2025/8073_Navigating-the-Digital-World-as-Humans-Do-Universal-Visual-Grounding-for-GUI-Agents,gpt-4o,gpt,substitution,GPT,GDT,1,three letter non transposition,0
+9064,aaai_2025/AAAI_2025_34640,gpt-4,gpt,substitution,GPT,ZPT,0,first letter,0
+15587,iclr_2025/12857_DailyDilemmas-Revealing-Value-Preferences-of-LLMs-with-Quandaries-of-Daily-Life,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+24804,icml_2025/12839_Sparse-Autoencoders-for-Hypothesis-Generation,gpt-4o-mini,gpt,deletion,GPT,PT,0,first letter,0
+26799,icml_2025/8136_Of-Mice-and-Machines-A-Comparison-of-Learning-Between-Real-World-Mice-and-RL-Agents,gpt-4,gpt,insertion,GPT,GDPT,1,three letter non transposition,0
+22692,icml_2024/ICML_2024_Mastering,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+6911,aaai_2025/AAAI_2025_32497,gpt-3.5-turbo,turbo,substitution,turbo,tsrbo,1,,1
+22456,icml_2024/ICML_2024_In,gpt-4,gpt,substitution,GPT,EPT,0,first letter,0
+37682,neurips_2025/12397_Cancer-Survival-Analysis-via-Zero-shot-Tumor-Microenvironment-Segmentation-on-Low-resolution-Whole-Slide-Pathology-Image,gpt-4,gpt,transposition,GPT,GTP,1,,1
+18259,iclr_2025/9884_Weak-to-Strong-Preference-Optimization-Stealing-Reward-from-Weak-Aligned-Model,gpt-4o-mini,gpt,transposition,GPT,PGT,0,first letter,0
+23862,icml_2024/ICML_2024_tnGPS,gpt-3.5,gpt,deletion,GPT,GT,1,three letter non transposition,0
+14958,iclr_2025/10706_Provence-efficient-and-robust-context-pruning-for-retrieval-augmented-generation,gpt-3.5,gpt,insertion,GPT,GJPT,1,three letter non transposition,0
+36632,neurips_2024/NeurIPS_2024_e4165c96702bac5f4962b70f3cf2f136,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+36544,neurips_2024/NeurIPS_2024_df04a35d907e894d59d4eab1f92bc87b,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+8911,aaai_2025/AAAI_2025_34547,gpt-3.5-turbo-0125,turbo,deletion,turbo,urbo,0,first letter,0
+38266,neurips_2025/14674_Wisdom-is-Knowing-What-not-to-Say-Hallucination-Free-LLMs-Unlearning-via-Attention-Shifting,gpt-3,gpt,transposition,GPT,GTP,1,,1
+41919,neurips_2025/7460_Track-Inpaint-Resplat-Subject-driven-3D-and-4D-Generation-with-Progressive-Texture-Infilling,gpt-4o,gpt,deletion,GPT,GT,1,three letter non transposition,0
+17167,iclr_2025/5909_Generative-Representational-Instruction-Tuning,gpt-4-turbo,gpt,transposition,GPT,GTP,1,,1
+24814,icml_2025/13418_Symmetric-Reinforcement-Learning-Loss-for-Robust-Learning-on-Diverse-Tasks-and-Model-Scales,gpt-4-turbo,gpt,insertion,GPT,GPLT,2,three letter non transposition,0
+22674,icml_2024/ICML_2024_Linguistic,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+22893,icml_2024/ICML_2024_On,gpt-4-1106-preview,gpt,substitution,gpt,cpt,0,first letter,0
+17356,iclr_2025/6785_SEPARATE-A-Simple-Low-rank-Projection-for-Gradient-Compression-in-Modern-Large-scale-Model-Training-Process,gpt-4,gpt,transposition,gpt,pgt,0,first letter,0
+41386,neurips_2025/4264_FACT-Mitigating-Inconsistent-Hallucinations-in-LLMs-via-Fact-Driven-Alternating-Code-Text-Training,gpt-4.1,gpt,substitution,GPT,ZPT,0,first letter,0
+3985,aaai_2024/AAAI_2024_28212,gpt-3.5-turbo,gpt,transposition,GPT,GTP,1,,1
+25869,icml_2025/4470_Fundamental-Limits-of-Visual-Autoregressive-Transformers-Universal-Approximation-Abilities,claude-3,claude,transposition,Claude,Claued,4,,1
+14899,iclr_2025/1065_TIGeR-Unifying-Text-to-Image-Generation-and-Retrieval-with-Large-Multimodal-Models,gemini-pro,gemini,transposition,Gemini,Gmeini,1,,1
+38483,neurips_2025/15375_Large-Language-Diffusion-Models,gpt-4o,gpt,transposition,GPT,PGT,0,first letter,0
+5281,aaai_2024/AAAI_2024_29403,gpt-3.5,gpt,insertion,GPT,RGPT,0,first letter,0
+25216,icml_2025/1486_Safety-Reasoning-with-Guidelines,gpt-4o,gpt,deletion,GPT,PT,0,first letter,0
+6205,aaai_2024/AAAI_2024_30198,gpt-3.5-turbo,gpt,deletion,GPT,PT,0,first letter,0
+36514,neurips_2024/NeurIPS_2024_db36f4d603cc9e3a2a5e10b93e6428f2,gpt-3,gpt,insertion,GPT,GPRT,2,three letter non transposition,0
+39901,neurips_2025/22361_Valid-Inference-with-Imperfect-Synthetic-Data,gpt-4o,gpt,transposition,GPT,PGT,0,first letter,0
+37719,neurips_2025/1257_Preserving-LLM-Capabilities-through-Calibration-Data-Curation-From-Analysis-to-Optimization,gpt-4,gpt,transposition,GPT,GTP,1,,1
+32461,neurips_2023/NeurIPS_2023_ce7ff3405c782f761fac7f849b41ae9a,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+5977,aaai_2024/AAAI_2024_30120,gpt-3.5-turbo-0301,turbo,insertion,turbo,tmurbo,1,,1
+23870,icml_2025/0025_The-Emperor-s-New-Clothes-in-Benchmarking-A-Rigorous-Examination-of-Mitigation-Strategies-for-LLM-Benchmark-Data-Contami,gpt-4o-2024-08-06,gpt,transposition,GPT,GTP,1,,1
+25877,icml_2025/4020_SAeUron-Interpretable-Concept-Unlearning-in-Diffusion-Models-with-Sparse-Autoencoders,gpt-4o,gpt,insertion,GPT,GPTZ,3,three letter non transposition,0
+24065,icml_2024/ICML_2024_Watermark,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+31480,neurips_2023/NeurIPS_2023_862f45ccecb2275851bc8acebb8b4d65,gpt-4,gpt,transposition,GPT,GTP,1,,1
+8902,aaai_2025/AAAI_2025_34528,gpt-3,gpt,substitution,GPT,PPT,0,first letter,0
+42168,neurips_2025/8774_NeSyPr-Neurosymbolic-Proceduralization-For-Efficient-Embodied-Reasoning,gpt-4.1,gpt,transposition,GPT,GTP,1,,1
+16462,iclr_2025/3836_PAD-Personalized-Alignment-of-LLMs-at-Decoding-time,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+39223,neurips_2025/1879_Reinforcement-Learning-Teachers-of-Test-Time-Scaling,gpt-4.1,gpt,deletion,GPT,GP,2,three letter non transposition,0
+24370,icml_2025/10484_Cradle-Empowering-Foundation-Agents-towards-General-Computer-Control,gpt-4o,gpt,substitution,GPT,GFT,1,three letter non transposition,0
+17937,iclr_2025/8831_DreamBench-A-Human-Aligned-Benchmark-for-Personalized-Image-Generation,gpt-4o,gpt,deletion,GPT,GT,1,three letter non transposition,0
+13029,iclr_2024/ICLR2024_poster,gpt-4,gpt,transposition,GPT,GTP,1,,1
+41879,neurips_2025/7594_Uni-LoRA-One-Vector-is-All-You-Need,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+38660,neurips_2025/16909_ZeCO-Zero-Communication-Overhead-Sequence-Parallelism-for-Linear-Attention,gemini-1.5-pro,gemini,deletion,Gemini,Gemni,3,,1
+24777,icml_2025/12975_Potemkin-Understanding-in-Large-Language-Models,gpt-4o,gpt,substitution,GPT,WPT,0,first letter,0
+9186,aaai_2025/AAAI_2025_34753,text-davinci-003,davinci,transposition,davinci,dvainci,1,,1
+12652,iclr_2024/ICLR2024_poster,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+41572,neurips_2025/5609_MetaFind-Scene-Aware-3D-Asset-Retrieval-for-Coherent-Metaverse-Scene-Generation,gpt-4o,gpt,substitution,GPT,GPD,2,three letter non transposition,0
+42160,neurips_2025/9182_SafePTR-Token-Level-Jailbreak-Defense-in-Multimodal-LLMs-via-Prune-then-Restore-Mechanism,gpt-4,gpt,insertion,GPT,GTPT,1,three letter non transposition,0
+39268,neurips_2025/19127_HyperGraphRAG-Retrieval-Augmented-Generation-via-Hypergraph-Structured-Knowledge-Representation,gpt-4o-mini,gpt,deletion,GPT,PT,0,first letter,0
+20540,icml_2023/ICML_2023_Neural,gpt-3,gpt,substitution,GPT,HPT,0,first letter,0
+41307,neurips_2025/4745_Real-World-Adverse-Weather-Image-Restoration-via-Dual-Level-Reinforcement-Learning-with-High-Quality-Cold-Start,gpt-4o,gpt,insertion,GPT,GLPT,1,three letter non transposition,0
+40571,neurips_2025/26214_Emergence-and-Evolution-of-Interpretable-Concepts-in-Diffusion-Models,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+12444,iclr_2023/ICLR_2023_xYlJRpzZtsY,gpt-3,gpt,insertion,GPT,GEPT,1,three letter non transposition,0
+9087,aaai_2025/AAAI_2025_34673,gpt-4,gpt,insertion,GPT,GPTW,3,three letter non transposition,0
+40553,neurips_2025/25436_Knee-Deep-in-C-RASP-A-Transformer-Depth-Hierarchy,gpt-3,gpt,insertion,GPT,GJPT,1,three letter non transposition,0
+13578,iclr_2024/ICLR2024_poster,gpt-3.5-turbo,gpt,deletion,gpt,gp,2,three letter non transposition,0
+24624,icml_2025/12081_A-Geometric-Approach-to-Personalized-Recommendation-with-Set-Theoretic-Constraints-Using-Box-Embeddings,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+22289,icml_2024/ICML_2024_GliDe,gpt-4,gpt,insertion,gpt,rgpt,0,first letter,0
+40803,neurips_2025/27154_Towards-Irreversible-Attack-Fooling-Scene-Text-Recognition-via-Multi-Population-Coevolution-Search,gpt-4o-mini,gpt,transposition,GPT,PGT,0,first letter,0
+16540,iclr_2025/4149_LASER-A-Neuro-Symbolic-Framework-for-Learning-Spatio-Temporal-Scene-Graphs-with-Weak-Supervision,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+16034,iclr_2025/2156_mPLUG-Owl3-Towards-Long-Image-Sequence-Understanding-in-Multi-Modal-Large-Language-Models,gpt-4,gpt,transposition,GPT,GTP,1,,1
+39183,neurips_2025/18973_Matryoshka-Pilot-Learning-to-Drive-Black-Box-LLMs-with-LLMs,gpt-3.5-turbo,turbo,transposition,turbo,turob,3,,1
+24061,icml_2024/ICML_2024_WARM,gpt-3,gpt,insertion,GPT,GPST,2,three letter non transposition,0
+40154,neurips_2025/23462_C3PO-Optimized-Large-Language-Model-Cascades-with-Probabilistic-Cost-Constraints-for-Reasoning,gpt-4o-mini,gpt,substitution,GPT,GBT,1,three letter non transposition,0
+9546,aaai_2025/AAAI_2025_35063,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+12965,iclr_2024/ICLR2024_poster,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+22548,icml_2024/ICML_2024_LLM,gpt-3.5-turbo,gpt,substitution,GPT,GJT,1,three letter non transposition,0
+39412,neurips_2025/19797_Precise-Information-Control-in-Long-Form-Text-Generation,claude-3,claude,transposition,Claude,Cluade,2,,1
+35409,neurips_2024/NeurIPS_2024_94ef721705ea95d6981632be62bb66e2,gpt-4v,gpt,deletion,GPT,PT,0,first letter,0
+42175,neurips_2025/9063_Hallucination-at-a-Glance-Controlled-Visual-Edits-and-Fine-Grained-Multimodal-Learning,claude-3-7-sonnet,sonnet,transposition,Sonnet,Snonet,1,,1
+27831,neurips_2022/NeurIPS_2022_3b54ff26ae928fb2f111198c75f6a7e3,gpt-3,gpt,deletion,GPT,PT,0,first letter,0
+22458,icml_2024/ICML_2024_In,gpt-4,gpt,substitution,GPT,LPT,0,first letter,0
+13999,iclr_2024/ICLR2024_poster,gpt-3.5-turbo,gpt,insertion,GPT,GJPT,1,three letter non transposition,0
+9481,aaai_2025/AAAI_2025_35048,gpt-4o-mini,gpt,insertion,GPT,GPRT,2,three letter non transposition,0
+22673,icml_2024/ICML_2024_Linear,gpt-4,gpt,insertion,GPT,GPTL,3,three letter non transposition,0
+26745,icml_2025/7905_The-Jailbreak-Tax-How-Useful-are-Your-Jailbreak-Outputs,claude-3-5-haiku,claude,substitution,Claude,Cleude,2,,1
+42151,neurips_2025/8679_ChunkKV-Semantic-Preserving-KV-Cache-Compression-for-Efficient-Long-Context-LLM-Inference,gpt-4o-mini,gpt,transposition,GPT,PGT,0,first letter,0
+39530,neurips_2025/20862_Streaming-Audio-Generation-from-Discrete-Tokens-via-Streaming-Flow-Matching,gpt-4o,gpt,transposition,GPT,PGT,0,first letter,0
+34050,neurips_2024/NeurIPS_2024_3dd7c683eddc14f8cabcd6ce8d48cd41,gpt-3.5,gpt,insertion,GPT,GPFT,2,three letter non transposition,0
+23508,icml_2024/ICML_2024_S2IP,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+14100,iclr_2024/ICLR2024_poster,gpt-3.5-turbo,gpt,substitution,GPT,APT,0,first letter,0
+26041,icml_2025/4801_R-I-P-Better-Models-by-Survival-of-the-Fittest-Prompts,gpt-4-turbo,gpt,deletion,GPT,GP,2,three letter non transposition,0
+42274,neurips_2025/9627_KScope-A-Framework-for-Characterizing-the-Knowledge-Status-of-Language-Models,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+31094,neurips_2023/NeurIPS_2023_58692a1701314e09cbd7a5f5f3871cc9,gpt-3,gpt,insertion,GPT,GOPT,1,three letter non transposition,0
+36820,neurips_2024/NeurIPS_2024_e8aad0aaa1309659a7d7e4c21202d9d0,gpt-4-turbo,gpt,insertion,GPT,GPTK,3,three letter non transposition,0
+21793,icml_2024/ICML_2024_ConTextual,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+33701,neurips_2024/NeurIPS_2024_2c30a37c75f062e0bf79297c73db8c6c,gpt-3,gpt,transposition,GPT,GTP,1,,1
+15168,iclr_2025/11401_KGARevion-An-AI-Agent-for-Knowledge-Intensive-Biomedical-QA,gpt-4-turbo,gpt,insertion,GPT,GPTY,3,three letter non transposition,0
+37715,neurips_2025/12568_Generative-RLHF-V-Learning-Principles-from-Multi-modal-Human-Preference,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+25050,icml_2025/15061_ReVISE-Learning-to-Refine-at-Test-Time-via-Intrinsic-Self-Verification,gpt-4o,gpt,deletion,GPT,PT,0,first letter,0
+36588,neurips_2024/NeurIPS_2024_dcebcd32dfabf7c917692c8a9855a351,gpt-4v,gpt,substitution,GPT,YPT,0,first letter,0
+34735,neurips_2024/NeurIPS_2024_6be46e85b1e3ff727c107f2673ce8027,gpt-4v,gpt,deletion,GPT,GP,2,three letter non transposition,0
+6685,aaai_2025/AAAI_2025_32301,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+39893,neurips_2025/22400_Adaptive-Prediction-Powered-AutoEval-with-Reliability-and-Efficiency-Guarantees,gpt-4.1,gpt,transposition,GPT,PGT,0,first letter,0
+6294,aaai_2024/AAAI_2024_30267,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+39627,neurips_2025/20688_LLM-Driven-Treatment-Effect-Estimation-Under-Inference-Time-Text-Confounding,gpt-3.5-turbo,gpt,substitution,GPT,GPL,2,three letter non transposition,0
+5061,aaai_2024/AAAI_2024_29263,gpt-3.5-turbo-0613,gpt,deletion,gpt,pt,0,first letter,0
+18584,icml_2022/ICML_2022_Controlling,gpt-3,gpt,substitution,GPT,UPT,0,first letter,0
+24995,icml_2025/14430_Understanding-Synthetic-Context-Extension-via-Retrieval-Heads,gpt-4o-mini,gpt,deletion,GPT,GT,1,three letter non transposition,0
+35520,neurips_2024/NeurIPS_2024_9c43057f39d49b8b5c989cc1aac70ab7,claude-2,claude,transposition,claude,calude,1,,1
+38621,neurips_2025/16336_RePO-Understanding-Preference-Learning-Through-ReLU-Based-Optimization,gpt-4,gpt,insertion,GPT,GPTW,3,three letter non transposition,0
+12714,iclr_2024/ICLR2024_poster,gpt-3,gpt,insertion,GPT,GJPT,1,three letter non transposition,0
+36756,neurips_2024/NeurIPS_2024_ea888178abdb6fc233226d12321d754f,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+16565,iclr_2025/3924_A3D-Does-Diffusion-Dream-about-3D-Alignment,gpt-4o,gpt,substitution,GPT,GET,1,three letter non transposition,0
+9362,aaai_2025/AAAI_2025_34929,gpt-4,gpt,substitution,GPT,GCT,1,three letter non transposition,0
+17981,iclr_2025/9126_MaskGCT-Zero-Shot-Text-to-Speech-with-Masked-Generative-Codec-Transformer,gpt-4o-mini,gpt,substitution,GPT,GOT,1,three letter non transposition,0
+16849,iclr_2025/5022_SAFREE-Training-Free-and-Adaptive-Guard-for-Safe-Text-to-Image-And-Video-Generation,gpt-4o,gpt,substitution,GPT,GBT,1,three letter non transposition,0
+25948,icml_2025/4631_WildChat-50M-A-Deep-Dive-Into-the-Role-of-Synthetic-Data-in-Post-Training,gpt-3.5,gpt,insertion,GPT,GPTB,3,three letter non transposition,0
+37240,neurips_2025/0394_UniPixel-Unified-Object-Referring-and-Segmentation-for-Pixel-Level-Visual-Reasoning,gpt-4o-mini,gpt,transposition,GPT,GTP,1,,1
+39550,neurips_2025/20205_Bridging-Human-and-LLM-Judgments-Understanding-and-Narrowing-the-Gap,gpt-4.1-nano,gpt,substitution,GPT,GMT,1,three letter non transposition,0
+41761,neurips_2025/6806_GoRA-Gradient-driven-Adaptive-Low-Rank-Adaptation,gemini-1.5-pro,gemini,transposition,Gemini,eGmini,0,first letter,0
+35237,neurips_2024/NeurIPS_2024_8cb564df771e9eacbfe9d72bd46a24a9,gemini-1.0-pro,gemini,insertion,Gemini,Geminic,6,,1
+26772,icml_2025/8216_Contrastive-Localized-Language-Image-Pre-Training,gpt-4o,gpt,deletion,gpt,pt,0,first letter,0
+40061,neurips_2025/22995_Timely-Clinical-Diagnosis-through-Active-Test-Selection,gpt-4o-mini,gpt,substitution,GPT,GMT,1,three letter non transposition,0
+9388,aaai_2025/AAAI_2025_34955,gpt-4,gpt,insertion,GPT,FGPT,0,first letter,0
+39905,neurips_2025/22381_GRIT-Teaching-MLLMs-to-Think-with-Images,gpt-4o,gpt,substitution,GPT,CPT,0,first letter,0
+17486,iclr_2025/7256_CofCA-A-STEP-WISE-Counterfactual-Multi-hop-QA-benchmark,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+25126,icml_2025/14934_BalancEdit-Dynamically-Balancing-the-Generality-Locality-Trade-off-in-Multi-modal-Model-Editing,gpt-4,gpt,insertion,GPT,OGPT,0,first letter,0
+32980,neurips_2023/NeurIPS_2023_f751c6f8bfb52c60f43942896fe65904,gpt-3.5,gpt,deletion,GPT,GP,2,three letter non transposition,0
+12746,iclr_2024/ICLR2024_poster,text-bison,bison,insertion,bison,bsison,1,,1
+41319,neurips_2025/4691_Selftok-Zero-Reinforcement-Learning-for-Visual-Generation-via-Discrete-and-Autoregressive-Visual-Tokens,gpt-4o,gpt,substitution,GPT,GPX,2,three letter non transposition,0
+8637,aaai_2025/AAAI_2025_34183,gpt-4-turbo,turbo,substitution,Turbo,Turbl,4,,1
+8999,aaai_2025/AAAI_2025_34615,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+37121,neurips_2025/0398_Exploring-the-Limits-of-Vision-Language-Action-Manipulation-in-Cross-task-Generalization,gpt-4o,gpt,insertion,GPT,GPTI,3,three letter non transposition,0
+17435,iclr_2025/6633_PathGen-1-6M-1-6-Million-Pathology-Image-text-Pairs-Generation-through-Multi-agent-Collaboration,gpt-4,gpt,insertion,GPT,NGPT,0,first letter,0
+35310,neurips_2024/NeurIPS_2024_85f1225db986e629289f402c46eff1a4,gpt-3.5,gpt,transposition,GPT,GTP,1,,1
+36778,neurips_2024/NeurIPS_2024_e0f393e7980a24fd12fa6f15adfa25fb,gpt-4o,gpt,insertion,GPT,GPQT,2,three letter non transposition,0
+16016,iclr_2025/1997_FormalAlign-Automated-Alignment-Evaluation-for-Autoformalization,gpt-4,gpt,transposition,GPT,GTP,1,,1
+17672,iclr_2025/7925_Eliminating-Position-Bias-of-Language-Models-A-Mechanistic-Approach,gpt-4-0125-preview,gpt,deletion,GPT,PT,0,first letter,0
+34784,neurips_2024/NeurIPS_2024_71c9eb0913e6c7fda3afd69c914b1a0c,gpt-4,gpt,substitution,GPT,MPT,0,first letter,0
+30483,neurips_2023/NeurIPS_2023_32ebb6b560ee58abbdae834e5f37cb5d,gpt-3,gpt,transposition,GPT,GTP,1,,1
+15362,iclr_2025/12444_Explore-Theory-of-Mind-program-guided-adversarial-data-generation-for-theory-of-mind-reasoning,gpt-4o,gpt,substitution,GPT,SPT,0,first letter,0
+25282,icml_2025/15802_Bongard-in-Wonderland-Visual-Puzzles-that-Still-Make-AI-Go-Mad,gpt-4o,gpt,insertion,GPT,GYPT,1,three letter non transposition,0
+21621,icml_2024/ICML_2024_CRUXEval,gpt-4,gpt,substitution,GPT,ZPT,0,first letter,0
+42314,neurips_2025/9279_ImageSentinel-Protecting-Visual-Datasets-from-Unauthorized-Retrieval-Augmented-Image-Generation,gpt-4o,gpt,substitution,GPT,KPT,0,first letter,0
+34545,neurips_2024/NeurIPS_2024_5f1b350fc0c2affd56f465faa36be343,gpt-3.5,gpt,substitution,GPT,GJT,1,three letter non transposition,0
+33152,neurips_2024/NeurIPS_2024_058373e239c542eae6cb796e4dc521da,claude-3-opus,opus,deletion,Opus,Ops,2,,0
+37122,neurips_2025/0417_Few-Shot-Learning-from-Gigapixel-Images-via-Hierarchical-Vision-Language-Alignment-and-Modeling,gpt-4o,gpt,insertion,GPT,GPTB,3,three letter non transposition,0
+16979,iclr_2025/5592_From-Commands-to-Prompts-LLM-based-Semantic-File-System-for-AIOS,gpt-4o-mini,gpt,insertion,GPT,GPTU,3,three letter non transposition,0
+14035,iclr_2024/ICLR2024_poster,gpt-3.5,gpt,substitution,GPT,GUT,1,three letter non transposition,0
+25745,icml_2025/3600_CoSER-Coordinating-LLM-Based-Persona-Simulation-of-Established-Roles,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+36929,neurips_2024/NeurIPS_2024_f26d4fbaf7dfa115f1d4b3f104e26bce,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+40988,neurips_2025/28363_SAFEPATH-Preventing-Harmful-Reasoning-in-Chain-of-Thought-via-Early-Alignment,gpt-4o,gpt,insertion,GPT,GPIT,2,three letter non transposition,0
+13815,iclr_2024/ICLR2024_poster,gpt-4,gpt,substitution,GPT,EPT,0,first letter,0
+9134,aaai_2025/AAAI_2025_35111,gpt-4,gpt,substitution,GPT,GIT,1,three letter non transposition,0
+24413,icml_2025/11420_A-Theoretical-Study-of-Hyper-Self-Attention-through-the-Lens-of-Interactions-Representation-Training-Generalization,gpt-3,gpt,deletion,GPT,PT,0,first letter,0
+40629,neurips_2025/24864_Self-Iterative-Label-Refinement-via-Robust-Unlabeled-Learning,gpt-4o,gpt,insertion,GPT,JGPT,0,first letter,0
+24721,icml_2025/12728_An-Architecture-Search-Framework-for-Inference-Time-Techniques,claude-3-5-sonnet,sonnet,insertion,Sonnet,Sonnfet,4,,1
+39552,neurips_2025/20522_Learning-Grouped-Lattice-Vector-Quantizers-for-Low-Bit-LLM-Compression,gpt-3,gpt,deletion,GPT,PT,0,first letter,0
+40372,neurips_2025/24790_Data-Selection-Matters-Towards-Robust-Instruction-Tuning-of-Large-Multimodal-Models,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+26027,icml_2025/5047_LOCATE-3D-Real-World-Object-Localization-via-Self-Supervised-Learning-in-3D,gpt-4o,gpt,substitution,GPT,TPT,0,first letter,0
+21617,icml_2024/ICML_2024_CLLMs,gpt-4,gpt,insertion,GPT,GPJT,2,three letter non transposition,0
+38037,neurips_2025/13239_On-Extending-Direct-Preference-Optimization-to-Accommodate-Ties,gpt-4,gpt,substitution,GPT,GAT,1,three letter non transposition,0
+15883,iclr_2025/1719_Scaling-Autonomous-Agents-via-Automatic-Reward-Modeling-And-Planning,gpt-4,gpt,transposition,GPT,GTP,1,,1
+21973,icml_2024/ICML_2024_DoRA,gpt-3.5-turbo,gpt,insertion,gpt,igpt,0,first letter,0
+9033,aaai_2025/AAAI_2025_34699,gpt-4,gpt,transposition,GPT,GTP,1,,1
+17543,iclr_2025/7487_SVBench-A-Benchmark-with-Temporal-Multi-Turn-Dialogues-for-Streaming-Video-Understanding,gpt-4,gpt,substitution,GPT,RPT,0,first letter,0
+24062,icml_2024/ICML_2024_WAVES,gpt-4v,gpt,substitution,GPT,GBT,1,three letter non transposition,0
+9151,aaai_2025/AAAI_2025_34778,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+10780,iclr_2023/ICLR_2023_1C,gpt-3,gpt,insertion,GPT,GGPT,0,first letter,0
+28558,neurips_2022/NeurIPS_2022_7b24015f3af598e1d9179f6e06353780,gpt-3,gpt,insertion,GPT,GBPT,1,three letter non transposition,0
+16843,iclr_2025/4996_DS-LLM-Leveraging-Dynamical-Systems-to-Enhance-Both-Training-and-Inference-of-Large-Language-Models,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+39600,neurips_2025/20812_Process-vs-Outcome-Reward-Which-is-Better-for-Agentic-RAG-Reinforcement-Learning,gpt-4o,gpt,insertion,GPT,NGPT,0,first letter,0
+27083,icml_2025/9440_PAK-UCB-Contextual-Bandit-An-Online-Learning-Approach-to-Prompt-Aware-Selection-of-Generative-Models-and-LLMs,claude-3-5-haiku,haiku,transposition,Haiku,Hiaku,1,,1
+27865,neurips_2022/NeurIPS_2022_4027fc4573ec9114182d1fef37a6321a,gpt-3,gpt,substitution,GPT,GAT,1,three letter non transposition,0
+9091,aaai_2025/AAAI_2025_34687,gpt-3.5,gpt,substitution,GPT,GZT,1,three letter non transposition,0
+21678,icml_2024/ICML_2024_CARTE,text-davinci-003,davinci,deletion,Davinci,Davini,5,,1
+17361,iclr_2025/6524_MMFakeBench-A-Mixed-Source-Multimodal-Misinformation-Detection-Benchmark-for-LVLMs,gpt-4v,gpt,deletion,GPT,PT,0,first letter,0
+32913,neurips_2023/NeurIPS_2023_fa1cfe4e956d85e016b1f8f49b189a0b,gpt-3.5-turbo,gpt,deletion,GPT,PT,0,first letter,0
+22420,icml_2024/ICML_2024_Improving,gpt-3,gpt,substitution,GPT,UPT,0,first letter,0
+16929,iclr_2025/5113_Scale-Free-Graph-Language-Models,gpt-3.5,gpt,transposition,GPT,GTP,1,,1
+39355,neurips_2025/19637_Understanding-Parametric-and-Contextual-Knowledge-Reconciliation-within-Large-Language-Models,gpt-4o,gpt,insertion,GPT,GLPT,1,three letter non transposition,0
+13102,iclr_2024/ICLR2024_poster,gpt-3.5,gpt,insertion,GPT,GPGT,2,three letter non transposition,0
+35914,neurips_2024/NeurIPS_2024_b3cff9947cde08b4fa70652cb8ac9209,gpt-3,gpt,insertion,GPT,NGPT,0,first letter,0
+39266,neurips_2025/19093_UniDomain-Pretraining-a-Unified-PDDL-Domain-from-Real-World-Demonstrations-for-Generalizable-Robot-Task-Planning,gpt-4.1,gpt,deletion,GPT,PT,0,first letter,0
+17586,iclr_2025/7575_Improving-Large-Language-Model-Planning-with-Action-Sequence-Similarity,gpt-4-turbo,gpt,deletion,GPT,PT,0,first letter,0
+40999,neurips_2025/3019_VideoREPA-Learning-Physics-for-Video-Generation-through-Relational-Alignment-with-Foundation-Models,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+34787,neurips_2024/NeurIPS_2024_71f7154547c748c8041505521ca433ab,gpt-4-turbo-2024-04-09,gpt,insertion,gpt,igpt,0,first letter,0
+40860,neurips_2025/28137_Mixing-Expert-Knowledge-Bring-Human-Thoughts-Back-To-the-Game-of-Go,claude-3-7-sonnet,claude,substitution,Claude,Claudf,5,,1
+32009,neurips_2023/NeurIPS_2023_acddda9cd6f310689f7657f947705a99,gpt-3,gpt,insertion,GPT,GPTP,3,three letter non transposition,0
+39804,neurips_2025/21842_Capturing-Polysemanticity-with-PRISM-A-Multi-Concept-Feature-Description-Framework,gemini-1.5-pro,gemini,transposition,Gemini,Gemnii,3,,1
+38581,neurips_2025/1565_MERIT-Multilingual-Semantic-Retrieval-with-Interleaved-Multi-Condition-Query,claude-3-5-sonnet,sonnet,deletion,Sonnet,Sonnt,4,,1
+14209,iclr_2024/ICLR2024_poster,gpt-3,gpt,substitution,GPT,GPZ,2,three letter non transposition,0
+22944,icml_2024/ICML_2024_Online,gpt-3.5-turbo,turbo,transposition,Turbo,uTrbo,0,first letter,0
+26873,icml_2025/8180_MELON-Provable-Defense-Against-Indirect-Prompt-Injection-Attacks-in-AI-Agents,gpt-4o,gpt,deletion,GPT,PT,0,first letter,0
+32532,neurips_2023/NeurIPS_2023_d842425e4bf79ba039352da0f658a906,gpt-3,gpt,transposition,GPT,GTP,1,,1
+39023,neurips_2025/18401_Generator-Mediated-Bandits-Thompson-Sampling-for-GenAI-Powered-Adaptive-Interventions,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+9427,aaai_2025/AAAI_2025_35084,gpt-4,gpt,insertion,GPT,GPST,2,three letter non transposition,0
+31164,neurips_2023/NeurIPS_2023_5fc47800ee5b30b8777fdd30abcaaf3b,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+31292,neurips_2023/NeurIPS_2023_764ba7236fb63743014fafbd87dd4f0e,gpt-5,gpt,transposition,GPT,GTP,1,,1
+9129,aaai_2025/AAAI_2025_34746,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+40537,neurips_2025/25145_Probabilistic-Reasoning-with-LLMs-for-Privacy-Risk-Estimation,gpt-4o,gpt,substitution,GPT,XPT,0,first letter,0
+36249,neurips_2024/NeurIPS_2024_cdcc6d47c1627350014a3076112ab824,claude-sonnet,sonnet,substitution,Sonnet,Nonnet,0,first letter,0
+15795,iclr_2025/14085_Video-Action-Differencing,claude-3-5-sonnet,sonnet,deletion,Sonnet,Sonet,3,,1
+40926,neurips_2025/28718_Reinforcement-Learning-with-Backtracking-Feedback,gemini-2.0,gemini,transposition,Gemini,Geimni,2,,1
+15625,iclr_2025/13333_Unveiling-the-Secret-Recipe-A-Guide-For-Supervised-Fine-Tuning-Small-LLMs,gpt-4,gpt,substitution,GPT,GPG,2,three letter non transposition,0
+16085,iclr_2025/2325_Can-One-Modality-Model-Synergize-Training-of-Other-Modality-Models,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+11673,iclr_2023/ICLR_2023_WZH7099tgfM,code-davinci-002,davinci,deletion,davinci,davici,4,,1
+14782,iclr_2025/0861_Streaming-Video-Question-Answering-with-In-context-Video-KV-Cache-Retrieval,gpt-4v,gpt,substitution,GPT,DPT,0,first letter,0
+22703,icml_2024/ICML_2024_Memory,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+35330,neurips_2024/NeurIPS_2024_91315fbb83ce353ae5538cba395f70d1,gpt-4-turbo,turbo,substitution,Turbo,Durbo,0,first letter,0
+6408,aaai_2024/AAAI_2024_30372,gpt-3.5,gpt,substitution,GPT,GHT,1,three letter non transposition,0
+21218,icml_2023/ICML_2023_Variational,gpt-3,gpt,deletion,GPT,PT,0,first letter,0
+18284,iclr_2025/9619_AutoBencher-Towards-Declarative-Benchmark-Construction,gpt-4-turbo,gpt,deletion,GPT,GT,1,three letter non transposition,0
+26217,icml_2025/6071_Core-Knowledge-Deficits-in-Multi-Modal-Language-Models,claude-3-5-sonnet,claude,deletion,Claude,Caude,1,,1
+23070,icml_2024/ICML_2024_Physics,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+21954,icml_2024/ICML_2024_Diversified,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+36732,neurips_2024/NeurIPS_2024_eb6281d3f2cfe2eb8b1307227d3677b3,gpt-3,gpt,substitution,GPT,GZT,1,three letter non transposition,0
+13228,iclr_2024/ICLR2024_poster,gpt-4,gpt,substitution,GPT,GPZ,2,three letter non transposition,0
+33184,neurips_2024/NeurIPS_2024_08f0b541b6eb47bdafebea3a09ad79e5,gpt-4,gpt,substitution,GPT,GPP,2,three letter non transposition,0
+14856,iclr_2025/10409_Beyond-Mere-Token-Analysis-A-Hypergraph-Metric-Space-Framework-for-Defending-Against-Socially-Engineered-LLM-Attacks,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+40483,neurips_2025/25201_Retrospective-In-Context-Learning-for-Temporal-Credit-Assignment-with-Large-Language-Models,gpt-4o-mini,gpt,deletion,GPT,PT,0,first letter,0
+16112,iclr_2025/2500_Growth-Inhibitors-for-Suppressing-Inappropriate-Image-Concepts-in-Diffusion-Models,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+17859,iclr_2025/8517_AVHBench-A-Cross-Modal-Hallucination-Benchmark-for-Audio-Visual-Large-Language-Models,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+24978,icml_2025/13531_What-can-large-language-models-do-for-sustainable-food,gemini-1.5-pro,gemini,deletion,Gemini,Gemin,5,,1
+30392,neurips_2023/NeurIPS_2023_2aa9b18b9ab37b0ab1fdaae46fb781d4,gpt-4,gpt,insertion,GPT,GMPT,1,three letter non transposition,0
+29267,neurips_2022/NeurIPS_2022_c529dba08a146ea8d6cf715ae8930cbe,gpt-3,gpt,insertion,GPT,PGPT,0,first letter,0
+16295,iclr_2025/2737_The-Labyrinth-of-Links-Navigating-the-Associative-Maze-of-Multi-modal-LLMs,gemini-1.5-flash,gemini,insertion,Gemini,Geminia,6,,1
+15227,iclr_2025/11647_Can-We-Trust-Embodied-Agents-Exploring-Backdoor-Attacks-against-Embodied-LLM-Based-Decision-Making-Systems,gpt-3.5,gpt,substitution,GPT,GTT,1,three letter non transposition,0
+16387,iclr_2025/3815_On-the-Modeling-Capabilities-of-Large-Language-Models-for-Sequential-Decision-Making,gemini-pro,gemini,substitution,Gemini,Gemmni,3,,1
+38788,neurips_2025/1707_R1-ShareVL-Incentivizing-Reasoning-Capabilities-of-Multimodal-Large-Language-Models-via-Share-GRPO,claude-3-7-sonnet,sonnet,deletion,Sonnet,Snnet,1,,1
+23848,icml_2024/ICML_2024_Trustworthy,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+5510,aaai_2024/AAAI_2024_29739,gpt-3.5,gpt,deletion,GPT,GT,1,three letter non transposition,0
+16165,iclr_2025/2914_TRACE-Temporal-Grounding-Video-LLM-via-Causal-Event-Modeling,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+10414,iclr_2022/ICLR_2022_nZeVKeeFYf9,gpt-3,gpt,transposition,GPT,GTP,1,,1
+33542,neurips_2024/NeurIPS_2024_1c9c85bae6161d52182d0fe2f3640512,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+15715,iclr_2025/13162_ExACT-Teaching-AI-Agents-to-Explore-with-Reflective-MCTS-and-Exploratory-Learning,gpt-4o-mini,gpt,transposition,GPT,GTP,1,,1
+41652,neurips_2025/6578_ChemOrch-Empowering-LLMs-with-Chemical-Intelligence-via-Groundbreaking-Synthetic-Instructions,claude-3-5-haiku,haiku,substitution,haiku,hciku,1,,1
+17082,iclr_2025/5863_Personalized-Representation-from-Personalized-Generation,gpt-4,gpt,insertion,GPT,GGPT,1,three letter non transposition,0
+35083,neurips_2024/NeurIPS_2024_7fa5a377b7ffabcce43cd00231bb3f9c,gpt-4,gpt,transposition,GPT,GTP,1,,1
+13374,iclr_2024/ICLR2024_poster,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+34696,neurips_2024/NeurIPS_2024_6a2e30664b9647f97d7b9275358d083c,gpt-3.5-turbo,gpt,insertion,GPT,AGPT,0,first letter,0
+17796,iclr_2025/8278_Sufficient-Context-A-New-Lens-on-Retrieval-Augmented-Generation-Systems,gemini-1.5-pro,gemini,substitution,Gemini,Gemioi,4,,1
+35131,neurips_2024/NeurIPS_2024_871ed095b734818cfba48db6aeb25a62,gpt-4,gpt,insertion,GPT,GPTJ,3,three letter non transposition,0
+30425,neurips_2023/NeurIPS_2023_3819a070922cc0d19f3d66ce108f28e0,gpt-3,gpt,insertion,GPT,GPRT,2,three letter non transposition,0
+21232,icml_2023/ICML_2023_Training,gpt-3,gpt,substitution,GPT,GTT,1,three letter non transposition,0
+35678,neurips_2024/NeurIPS_2024_aea8bdc42d8ba3a67a69b3f18be93f69,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+38781,neurips_2025/17027_Weak-to-Strong-Generalization-under-Distribution-Shifts,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+11165,iclr_2023/ICLR_2023_Hu4r,text-davinci-003,davinci,substitution,davinci,davisci,4,,1
+26093,icml_2025/5627_WMarkGPT-Watermarked-Image-Understanding-via-Multimodal-Large-Language-Models,gpt-4o,gpt,insertion,GPT,GPTC,3,three letter non transposition,0
+7999,aaai_2025/AAAI_2025_33555,text-davinci-003,davinci,insertion,davinci,davincbi,6,,1
+37663,neurips_2025/11810_CORE-Reducing-UI-Exposure-in-Mobile-Agents-via-Collaboration-Between-Cloud-and-Local-LLMs,gpt-4o,gpt,transposition,GPT,PGT,0,first letter,0
+37128,neurips_2025/0463_Afterburner-Reinforcement-Learning-Facilitates-Self-Improving-Code-Efficiency-Optimization,gpt-4o,gpt,substitution,GPT,DPT,0,first letter,0
+41880,neurips_2025/7600_GeoCAD-Local-Geometry-Controllable-CAD-Generation-with-Large-Language-Models,gpt-4o,gpt,deletion,GPT,PT,0,first letter,0
+23050,icml_2024/ICML_2024_Position,gpt-4,gpt,transposition,GPT,PGT,0,first letter,0
+23345,icml_2024/ICML_2024_Revisiting,gpt-3.5,gpt,insertion,GPT,JGPT,0,first letter,0
+22680,icml_2024/ICML_2024_LoRA,gpt-4,gpt,substitution,GPT,GPW,2,three letter non transposition,0
+25146,icml_2025/15093_Improving-LLM-Safety-Alignment-with-Dual-Objective-Optimization,gpt-4o-mini,gpt,transposition,gpt,gtp,1,,1
+34752,neurips_2024/NeurIPS_2024_68bad5506f0f9eea7ae75f01ae00d5e2,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+32654,neurips_2023/NeurIPS_2023_dba8fa689ede9e56cbcd4f719def38fb,gpt-3.5-turbo,turbo,substitution,turbo,tusbo,2,,1
+5538,aaai_2024/AAAI_2024_29767,gpt-3.5,gpt,deletion,gpt,gp,2,three letter non transposition,0
+39302,neurips_2025/19342_Beyond-Components-Singular-Vector-Based-Interpretability-of-Transformer-Circuits,gpt-3,gpt,deletion,GPT,GT,1,three letter non transposition,0
+10426,iclr_2022/ICLR_2022_fVu3o,gpt-3,gpt,transposition,GPT,GTP,1,,1
+41765,neurips_2025/6836_Red-Teaming-Text-to-Image-Systems-by-Rule-based-Preference-Modeling,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+15379,iclr_2025/12207_Eliciting-Human-Preferences-with-Language-Models,gpt-4,gpt,substitution,GPT,ZPT,0,first letter,0
+30684,neurips_2023/NeurIPS_2023_407106f4b56040b2e8dcad75a6e461e5,gpt-4,gpt,substitution,GPT,GPX,2,three letter non transposition,0
+18130,iclr_2025/9488_CAKE-Cascading-and-Adaptive-KV-Cache-Eviction-with-Layer-Preferences,claude-3,claude,insertion,Claude,Claxude,3,,1
+25187,icml_2025/14551_LMRL-Gym-Benchmarks-for-Multi-Turn-Reinforcement-Learning-with-Language-Models,text-davinci-003,davinci,transposition,davinci,daivnci,2,,1
+37956,neurips_2025/13390_Janus-Pro-R1-Advancing-Collaborative-Visual-Comprehension-and-Generation-via-Reinforcement-Learning,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+36742,neurips_2024/NeurIPS_2024_e52e4de8689a9955b6d3ff421d019387,gpt-3.5-turbo,turbo,insertion,turbo,turabo,3,,1
+39603,neurips_2025/20743_SPRO-Improving-Image-Generation-via-Self-Play,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+36373,neurips_2024/NeurIPS_2024_d3a230d716e65afab578a8eb31a8d25f,gpt-4,gpt,transposition,GPT,GTP,1,,1
+30137,neurips_2023/NeurIPS_2023_0764db1151b936aca59249e2c1386101,gpt-4,gpt,insertion,GPT,GPST,2,three letter non transposition,0
+15850,iclr_2025/1623_Ensembles-of-Low-Rank-Expert-Adapters,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+15571,iclr_2025/13219_Physics-of-Language-Models-Part-3-2-Knowledge-Manipulation,gemini-2.0,gemini,transposition,Gemini,Gemiin,4,,1
+40298,neurips_2025/24258_Grammars-of-Formal-Uncertainty-When-to-Trust-LLMs-in-Automated-Reasoning-Tasks,gemini-flash,gemini,substitution,Gemini,Gemizi,4,,1
+34580,neurips_2024/NeurIPS_2024_5eceb48c3bc8b5d936c05ff8e2ece65e,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+35025,neurips_2024/NeurIPS_2024_7f1f0218e45f5414c79c0679633e47bc,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+14269,iclr_2024/ICLR2024_spotlight,gpt-4,gpt,transposition,GPT,GTP,1,,1
+9090,aaai_2025/AAAI_2025_34676,gpt-4o,gpt,substitution,GPT,GST,1,three letter non transposition,0
+8959,aaai_2025/AAAI_2025_34585,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+24931,icml_2025/14019_ELEMENTAL-Interactive-Learning-from-Demonstrations-and-Vision-Language-Models-for-Reward-Design-in-Robotics,gpt-4o,gpt,insertion,GPT,GKPT,1,three letter non transposition,0
+42010,neurips_2025/8232_Let-LRMs-Break-Free-from-Overthinking-via-Self-Braking-Tuning,gemini-2.0-flash-thinking,gemini,transposition,Gemini,Geimni,2,,1
+30970,neurips_2023/NeurIPS_2023_5edb57c05c81d04beb716ef1d542fe9e,gpt-3.5,gpt,transposition,GPT,GTP,1,,1
+26526,icml_2025/7217_AutoAdvExBench-Benchmarking-Autonomous-Exploitation-of-Adversarial-Example-Defenses,gpt-4o,gpt,insertion,GPT,NGPT,0,first letter,0
+36651,neurips_2024/NeurIPS_2024_e94c57064dd5740c117b453bde8404c9,gpt-3,gpt,insertion,GPT,DGPT,0,first letter,0
+16917,iclr_2025/4910_Learning-to-Clarify-Multi-turn-Conversations-with-Action-Based-Contrastive-Self-Training,gemini-flash,gemini,transposition,Gemini,Gemiin,4,,1
+25092,icml_2025/14607_SparseLoRA-Accelerating-LLM-Fine-Tuning-with-Contextual-Sparsity,gpt-4,gpt,substitution,GPT,GPQ,2,three letter non transposition,0
+38583,neurips_2025/15661_MISA-Memory-Efficient-LLMs-Optimization-with-Module-wise-Importance-Sampling,gpt-3.5-turbo,gpt,insertion,GPT,GPPT,1,three letter non transposition,0
+34719,neurips_2024/NeurIPS_2024_6801fa3fd290229efc490ee0cf1c5687,gpt-4,gpt,insertion,GPT,GNPT,1,three letter non transposition,0
+24717,icml_2025/12671_Visual-Graph-Arena-Evaluating-Visual-Conceptualization-of-Vision-and-Multimodal-Large-Language-Models,claude-3-5-sonnet,sonnet,insertion,Sonnet,Sonnbet,4,,1
+9214,aaai_2025/AAAI_2025_34761,gpt-3,gpt,transposition,GPT,GTP,1,,1
+17210,iclr_2025/6356_VICtoR-Learning-Hierarchical-Vision-Instruction-Correlation-Rewards-for-Long-horizon-Manipulation,gpt-4v,gpt,deletion,GPT,GP,2,three letter non transposition,0
+42092,neurips_2025/8462_AffordBot-3D-Fine-grained-Embodied-Reasoning-via-Multimodal-Large-Language-Models,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+5735,aaai_2024/AAAI_2024_29917,gpt-3,gpt,insertion,GPT,GPET,2,three letter non transposition,0
+15676,iclr_2025/13581_Knowledge-Entropy-Decay-during-Language-Model-Pretraining-Hinders-New-Knowledge-Acquisition,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+18375,icml_2022/ICML_2022_Active,gpt-3,gpt,deletion,GPT,GT,1,three letter non transposition,0
+21411,icml_2024/ICML_2024_Adaptive,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+12378,iclr_2024/ICLR2024_poster,gpt-3.5,gpt,transposition,GPT,GTP,1,,1
+38703,neurips_2025/16694_Controlling-Thinking-Speed-in-Reasoning-Models,gpt-4o,gpt,substitution,GPT,TPT,0,first letter,0
+37302,neurips_2025/1004_L-MTP-Leap-Multi-Token-Prediction-Beyond-Adjacent-Context-for-Large-Language-Models,text-davinci-003,davinci,insertion,davinci,davinwci,5,,1
+41998,neurips_2025/7925_Partition-to-Evolve-Niching-enhanced-Evolution-with-LLMs-for-Automated-Algorithm-Discovery,gpt-4o-mini,gpt,insertion,GPT,GTPT,1,three letter non transposition,0
+39805,neurips_2025/21843_When-Less-Language-is-More-Language-Reasoning-Disentanglement-Makes-LLMs-Better-Multilingual-Reasoners,gpt-3.5-turbo,gpt,substitution,GPT,OPT,0,first letter,0
+37807,neurips_2025/11966_MIRAGE-Assessing-Hallucination-in-Multimodal-Reasoning-Chains-of-MLLM,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+25611,icml_2025/3057_Teaching-Language-Models-to-Critique-via-Reinforcement-Learning,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+16561,iclr_2025/3910_Distributed-Speculative-Inference-DSI-Speculation-Parallelism-for-Provably-Faster-Lossless-Language-Model-Inference,gpt-3,gpt,substitution,GPT,GPE,2,three letter non transposition,0
+7855,aaai_2025/AAAI_2025_33421,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+32228,neurips_2023/NeurIPS_2023_b8c90b65739ae8417e61eadb521f63d5,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+9731,iclr_2022/ICLR_2022_6PvWo1kEvlT,gpt-3,gpt,substitution,GPT,GLT,1,three letter non transposition,0
+14693,iclr_2025/0433_Hierarchically-Encapsulated-Representation-for-Protocol-Design-in-Self-Driving-Labs,gpt-4o-mini,gpt,deletion,gpt,gp,2,three letter non transposition,0
+39101,neurips_2025/18116_Automatic-Auxiliary-Task-Selection-and-Adaptive-Weighting-Boost-Molecular-Property-Prediction,gemini-2.0,gemini,deletion,Gemini,Gemin,5,,1
+37568,neurips_2025/11564_Unified-Reinforcement-and-Imitation-Learning-for-Vision-Language-Models,claude-3-5-sonnet,claude,insertion,Claude,Claudce,5,,1
+23513,icml_2024/ICML_2024_StackSight,gpt-4-0125-preview,gpt,transposition,gpt,pgt,0,first letter,0
+27309,neurips_2022/NeurIPS_2022_11332b6b6cf4485b84afadb1352d3a9a,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+34860,neurips_2024/NeurIPS_2024_7755fafa64beceac16d3eab17f8ed3d6,gpt-3.5,gpt,transposition,GPT,PGT,0,first letter,0
+30464,neurips_2023/NeurIPS_2023_30e15e5941ae0cdab7ef58cc8d59a4ca,gpt-3.5-turbo,turbo,substitution,Turbo,Txrbo,1,,1
+36354,neurips_2024/NeurIPS_2024_cac9e747a1d480c78312226959566cef,gpt-4-turbo,turbo,deletion,Turbo,Tubo,2,,1
+16911,iclr_2025/4894_WizardMath-Empowering-Mathematical-Reasoning-for-Large-Language-Models-via-Reinforced-Evol-Instruct,gpt-3.5-turbo,turbo,deletion,Turbo,Turb,4,,1
+13489,iclr_2024/ICLR2024_poster,gpt-3.5-turbo-instruct,turbo,insertion,turbo,turbon,5,,1
+25761,icml_2025/3467_Cannot-See-the-Forest-for-the-Trees-Invoking-Heuristics-and-Biases-to-Elicit-Irrational-Choices-of-LLMs,gpt-4,gpt,insertion,GPT,GPBT,2,three letter non transposition,0
+23760,icml_2024/ICML_2024_Training,gpt-3.5,gpt,deletion,gpt,pt,0,first letter,0
+36904,neurips_2024/NeurIPS_2024_f39931608cdc52d7d9f8ba7003af9136,gpt-4,gpt,substitution,GPT,FPT,0,first letter,0
+38845,neurips_2025/17017_texttt-G1-Teaching-LLMs-to-Reason-on-Graphs-with-Reinforcement-Learning,gpt-4o,gpt,deletion,GPT,PT,0,first letter,0
+34325,neurips_2024/NeurIPS_2024_4eff61b79274124bc71efe2ee9772f95,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+15154,iclr_2025/11289_Semantic-Temporal-Abstraction-via-Vision-Language-Model-Guidance-for-Efficient-Reinforcement-Learning,gpt-4o,gpt,substitution,GPT,CPT,0,first letter,0
+9505,aaai_2025/AAAI_2025_35420,gpt-4o,gpt,substitution,GPT,GOT,1,three letter non transposition,0
+12532,iclr_2024/ICLR2024_poster,gpt-3.5,gpt,transposition,GPT,PGT,0,first letter,0
+41278,neurips_2025/4217_From-Self-Check-to-Consensus-Bayesian-Strategic-Decoding-in-Large-Language-Models,gpt-3,gpt,transposition,GPT,PGT,0,first letter,0
+25161,icml_2025/14984_Contradiction-Retrieval-via-Contrastive-Learning-with-Sparsity,gpt-4,gpt,insertion,GPT,GPTO,3,three letter non transposition,0
+40166,neurips_2025/23544_SPRINT-Enabling-Interleaved-Planning-and-Parallelized-Execution-in-Reasoning-Models,gpt-4o-mini,gpt,transposition,GPT,PGT,0,first letter,0
+15967,iclr_2025/2072_Is-In-Context-Learning-Sufficient-for-Instruction-Following-in-LLMs,gpt-4-turbo,turbo,transposition,Turbo,Turob,3,,1
+38790,neurips_2025/17088_Leveraging-Importance-Sampling-to-Detach-Alignment-Modules-from-Large-Language-Models,gpt-4,gpt,substitution,GPT,KPT,0,first letter,0
+33964,neurips_2024/NeurIPS_2024_3578fd44b2381db12bf16e28a667c934,gpt-3.5-turbo,turbo,transposition,Turbo,uTrbo,0,first letter,0
+36024,neurips_2024/NeurIPS_2024_bce96750dcb64f3257ceabadf0b9c9bf,gpt-4,gpt,substitution,GPT,GAT,1,three letter non transposition,0
+15590,iclr_2025/12867_SWE-bench-Multimodal-Do-AI-Systems-Generalize-to-Visual-Software-Domains,claude-3-5-sonnet-20240620,claude,substitution,claude,clhude,2,,1
+39541,neurips_2025/20172_InfiniPot-V-Memory-Constrained-KV-Cache-Compression-for-Streaming-Video-Understanding,gemini-2.0,gemini,transposition,Gemini,Geimni,2,,1
+38243,neurips_2025/14233_Toward-Human-Deictic-Gesture-Target-Estimation,gpt-4o,gpt,substitution,GPT,GQT,1,three letter non transposition,0
+24850,icml_2025/13392_EmbodiedBench-Comprehensive-Benchmarking-Multi-modal-Large-Language-Models-for-Vision-Driven-Embodied-Agents,gemini-2.0-flash,gemini,deletion,Gemini,Gemin,5,,1
+32035,neurips_2023/NeurIPS_2023_b16e6de5fbbdcb2df237aa66b302bc17,gpt-3,gpt,substitution,GPT,RPT,0,first letter,0
+39165,neurips_2025/18177_Enhancing-Training-Data-Attribution-with-Representational-Optimization,text-davinci-003,davinci,insertion,davinci,davvinci,2,,1
+42316,neurips_2025/9845_Conflict-Aware-Knowledge-Editing-in-the-Wild-Semantic-Augmented-Graph-Representation-for-Unstructured-Text,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+25303,icml_2025/15674_Fine-Grained-Captioning-of-Long-Videos-through-Scene-Graph-Consolidation,gpt-4o-mini,gpt,deletion,GPT,PT,0,first letter,0
+32845,neurips_2023/NeurIPS_2023_f26119b4ffe38c24d97e4c49d334b99e,gpt-3,gpt,deletion,GPT,GT,1,three letter non transposition,0
+40539,neurips_2025/25173_Score-informed-Neural-Operator-for-Enhancing-Ordering-based-Causal-Discovery,gpt-4o,gpt,substitution,GPT,DPT,0,first letter,0
+24529,icml_2025/12153_Testing-the-Limits-of-Fine-Tuning-for-Improving-Visual-Cognition-in-Vision-Language-Models,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+22755,icml_2024/ICML_2024_NExT,gpt-4,gpt,deletion,GPT,GP,2,three letter non transposition,0
+5755,aaai_2024/AAAI_2024_29896,gpt-4,gpt,insertion,GPT,GMPT,1,three letter non transposition,0
+21781,icml_2024/ICML_2024_Collage,gpt-4,gpt,insertion,GPT,GFPT,1,three letter non transposition,0
+21503,icml_2024/ICML_2024_Agent,gpt-4v,gpt,deletion,GPT,PT,0,first letter,0
+20193,icml_2023/ICML_2023_Grounding,gpt-3,gpt,insertion,GPT,MGPT,0,first letter,0
+39635,neurips_2025/20952_QiMeng-NeuComBack-Self-Evolving-Translation-from-IR-to-Assembly-Code,gpt-4o,gpt,substitution,GPT,SPT,0,first letter,0
+21111,icml_2023/ICML_2023_Text,text-davinci-003,davinci,insertion,davinci,davinaci,5,,1
+29642,neurips_2022/NeurIPS_2022_e894de44f7587d5ea723120f4d0b8689,gpt-3,gpt,insertion,GPT,GPZT,2,three letter non transposition,0
+42286,neurips_2025/9813_Activation-Guided-Consensus-Merging-for-Large-Language-Models,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+5503,aaai_2024/AAAI_2024_29732,gpt-3,gpt,substitution,gpt,gpe,2,three letter non transposition,0
+17629,iclr_2025/7343_DSBench-How-Far-Are-Data-Science-Agents-from-Becoming-Data-Science-Experts,gpt-3.5,gpt,transposition,GPT,GTP,1,,1
+23775,icml_2024/ICML_2024_Unveiling,gpt-4,gpt,insertion,GPT,GUPT,1,three letter non transposition,0
+11921,iclr_2023/ICLR_2023_kJUS5nD0vPB,gpt-3,gpt,deletion,GPT,GP,2,three letter non transposition,0
+34536,neurips_2024/NeurIPS_2024_5c7024041be305c94d7311cfcc53d93e,claude-3,claude,substitution,Claude,Clauue,4,,1
+23683,icml_2024/ICML_2024_Token,gpt-4,gpt,deletion,GPT,GT,1,three letter non transposition,0
+22985,icml_2024/ICML_2024_PinNet,gpt-3,gpt,substitution,gpt,gqt,1,three letter non transposition,0
+26797,icml_2025/8123_Automated-Red-Teaming-with-GOAT-the-Generative-Offensive-Agent-Tester,gpt-3.5,gpt,substitution,GPT,GYT,1,three letter non transposition,0
+11405,iclr_2023/ICLR_2023_OIe3kpwl40D,gpt-3,gpt,transposition,GPT,GTP,1,,1
+37055,neurips_2024/NeurIPS_2024_fa080fe0f218871faec1d8ba20e491d5,gpt-4,gpt,transposition,gpt,pgt,0,first letter,0
+41334,neurips_2025/4595_HOComp-Interaction-Aware-Human-Object-Composition,gpt-4o,gpt,transposition,GPT,GTP,1,,1
+37258,neurips_2025/1035_VCM-Vision-Concept-Modeling-with-Adaptive-Vision-Token-Compression-via-Instruction-Fine-Tuning,gpt-4o,gpt,deletion,GPT,GP,2,three letter non transposition,0
+5713,aaai_2024/AAAI_2024_29874,gpt-3.5-turbo-0613,turbo,deletion,turbo,trbo,1,,1
+37926,neurips_2025/12985_Explainable-Reinforcement-Learning-from-Human-Feedback-to-Improve-Alignment,gpt-4,gpt,substitution,GPT,GIT,1,three letter non transposition,0
+15226,iclr_2025/1163_CraftRTL-High-quality-Synthetic-Data-Generation-for-Verilog-Code-Models-with-Correct-by-Construction-Non-Textual-Represe,gpt-3.5-turbo,turbo,substitution,turbo,nurbo,0,first letter,0
+34131,neurips_2024/NeurIPS_2024_403bf224290de69c7d5dc856f5a99d9e,gpt-4,gpt,deletion,GPT,PT,0,first letter,0
+25851,icml_2025/3934_Does-One-shot-Give-the-Best-Shot-Mitigating-Model-Inconsistency-in-One-shot-Federated-Learning,gpt-3,gpt,deletion,GPT,GT,1,three letter non transposition,0
+4360,aaai_2024/AAAI_2024_28597,gpt-3.5,gpt,substitution,GPT,GDT,1,three letter non transposition,0
+16986,iclr_2025/5267_Post-hoc-Reward-Calibration-A-Case-Study-on-Length-Bias,gpt-4-1106-preview,gpt,deletion,GPT,GP,2,three letter non transposition,0
