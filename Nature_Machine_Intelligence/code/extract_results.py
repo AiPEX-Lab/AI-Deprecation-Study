@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Extract and verify all results needed for the GhostAI research paper.
+Extract and verify all results needed for the paper.
 Reads CSVs and produces a comprehensive results report.
 """
 
@@ -230,7 +230,7 @@ def main():
         print(line)
 
     out("=" * 80)
-    out("GHOSTAI RESEARCH - COMPLETE EXTRACTED RESULTS")
+    out("COMPLETE EXTRACTED RESULTS")
     out(f"Generated: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     out("=" * 80)
 

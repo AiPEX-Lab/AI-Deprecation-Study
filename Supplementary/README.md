@@ -1,124 +1,130 @@
 # Supplementary Material
 
-This directory contains every file referenced in the methodology
-appendix and the deprecation census appendix of the paper. Each file
-is paired below with the appendix subsection that cites it. All files
-are anonymized for double-blind review.
+This directory contains the data and code for the conference analysis in the
+paper "Closed-Source Model Deprecation and the Reproducibility of Machine
+Learning Research." Each file is paired below with the Supplementary Note that
+uses it. Supplementary Note 3 (scope) has no files, and the files for
+Supplementary Note 4 are in
+[`../Nature_Machine_Intelligence/`](../Nature_Machine_Intelligence).
 
 ## Directory Layout
 
 ```
 Supplementary/
-├── keywords/   (keyword lists, deprecation registry, broad-term list)
-├── code/       (sampling, search, extraction, and inference scripts)
-├── data/       (canonical analysis outputs from the search pipeline)
-├── audit/      (locked stratified sample and labeled audit results)
-└── census/     (manually labeled deprecated-model census)
+├── keywords/           (name lists, deprecation registry, broad-term list)
+├── code/               (sampling, search, extraction, and inference scripts)
+├── data/               (outputs of the search pipeline)
+├── audit/              (locked stratified sample and labeled audit results)
+├── census/             (labeled deprecated-model census)
+└── missed_references/  (formatting variants, misspellings, open-weight models)
 ```
 
 ## File Index
 
 ### keywords/
 
-| File | Cited in Appendix | Description |
+| File | Note | Description |
 |---|---|---|
-| `keywords_active.txt` | A.2 (Model Name Extraction) | The active closed-source identifier list used for the keyword search. Includes base names and versioned checkpoints across OpenAI, Anthropic, and Google. |
-| `keywords_updated.txt` | A.2 (Model Name Extraction) | The expanded keyword list including older / deprecated identifiers no longer in the active set. The keyword search uses the union of both files (248 unique identifiers after deduplication, per Table A.2). |
-| `general_llm_terms.txt` | A.3 (Broad LLM Engagement Search) | The 81-term general LLM/VLM term list searched against titles and abstracts only, organized into nine thematic sections. |
-| `deprecation_registry.csv` | A.7 (Deprecation Cross-Referencing) | Provider-published shutdown-date registry covering 120 closed-source models. Each row pairs a model identifier with its shutdown date. The analysis uses this registry plus a manually-curated list of additional deprecated identifiers documented in `code/extract_results.py:589-606`. |
+| `model_names_294.csv` | 1 | The 294 searched names with provider, class (`exact`, `base`, or `generic`; the 6 generic names are not counted), shutdown date, and shut-down flag. `flag_source` says whether a flag comes from the registry or from the hand-added list in `code/extract_results.py`. `in_repository_search` marks the 257 names used for the repository search, and `in_248_name_list` marks the names in the two lists below. |
+| `keywords_active.txt`, `keywords_updated.txt` | 1 | Two earlier name lists (248 unique names together). |
+| `general_llm_terms.txt` | 1 | The 81 LLM/VLM terms searched in titles and abstracts. |
+| `deprecation_registry.csv` | 1 | Shutdown dates published by the providers. |
 
 ### code/
 
-| File | Cited in Appendix | Description |
+| File | Note | Description |
 |---|---|---|
-| `search_md_files.py` | A.2 (Model Name Extraction) | Top-level keyword search pipeline. Walks the markdown extraction, runs the per-paper keyword regex with references-section exclusion, compound-token exclusion, and o1/o3 disambiguation. Produces `data/paper_text_search_results.csv`. |
-| `md_processor.py` | A.2.2 (Search Procedure) | Section parsing, references-section detection, compound-token exclusion list (`COMPOUND_MODELS`), and o1/o3 suffix list (`O1_O3_SUFFIXES`). The compound-check keyword subset is `COMPOUND_CHECK_KEYWORDS = {gpt4, gpt3, gpt35, gpt}`. |
-| `extract_results.py` | A.2 / A.7 / A.8 | Master analysis script. Defines `EXACT_MODELS`, `BASE_MODELS`, the deprecation cutoff date 2026-02-13, and the manually-curated additional deprecated identifiers list at lines 589-606. Computes per-year corpus counts, deprecation impact, ChatGPT-only counts, base-name-only counts, and exact-vs-base reporting practice statistics. |
-| `search_chatgpt_by_section.py` | A.8 (Underreporting Analysis) | The section-aware search for ``ChatGPT'' mentions. Produces `data/chatgpt_section_search.csv` with per-paper match counts broken down by section type (methods, experiments, results, intro, references, etc.). |
-| `search_abstract_title.py` | A.3 (Broad LLM Engagement Search) | Title-and-abstract-restricted search for the 81 broad LLM terms in `keywords/general_llm_terms.txt`. Produces the 16,063-paper (37.9\%) broad-engagement count. |
-| `draw_stratified_sample.py` | A.4 (Stratified Manual Audit) | Sampling code for the 1,000-paper audit. Locks the random seed at 42 and writes the sample list to `audit/audit_locked_sample.csv`. Re-running this script with the same input bit-for-bit reproduces the audit sample. |
-| `analyze_stratified_sample.py` | A.4 (Stratified Manual Audit) | Inference script for the audit. Reads the labeled audit file and produces the corpus-level estimates with stratified-bootstrap 95\% confidence intervals reported in Tables A.4 through A.6. |
-| `extract_deprecation_evidence.py` | B (Deprecated-Model Census) | Builds the (paper, deprecated-keyword) pair list from the deprecation registry intersected with the keyword search results. Used to produce the 1,008-pair census file. |
+| `extract_results.py` | 1, 2 | Master analysis script: Table 1, the provider, model, and repository counts, and the census tables. |
+| `search_md_files.py` | 1 | Name search in the paper text. Produces `data/paper_text_search_results.csv`. |
+| `search_names_by_section.py` | 1 | Names in the methods, experiments, and results sections. Produces `data/paper_names_by_section.csv`. |
+| `search_chatgpt_by_section.py` | 1 | "ChatGPT" mentions by section. Produces `data/chatgpt_section_search.csv`. |
+| `search_abstract_title.py` | 1 | Title-and-abstract search for the broad LLM terms (16,063 papers). |
+| `md_processor.py`, `text_utils.py` | 1 | Shared functions: references exclusion, compound-token exclusion, o1/o3 handling, and text normalization. |
+| `github_keyword_search.py` | 1 | Repository search, step 1: clones the linked repositories and searches them for the names. |
+| `recheck_github_repos.py`, `recheck_ratelimited_repos.py` | 1 | Steps 2 and 3: check again the repositories that could not be opened. |
+| `search_recovered_repos.py`, `retry_subdir_repos.py` | 1 | Steps 4 and 5: clone and search the repositories recovered by these checks. |
+| `combine_github_results.py` | 1 | Step 6: combines the results. Produces `data/github_repository_keywords.csv`. |
+| `draw_stratified_sample.py` | 1 | Draws the 1,000-paper audit sample (seed 42). |
+| `analyze_stratified_sample.py` | 1 | Audit estimates with bootstrap confidence intervals. |
+| `extract_deprecation_evidence.py` | 2 | Lists every pair of a paper and a shut-down name, with the text around it. |
 
 ### data/
 
-| File | Cited in Appendix | Description |
+| File | Note | Description |
 |---|---|---|
-| `paper_text_search_results.csv` | A.2 / A.7 / A.8 | Canonical output of the paper-text keyword search. One row per paper, with columns for total matches, unique keywords matched, and per-keyword occurrence counts. Source for the 4,817 matched-paper figure, the 64,506 total-occurrence figure, and the per-provider breakdowns. |
-| `chatgpt_section_search.csv` | A.8 / A.8.3 | Section-level breakdown of ``ChatGPT'' mentions, one row per paper with per-section match counts. Source for the 312 substantive ChatGPT-only count and the 1,005-paper non-substantive subset. |
-| `github_repository_keywords.csv` | A.6 (Repository Analysis) | Repository keyword search results. One row per (paper, repository) entry, with columns for repository accessibility and the exact identifiers extracted from the repository's code. Source for the 26,849 entry count, the 23,038 / 3,811 accessibility split, and the top-10 repository keyword table. |
-| `github_analysis_report.txt` | A.6 (Repository Analysis) | Human-readable report summarizing the repository analysis, including the o1/o3/o4 false-positive exclusion counts and the per-keyword occurrence ranks. |
+| `paper_text_search_results.csv` | 1 | Names found in each of the 42,384 papers. |
+| `paper_names_by_section.csv` | 1 | Names in the methods, experiments, and results sections of the 5,778 matched papers. |
+| `chatgpt_section_search.csv` | 1 | "ChatGPT" mentions by section, one row per paper. |
+| `github_repository_keywords.csv` | 1 | The 26,783 repository entries, whether each could be opened, and the names found in it. |
+| `github_analysis_report.txt` | 1 | Summary of the repository analysis. |
+
+`Paper_Row` is the row number of the paper in `paper_text_search_results.csv`,
+starting at 1. Use it to join files, because some papers share the same `File` label.
 
 ### audit/
 
-| File | Cited in Appendix | Description |
+| File | Note | Description |
 |---|---|---|
-| `audit_locked_sample.csv` | A.4 (Stratified Manual Audit) | The 1,000-paper sample with strata, weights, and per-row sampling metadata. Locked before annotation began. Re-running `code/draw_stratified_sample.py` produces this file bit-for-bit. |
-| `audit_locked_sample_summary.txt` | A.4 (Stratified Manual Audit) | Audit trail summary: per-stratum population, sample size, inclusion probability, weight, and sampled-keyword frequency. Confirms the proportional allocation reported in Table A.5. |
-| `audit_labels_final.csv` | A.4 (Stratified Manual Audit) | Manually labeled audit data, one row per (paper, sampled-keyword) pair. Columns: `Sample_ID`, `Year`, `Venue`, `Sampled_Keyword`, `Section`, `Label`, `Reasoning`. |
+| `audit_locked_sample.csv` | 1 | The 1,000-paper sample with strata and weights. |
+| `audit_locked_sample_summary.txt` | 1 | Population, sample size, and weight of each stratum. |
+| `audit_labels_final.csv` | 1 | Label and reasoning note for each sampled paper. |
+
+The sample was drawn from the original search results (4,817 papers), which are in the
+[earlier version of this repository](https://github.com/AiPEX-Lab/AI-Deprecation-Study/blob/2c5a1c42d85f1b1921d6bde7fb47b8ce631f351e/Supplementary/data/paper_text_search_results.csv).
 
 ### census/
 
-| File | Cited in Appendix | Description |
+| File | Note | Description |
 |---|---|---|
-| `deprecation_labels_final.csv` | B (Deprecated-Model Census) | Complete manual census of every (paper, deprecated-keyword) pair in the matched-paper set. 1,008 rows covering 640 affected papers. Columns: `Pair_ID`, `Year`, `Venue`, `Deprecated_Keyword`, `Sections_Hit`, `Window_Count`, `Label`, `Reasoning`. |
+| `deprecation_labels_final.csv` | 2 | All 1,283 pairs of a paper and a shut-down name, covering 833 papers, with label and reasoning note. `Paper` numbers the papers in random order, for the counts by paper. It is not the same as `Paper_Row`. |
 
-## Snapshot Dates
+An AI agent took part in labeling the 275 added pairs (D1009 to D1283), as described in
+Supplementary Note 2. In these pairs, `Window_Count` counts every mention, including other
+written forms of the name, and `Sections_Hit` is cut at 300 characters.
 
-The analysis is fixed to three snapshot dates, one per input
-artifact, as documented in Appendix A.1:
+### missed_references/
 
-| Component | Snapshot date |
+| File | Note | Description |
+|---|---|---|
+| `note5_results.py` | 5 | Produces the tables of Supplementary Note 5 from the files below. |
+| `name_matching.py` | 5 | Shared matching functions. |
+| `search_name_variants.py`, `name_variant_results.csv` | 5 | Names found when formatting variants and misspellings are also searched. |
+| `formatting_variants.csv` | 5 | Other written forms of the names. |
+| `build_misspelling_map.py`, `misspelling_map.json` | 5 | Misspelled words and the model family each one stands for. |
+| `insert_misspellings.py`, `inserted_misspellings.csv` | 5 | The 1,000 inserted misspellings and whether each was found. |
+| `search_open_weight.py`, `open_weight_results.csv` | 5 | LLM-related papers and the open-weight model families they name. |
+
+## Dates and Provider Counts
+
+| Component | Date |
 |---|---|
-| Paper-text keyword search | 2026-01-26 |
-| Deprecation registry cutoff | 2026-02-13 |
-| GitHub repository keyword search and accessibility checks | 2026-02-12 |
+| Paper files searched | 2026-01-26 |
+| Repository search and accessibility checks | 2026-02-12 |
+| Cutoff for shut-down models | 2026-02-13 |
 
-Any deprecation announcement, paper publication, or repository state
-change after these dates is not reflected in the headline figures
-unless the corresponding pipeline component is re-run.
+Shutdown dates were recorded from the official provider pages as of 13 February 2026,
+and current pages may differ. The *Nature Machine Intelligence* results also count
+shutdowns announced through September 2026.
 
-## Reproducing the Headline Figures
+Five Google embedding names are grouped under OpenAI or "Other" in the provider counts.
+This changes any provider's paper count by at most 2.
 
-The supplemental material is sufficient to reproduce every
-quantitative claim in the paper. The flow is:
+## Reproducing the Results
 
-1. Run `code/search_md_files.py` against the markdown corpus to
-   produce `data/paper_text_search_results.csv`. This requires the
-   markdown corpus, which is not redistributed here for size and
-   licensing reasons; the search results CSV is provided as the
-   canonical output.
-2. Run `code/search_chatgpt_by_section.py` to produce
-   `data/chatgpt_section_search.csv`.
-3. Run `code/search_abstract_title.py` against
-   `keywords/general_llm_terms.txt` to produce the broad-engagement
-   count.
-4. Run `code/extract_results.py` to compute Table 1 of the main
-   paper, the deprecation impact figures, the ChatGPT-only counts,
-   and the exact-vs-base reporting practice statistics.
-5. Run `code/draw_stratified_sample.py` to reproduce
-   `audit/audit_locked_sample.csv`. Combine with the manually
-   labeled `audit/audit_labels_final.csv` and pass to
-   `code/analyze_stratified_sample.py` to reproduce the audit
-   results.
-6. Run `code/extract_deprecation_evidence.py` to build the census
-   pair list. The labeled census is in
-   `census/deprecation_labels_final.csv`.
+Python 3.10 or later. These scripts need only the files in this directory and the
+standard library. They write to `results/`.
 
-## Anonymization
+```
+python code/extract_results.py
+python code/analyze_stratified_sample.py
+python missed_references/note5_results.py
+```
 
-The data files in this supplementary package have been anonymized
-in three ways for double-blind review.
+`code/draw_stratified_sample.py` needs the original search results linked above.
 
-**Paper titles removed.** The `Paper_Title` column has been dropped
-from `audit/audit_labels_final.csv` and
-`census/deprecation_labels_final.csv`. Each row is identified by a
-stable internal identifier (`Sample_ID` for the audit,
-`Pair_ID` for the census) and by a venue-and-paper-id stub (e.g.,
-`aaai_2023/AAAI_2023_26094` or
-`iclr_2024/ICLR2024_poster_t9dWHpGkPj`) that allows reviewers to
-locate the underlying paper through the conference proceedings
-without exposing author identity. **Reviewers requiring the full
-paper title for any specific row are welcome to reach out to the
-authors after review.**
-
+The other scripts need the paper text, which is not included for size and licensing
+reasons; their outputs are provided. To run them, put the Markdown files in `markdown/`,
+with one folder per venue and year (such as `markdown/aaai_2022/`), or give the folder as
+the first argument. `build_misspelling_map.py` and `insert_misspellings.py` also need the
+package `rapidfuzz` and the word list `/usr/share/dict/american-english`.
+`insert_misspellings.py` must be run after `search_name_variants.py`.

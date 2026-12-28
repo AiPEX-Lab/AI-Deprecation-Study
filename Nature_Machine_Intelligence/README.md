@@ -28,7 +28,7 @@ affiliations and software imports rather than model usage.
 | from main text | 35 |
 | added by supplementary PDFs | +6 |
 | added by supplementary code | +1 |
-| Articles referencing an already-deprecated model | 6 |
+| Articles referencing a model shut down by 13 February 2026 or with an announced shutdown date through September 2026 | 6 |
 | Articles naming only a base model (no dated checkpoint) | 20 (48% of matched) |
 
 Combined prevalence by year: 2.2% (2022), 9.9% (2023), 6.4% (2024), 18.5% (2025),
@@ -100,7 +100,7 @@ Nature_Machine_Intelligence/
 | Component | Date |
 |---|---|
 | Article and supplementary-PDF Markdown extraction | 2026-06-22 to 2026-06-26 |
-| Deprecation registry cutoff | 2026-02-13 (same registry as the conference analysis) |
+| Deprecation registry | 2026-02-13 (same registry as the conference analysis). The 6 articles also count announced shutdown dates through September 2026. |
 
 ## Reproducing the Figures
 
