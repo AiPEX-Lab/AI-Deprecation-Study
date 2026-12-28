@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """
 Main script for searching keywords in Markdown files.
+
+Usage: python search_md_files.py [markdown folder] [name list] [output folder]
+The default name list is keywords/model_names_294.csv. The six generic names in it are left out.
+
 Removes punctuation from both keywords and markdown content before searching.
 Excludes references section but keeps appendix and acknowledgements.
 """
@@ -290,10 +294,11 @@ def search_markdown_directory(md_directory: str, keywords_file: str, output_dir:
 if __name__ == "__main__":
     import sys
 
-    # Default configuration
-    DEFAULT_MD_DIR = "<root>/docling_extraction/output"
-    DEFAULT_KEYWORDS_FILE = "<root>/search_cleaned.txt"
-    DEFAULT_OUTPUT_DIR = "<analysis>/results"
+    # Default configuration, relative to this folder
+    ROOT = Path(__file__).resolve().parents[1]
+    DEFAULT_MD_DIR = str(ROOT / "markdown")
+    DEFAULT_KEYWORDS_FILE = str(ROOT / "keywords" / "model_names_294.csv")
+    DEFAULT_OUTPUT_DIR = str(ROOT / "results")
 
     # Parse command line arguments
     if len(sys.argv) > 1:

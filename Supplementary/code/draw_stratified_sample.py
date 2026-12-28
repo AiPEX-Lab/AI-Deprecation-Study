@@ -8,21 +8,23 @@ floor per non-empty stratum.
 For each sampled paper we also randomly select ONE keyword from the
 paper's set of matched keywords. The labeler will read all windows of
 that keyword in the paper and assign one of {Methods, Evaluation,
-Methods and Evaluation, N/A} at the paper-keyword level (Option A from
-the proposal).
+Methods and Evaluation, N/A} at the paper-keyword level.
 
 Inputs
 ------
-- PDFAnalysis/results/search_results_20260126_164130.csv
+- the original search results (4,817 matched papers). They are in an earlier version of this repository:
+  git show 2c5a1c4:Supplementary/data/paper_text_search_results.csv > original_search.csv
+
+Usage: python draw_stratified_sample.py original_search.csv
 
 Outputs
 -------
-- PDFAnalysis/results/stratified_sample_v1.csv   -- the locked sample
-- PDFAnalysis/results/stratified_sample_v1_summary.txt -- audit trail
+- results/audit_sample.csv          -- the same rows as audit/audit_locked_sample.csv
+- results/audit_sample_summary.txt  -- strata, sample sizes and weights
 
 Reproducibility
 ---------------
-Seed 42. Re-running this script reproduces the same sample bit-for-bit.
+Seed 42. After writing the sample, the script compares it with audit/audit_locked_sample.csv.
 """
 import csv
 import os
@@ -35,15 +37,16 @@ from pathlib import Path
 csv.field_size_limit(sys.maxsize)
 
 
-SEARCH_CSV   = "<results>/search_results_20260126_164130.csv"
-OUT_CSV      = "<results>/stratified_sample_v1.csv"
-OUT_SUMMARY  = "<results>/stratified_sample_v1_summary.txt"
+ROOT         = Path(__file__).resolve().parents[1]
+LOCKED_CSV   = ROOT / "audit" / "audit_locked_sample.csv"
+OUT_CSV      = ROOT / "results" / "audit_sample.csv"
+OUT_SUMMARY  = ROOT / "results" / "audit_sample_summary.txt"
 
 SEED = 42
 TARGET_N = 1000
 PER_STRATUM_FLOOR = 10
 VENUES = ('aaai', 'iclr', 'icml', 'neurips')
-YEAR_VENUE_RE = re.compile(r'/((?:aaai|iclr|icml|neurips))_(\d{4})/', re.IGNORECASE)
+YEAR_VENUE_RE = re.compile(r'(?:^|/)((?:aaai|iclr|icml|neurips))_(\d{4})/', re.IGNORECASE)
 
 
 def load_matched_papers(search_csv):
@@ -101,8 +104,11 @@ def proportional_allocation(strata_counts, target_n, floor):
 def main():
     rng = random.Random(SEED)
 
-    print(f"Loading matched papers from {SEARCH_CSV}...")
-    papers = load_matched_papers(SEARCH_CSV)
+    if len(sys.argv) < 2:
+        sys.exit(__doc__)
+    search_csv = sys.argv[1]
+    print(f"Loading matched papers from {search_csv}...")
+    papers = load_matched_papers(search_csv)
     print(f"  matched papers (stratum-resolvable): {len(papers)}")
 
     # Group into strata
@@ -167,6 +173,7 @@ def main():
         'Label', 'Notes', 'Reviewer',  # blank columns for the labeler
     ]
 
+    OUT_CSV.parent.mkdir(exist_ok=True)
     with open(OUT_CSV, 'w', newline='', encoding='utf-8') as f:
         writer = csv.DictWriter(f, fieldnames=out_fields)
         writer.writeheader()
@@ -177,12 +184,17 @@ def main():
             writer.writerow(row)
 
     print(f"\nWrote {OUT_CSV} ({len(sample_rows)} rows)")
+    fields = ('Year', 'Venue', 'File_Path', 'Sampled_Keyword', 'All_Keywords_Matched')
+    with open(LOCKED_CSV, encoding='utf-8') as f:
+        locked = Counter(tuple(r[k] for k in fields) for r in csv.DictReader(f))
+    same = locked == Counter(tuple(str(r[k]) for k in fields) for r in sample_rows)
+    print(f"Same papers and names as {LOCKED_CSV.name}: {same}")
 
     # Write a human-readable audit trail summary
     with open(OUT_SUMMARY, 'w', encoding='utf-8') as f:
-        f.write("STRATIFIED SAMPLE v1 - AUDIT TRAIL\n")
+        f.write("STRATIFIED SAMPLE\n")
         f.write("=" * 70 + "\n\n")
-        f.write(f"Source: {SEARCH_CSV}\n")
+        f.write(f"Source: {Path(search_csv).name}\n")
         f.write(f"Random seed: {SEED}\n")
         f.write(f"Target sample size: {TARGET_N}\n")
         f.write(f"Per-stratum floor: {PER_STRATUM_FLOOR}\n")

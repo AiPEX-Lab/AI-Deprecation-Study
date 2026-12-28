@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Extract and verify all results needed for the GhostAI research paper.
+Extract and verify all results needed for the paper.
 Reads CSVs and produces a comprehensive results report.
 """
 
@@ -11,83 +11,21 @@ from collections import Counter, defaultdict
 from datetime import datetime
 
 # ─── File paths ───
-SEARCH_RESULTS = "<results>/search_results_20260126_164130.csv"
-ABSTRACT_TITLE  = "<results>/abstract_title_search_20260126_165046.csv"
-CHATGPT_SECTION = "<results>/chatgpt_section_search_20260126_164546.csv"
-CLASSIFICATION  = "<results>/classification_detailed_20260126_181325.csv"
-GITHUB_COMBINED = "<results>/github_keywords_combined_20260212_135804.csv"
-DEPRECATIONS    = "<analysis>/Deprecations.csv"
-OUTPUT_FILE     = "<results>/EXTRACTED_RESULTS.md"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SEARCH_RESULTS  = os.path.join(ROOT, "data", "paper_text_search_results.csv")
+SECTION_NAMES   = os.path.join(ROOT, "data", "paper_names_by_section.csv")
+CHATGPT_SECTION = os.path.join(ROOT, "data", "chatgpt_section_search.csv")
+GITHUB_COMBINED = os.path.join(ROOT, "data", "github_repository_keywords.csv")
+CENSUS_LABELS   = os.path.join(ROOT, "census", "deprecation_labels_final.csv")
+NAME_LIST       = os.path.join(ROOT, "keywords", "model_names_294.csv")
+DEPRECATIONS    = os.path.join(ROOT, "keywords", "deprecation_registry.csv")
+OUTPUT_FILE     = os.path.join(ROOT, "results", "EXTRACTED_RESULTS.md")
 
-# ─── Exact vs Base model name lists from update_keywords.txt ───
-EXACT_MODELS = {
-    # OpenAI exact
-    "babbage-002", "chatgpt-4o-latest", "codex-mini-latest",
-    "computer-use-preview-2025-03-11", "dall-e-2", "dall-e-3",
-    "davinci-002", "gpt-3.5-turbo-0125", "gpt-3.5-turbo-1106",
-    "gpt-3.5-turbo-instruct", "gpt-4-0125-preview", "gpt-4-0314",
-    "gpt-4-0613", "gpt-4-1106-vision-preview", "gpt-4-turbo-2024-04-09",
-    "gpt-4.1-2025-04-14", "gpt-4.1-mini-2025-04-14", "gpt-4.1-nano-2025-04-14",
-    "gpt-4.5-preview-2025-02-27", "gpt-4o-2024-05-13", "gpt-4o-2024-08-06",
-    "gpt-4o-2024-11-20", "gpt-4o-audio-preview-2024-10-01",
-    "gpt-4o-audio-preview-2024-12-17", "gpt-4o-audio-preview-2025-06-03",
-    "gpt-4o-mini-2024-07-18", "gpt-4o-mini-audio-preview-2024-12-17",
-    "gpt-4o-mini-realtime-preview-2024-12-17",
-    "gpt-4o-mini-search-preview-2025-03-11", "gpt-4o-mini-transcribe",
-    "gpt-4o-mini-tts", "gpt-4o-realtime-preview-2024-10-01",
-    "gpt-4o-realtime-preview-2024-12-17", "gpt-4o-realtime-preview-2025-06-03",
-    "gpt-4o-search-preview-2025-03-11", "gpt-4o-transcribe",
-    "gpt-4o-transcribe-diarize", "gpt-5-2025-08-07", "gpt-5-chat-latest",
-    "gpt-5.1-chat-latest", "gpt-5-codex", "gpt-5-codex-mini",
-    "gpt-5-mini-2025-08-07", "gpt-5-nano-2025-08-07", "gpt-5-pro-2025-10-06",
-    "gpt-5.2-2025-12-11", "gpt-5.2-pro-2025-12-11", "gpt-audio-2025-08-28",
-    "gpt-audio-mini-2025-10-06", "gpt-image-1", "gpt-image-1-mini",
-    "gpt-realtime-2025-08-28", "gpt-realtime-mini-2025-10-06",
-    "o1-2024-12-17", "o1-mini-2024-09-12", "o1-preview-2024-09-12",
-    "o1-pro-2025-03-19", "o3-2025-04-16", "o3-deep-research-2025-06-26",
-    "o3-mini-2025-01-31", "o3-pro-2025-06-10", "o4-mini-2025-04-16",
-    "o4-mini-deep-research-2025-06-26", "omni-moderation-2024-09-26",
-    "sora-2", "sora-2-pro", "text-embedding-3-large", "text-embedding-3-small",
-    "text-embedding-ada-002", "text-moderation-007", "tts-1", "tts-1-hd", "whisper-1",
-    # Anthropic exact
-    "claude-sonnet-4-20250514", "claude-3-7-sonnet-20250219",
-    "claude-opus-4-20250514", "claude-3-5-haiku-20241022",
-    "claude-3-haiku-20240307", "claude-sonnet-4-5-20250929",
-    "claude-haiku-4-5-20251001", "claude-opus-4-1-20250805",
-    "claude-3-opus-20240229", "claude-opus-4-5-20251101",
-    # Gemini exact
-    "gemini-2.0-flash-001", "gemini-2.0-flash-lite-001",
-}
-
-BASE_MODELS = {
-    # OpenAI base
-    "gpt-5.1-chat-latest", "gpt-5.2", "gpt-5.2-pro", "gpt-5-codex-mini",
-    "gpt-5", "gpt-5-mini", "gpt-5-nano", "gpt-5-pro", "gpt-4.1",
-    "sora-2", "sora-2-pro", "o3-deep-research", "o4-mini-deep-research",
-    "gpt-image-1", "gpt-image-1-mini", "dall-e-3", "gpt-4o-mini-tts",
-    "gpt-4o-transcribe", "gpt-4o-mini-transcribe", "gpt-realtime",
-    "gpt-audio", "gpt-realtime-mini", "gpt-audio-mini", "gpt-5-chat-latest",
-    "chatgpt-4o-latest", "gpt-5-codex", "o3-pro", "o3", "o4-mini",
-    "gpt-4.1-mini", "gpt-4.1-nano", "o1-pro", "computer-use-preview",
-    "gpt-4o-mini-search-preview", "gpt-4o-search-preview", "gpt-4.5-preview",
-    "o3-mini", "gpt-4o-mini-audio-preview", "gpt-4o-mini-realtime-preview",
-    "o1", "omni-moderation-latest", "o1-mini", "o1-preview", "gpt-4o",
-    "gpt-4o-audio-preview", "gpt-4o-mini", "gpt-4o-realtime-preview",
-    "gpt-4-turbo", "babbage-002", "codex-mini-latest", "dall-e-2",
-    "davinci-002", "gpt-3.5-turbo", "gpt-4", "gpt-4-turbo-preview",
-    "gpt-4o-transcribe-diarize", "text-embedding-3-large",
-    "text-embedding-3-small", "text-embedding-ada-002",
-    "text-moderation-latest", "text-moderation-stable", "tts-1", "tts-1-hd", "whisper-1",
-    # Anthropic base
-    "claude-sonnet-4-0", "claude-3-7-sonnet-latest", "claude-opus-4-0",
-    "claude-3-5-haiku-latest", "claude-sonnet-4-5", "claude-haiku-4-5",
-    "claude-opus-4-1",
-    # Gemini base
-    "gemini-2.5-pro", "gemini-2.5-flash", "gemini-2.5-flash-image",
-    "gemini-2.5-flash-lite", "gemini-2.0-flash-lite", "gemini-2.0-flash",
-    "gemini-embedding-001", "text-embedding-005", "text-embedding-004",
-    "text-multilingual-embedding-002", "multimodalembedding@001",
-}
+# ─── Exact vs Base model name lists ───
+with open(NAME_LIST, 'r', encoding='utf-8') as f:
+    MODEL_NAMES = list(csv.DictReader(f))
+EXACT_MODELS = {r['name'] for r in MODEL_NAMES if r['class'] == 'exact'}
+BASE_MODELS = {r['name'] for r in MODEL_NAMES if r['class'] == 'base'}
 
 # ─── Deprecated model names (from Deprecations.csv, only actual model names) ───
 DEPRECATED_MODELS_LIST = [
@@ -178,18 +116,6 @@ def extract_venue_year(filepath):
     return "UNKNOWN", None
 
 
-def extract_venue_year_from_papername(paper_name):
-    """Extract venue and year from paper_name like AAAI_2022_21650_..."""
-    match = re.match(r'(AAAI|NeurIPS|ICLR|ICML)[_-](\d{4})', paper_name, re.IGNORECASE)
-    if match:
-        return match.group(1).upper(), int(match.group(2))
-    # Try alternate patterns like neurips_2025
-    match = re.match(r'(aaai|neurips|iclr|icml)[_-](\d{4})', paper_name, re.IGNORECASE)
-    if match:
-        return match.group(1).upper(), int(match.group(2))
-    return "UNKNOWN", None
-
-
 def normalize_keyword(kw):
     """Normalize keyword for matching (remove hyphens, underscores, dots, lowercase)."""
     return re.sub(r'[-_\s@*.]', '', kw.lower())
@@ -221,6 +147,12 @@ def get_provider(keyword):
     return 'Other'
 
 
+def base_name_of(exact_name):
+    """Longest base name that starts a dated name, such as gpt-4o for gpt-4o-2024-08-06."""
+    bases = [b for b in BASE_MODELS if exact_name == b or exact_name.startswith(b + '-')]
+    return max(bases, key=len) if bases else None
+
+
 def main():
     load_deprecation_dates()
     output_lines = []
@@ -230,7 +162,7 @@ def main():
         print(line)
 
     out("=" * 80)
-    out("GHOSTAI RESEARCH - COMPLETE EXTRACTED RESULTS")
+    out("COMPLETE EXTRACTED RESULTS")
     out(f"Generated: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     out("=" * 80)
 
@@ -258,18 +190,21 @@ def main():
     # Track per-file keywords for deprecation and exact/base analysis later
     file_keywords_map = {}  # filepath -> list of keywords
     file_venue_year = {}  # filepath -> (venue, year)
+    paper_by_row = {}  # row number -> filepath
 
     with open(SEARCH_RESULTS, 'r', encoding='utf-8') as f:
         reader = csv.DictReader(f)
         for row in reader:
             total_files += 1
-            filepath = row['File']
+            # Some papers share the same File label, so the row number is part of the key
+            filepath = f"{total_files}/{row['File']}"
             unique_kw = int(row['Unique Keywords Found'])
             matches = int(row['Total Matches'])
             keywords_str = row.get('Keywords Matched', '').strip()
 
             venue, year = extract_venue_year(filepath)
             file_venue_year[filepath] = (venue, year)
+            paper_by_row[total_files] = filepath
 
             if year:
                 year_files[year] += 1
@@ -351,93 +286,10 @@ def main():
         out(f"  {venue}: {match_v:,} / {total_v:,} files ({pct_v:.1f}%), {matches_v:,} total matches")
 
     # ═══════════════════════════════════════════════════════════════════
-    # SECTION 2: Broad LLM Engagement Search Results
+    # SECTION 2: Repository Analysis Results
     # ═══════════════════════════════════════════════════════════════════
     out("\n" + "=" * 80)
-    out("SECTION 2: BROAD LLM ENGAGEMENT SEARCH RESULTS")
-    out("=" * 80)
-
-    broad_total = 0
-    broad_matches_files = 0
-    broad_total_matches = 0
-    broad_kw_counter = Counter()
-    broad_kw_file_counter = Counter()
-
-    with open(ABSTRACT_TITLE, 'r', encoding='utf-8') as f:
-        reader = csv.DictReader(f)
-        for row in reader:
-            broad_total += 1
-            unique_kw = int(row['Unique Keywords Found'])
-            matches = int(row['Total Matches'])
-            if unique_kw > 0 and matches > 0:
-                broad_matches_files += 1
-                broad_total_matches += matches
-                all_kw = row.get('All Keywords Matched', '').strip()
-                if all_kw:
-                    for kw in all_kw.split(','):
-                        kw = kw.strip()
-                        if kw:
-                            broad_kw_file_counter[kw] += 1
-
-                # Title Matches and Abstract Matches are keyword name strings, not counts
-                # The total count is in Total Matches
-
-    pct_broad = (broad_matches_files / broad_total * 100) if broad_total else 0
-    out(f"\nFiles with matches: {broad_matches_files:,} / {broad_total:,} ({pct_broad:.1f}%)")
-    out(f"Total keyword matches: {broad_total_matches:,}")
-
-    out("\n--- Top Keywords by File Count ---")
-    for kw, count in broad_kw_file_counter.most_common(30):
-        out(f"  {kw}: {count:,} files")
-
-    # ═══════════════════════════════════════════════════════════════════
-    # SECTION 3: Usage Context Classification Results
-    # ═══════════════════════════════════════════════════════════════════
-    out("\n" + "=" * 80)
-    out("SECTION 3: USAGE CONTEXT CLASSIFICATION RESULTS")
-    out("=" * 80)
-
-    class_counter = Counter()
-    class_by_year = defaultdict(Counter)
-    class_total = 0
-    class_file_keywords = {}  # for cross-referencing
-
-    with open(CLASSIFICATION, 'r', encoding='utf-8') as f:
-        reader = csv.DictReader(f)
-        for row in reader:
-            class_total += 1
-            classification = row.get('Overall_Classification', '').strip()
-            class_counter[classification] += 1
-            filepath = row.get('File', '')
-            venue, year = extract_venue_year(filepath)
-            if year:
-                class_by_year[year][classification] += 1
-            keywords_str = row.get('Keywords', '').strip()
-            if keywords_str:
-                class_file_keywords[filepath] = {
-                    'classification': classification,
-                    'keywords': [k.strip() for k in keywords_str.split(',') if k.strip()]
-                }
-
-    out(f"\nTotal classified papers: {class_total:,}")
-    out("\n--- Classification Distribution ---")
-    for cls, count in class_counter.most_common():
-        pct = (count / class_total * 100) if class_total else 0
-        out(f"  {cls}: {count:,} ({pct:.1f}%)")
-
-    out("\n--- Classification by Year ---")
-    for year in sorted(class_by_year.keys()):
-        total_yr = sum(class_by_year[year].values())
-        out(f"\n  {year} (n={total_yr:,}):")
-        for cls, count in class_by_year[year].most_common():
-            pct = (count / total_yr * 100) if total_yr else 0
-            out(f"    {cls}: {count:,} ({pct:.1f}%)")
-
-    # ═══════════════════════════════════════════════════════════════════
-    # SECTION 4: Repository Analysis Results
-    # ═══════════════════════════════════════════════════════════════════
-    out("\n" + "=" * 80)
-    out("SECTION 4: REPOSITORY ANALYSIS RESULTS")
+    out("SECTION 2: REPOSITORY ANALYSIS RESULTS")
     out("=" * 80)
 
     gh_total = 0
@@ -446,8 +298,11 @@ def main():
     gh_kw_counter = Counter()
     gh_year_counter = defaultdict(int)
     gh_year_kw = defaultdict(int)
-    gh_papers_with_kw = set()  # paper names that have repo keywords
-    gh_paper_keywords = {}  # paper -> keywords found in repo
+    gh_papers = set()
+    gh_links_with_kw = set()
+    gh_papers_with_kw = set()  # papers that have repo keywords
+    gh_kw_papers = defaultdict(set)  # keyword -> papers
+    gh_paper_keywords = defaultdict(set)  # paper -> keywords found in repo
 
     # Inaccessible repo tracking
     gh_inaccessible = 0
@@ -461,19 +316,12 @@ def main():
         reader = csv.DictReader(f)
         for row in reader:
             gh_total += 1
-            paper_name = row.get('paper_name', '')
-            venue = row.get('venue', '')
-            year_str = row.get('year', 'UNKNOWN')
+            paper_name = paper_by_row[int(row['Paper_Row'])]
+            venue, year_str = file_venue_year[paper_name]
+            gh_papers.add(row['paper_name'])
             accessible = row.get('accessibility', '').strip().lower() == 'true'
             has_kw = row.get('has_keywords', '').strip().lower() == 'true'
             kw_str = row.get('exact_keywords_found', '').strip()
-
-            # Extract venue/year from paper_name since year column is often UNKNOWN
-            pn_venue, pn_year = extract_venue_year_from_papername(paper_name)
-            if pn_venue != "UNKNOWN":
-                venue = pn_venue
-            if pn_year:
-                year_str = str(pn_year)
 
             gh_total_by_venue[venue] += 1
             try:
@@ -497,11 +345,13 @@ def main():
             if has_kw:
                 gh_with_keywords += 1
                 gh_papers_with_kw.add(paper_name)
+                gh_links_with_kw.add(row['github_link'].strip())
                 if kw_str:
                     kws = [k.strip() for k in kw_str.split(',') if k.strip()]
-                    gh_paper_keywords[paper_name] = kws
+                    gh_paper_keywords[paper_name].update(kws)
                     for kw in kws:
                         gh_kw_counter[kw] += 1
+                        gh_kw_papers[kw].add(row['paper_name'])
 
             try:
                 yr = int(year_str)
@@ -512,20 +362,19 @@ def main():
                 gh_year_counter['UNKNOWN'] += 1
 
     out(f"\nTotal repo entries: {gh_total:,}")
+    out(f"Unique papers with at least one repo: {len(gh_papers):,}")
     out(f"Accessible repos: {gh_accessible:,}")
     out(f"Repos with confirmed keywords (after filtering): {gh_with_keywords:,}")
+    out(f"Unique repos with confirmed keywords: {len(gh_links_with_kw):,}")
+    out(f"Unique papers with confirmed keywords in a repo: {len(gh_papers_with_kw):,}")
 
     out("\n--- Top 20 Keywords Found in Repos ---")
     for kw, count in gh_kw_counter.most_common(20):
-        out(f"  {kw}: {count:,}")
+        out(f"  {kw}: {count:,} repos ({len(gh_kw_papers[kw]):,} papers)")
 
     # Check: repos with model references NOT found in paper text
     # Build a set of papers with PDF keyword matches
-    pdf_papers_with_kw = set()
-    for filepath in file_keywords_map:
-        # Extract paper name from filepath
-        basename = os.path.basename(filepath).replace('.md', '')
-        pdf_papers_with_kw.add(basename)
+    pdf_papers_with_kw = set(file_keywords_map)
 
     repo_only_papers = []
     for paper_name in gh_papers_with_kw:
@@ -536,10 +385,10 @@ def main():
     out("  (These are papers where the repo search found model usage not mentioned in the paper)")
 
     # ═══════════════════════════════════════════════════════════════════
-    # SECTION 4b: Inaccessible Repository Analysis
+    # SECTION 2b: Inaccessible Repository Analysis
     # ═══════════════════════════════════════════════════════════════════
     out("\n" + "=" * 80)
-    out("SECTION 4b: INACCESSIBLE REPOSITORY ANALYSIS")
+    out("SECTION 2b: INACCESSIBLE REPOSITORY ANALYSIS")
     out("=" * 80)
 
     pct_inacc = (gh_inaccessible / gh_total * 100) if gh_total else 0
@@ -571,10 +420,10 @@ def main():
     out(f"  (Papers with both inaccessible repos AND model keywords face compounded reproducibility risk)")
 
     # ═══════════════════════════════════════════════════════════════════
-    # SECTION 5: Deprecation Cross-Referencing Results
+    # SECTION 3: Deprecation Cross-Referencing Results
     # ═══════════════════════════════════════════════════════════════════
     out("\n" + "=" * 80)
-    out("SECTION 5: DEPRECATION CROSS-REFERENCING RESULTS")
+    out("SECTION 3: DEPRECATION CROSS-REFERENCING RESULTS")
     out("=" * 80)
 
     # Build a normalized lookup for deprecated models
@@ -611,7 +460,6 @@ def main():
     deprecated_keywords_found = Counter()  # deprecated keyword -> count of files
     papers_with_deprecated = set()
     papers_deprecated_by_year = defaultdict(set)
-    papers_deprecated_by_classification = Counter()
     papers_deprecated_by_provider = defaultdict(set)
 
     papers_with_future_deprecated = set()
@@ -634,10 +482,6 @@ def main():
             papers_with_deprecated.add(filepath)
             if year:
                 papers_deprecated_by_year[year].add(filepath)
-            # Get classification
-            if filepath in class_file_keywords:
-                cls = class_file_keywords[filepath]['classification']
-                papers_deprecated_by_classification[cls] += 1
 
         if has_future_deprecated and not has_deprecated:
             papers_with_future_deprecated.add(filepath)
@@ -661,10 +505,6 @@ def main():
         pct = (dep_yr / total_yr * 100) if total_yr else 0
         out(f"  {year}: {dep_yr:,} / {total_yr:,} matched papers ({pct:.1f}%)")
 
-    out(f"\n--- Papers with Deprecated Models by Classification ---")
-    for cls, count in papers_deprecated_by_classification.most_common():
-        out(f"  {cls}: {count:,}")
-
     out(f"\n--- Papers with Deprecated Models by Provider ---")
     for provider in ['OpenAI', 'Anthropic', 'Google', 'Other']:
         count = len(papers_deprecated_by_provider.get(provider, set()))
@@ -677,10 +517,10 @@ def main():
     out(f"  (These papers will become additionally affected)")
 
     # ═══════════════════════════════════════════════════════════════════
-    # SECTION 6: Underreporting Analysis (ChatGPT)
+    # SECTION 4: Underreporting Analysis (ChatGPT)
     # ═══════════════════════════════════════════════════════════════════
     out("\n" + "=" * 80)
-    out("SECTION 6: UNDERREPORTING ANALYSIS RESULTS (ChatGPT)")
+    out("SECTION 4: UNDERREPORTING ANALYSIS RESULTS (ChatGPT)")
     out("=" * 80)
 
     chatgpt_total_files = 0
@@ -688,6 +528,7 @@ def main():
     chatgpt_total_matches = 0
     section_totals = Counter()
     chatgpt_files_set = set()
+    chatgpt_substantive = set()  # mentioned in methods, experiments or results
     chatgpt_by_year = defaultdict(int)
     chatgpt_by_year_total = defaultdict(int)
 
@@ -695,7 +536,7 @@ def main():
         reader = csv.DictReader(f)
         for row in reader:
             chatgpt_total_files += 1
-            filepath = row['File']
+            filepath = paper_by_row[int(row['Paper_Row'])]
             matches = int(row['Total Matches'])
             venue, year = extract_venue_year(filepath)
 
@@ -706,6 +547,8 @@ def main():
                 chatgpt_files_with_matches += 1
                 chatgpt_total_matches += matches
                 chatgpt_files_set.add(filepath)
+                if any(int(row[f'{s}_matches']) for s in ('methods', 'experiments', 'results')):
+                    chatgpt_substantive.add(filepath)
 
                 if year:
                     chatgpt_by_year[year] += 1
@@ -731,16 +574,14 @@ def main():
         out(f"  {section}: {count:,} ({pct:.1f}%)")
 
     # How many ChatGPT papers also appear in model-specific papers?
-    chatgpt_basenames = set()
-    for fp in chatgpt_files_set:
-        chatgpt_basenames.add(fp)
-
     chatgpt_also_specific = chatgpt_files_set & set(file_keywords_map.keys())
-    chatgpt_only = chatgpt_files_set - set(file_keywords_map.keys())
+    chatgpt_only_any = chatgpt_files_set - set(file_keywords_map.keys())
+    chatgpt_only = chatgpt_substantive - set(file_keywords_map.keys())
 
     out(f"\n--- ChatGPT + Specific Model Overlap ---")
     out(f"ChatGPT papers that ALSO have specific model names: {len(chatgpt_also_specific):,}")
-    out(f"ChatGPT papers with NO specific model named (ChatGPT-only): {len(chatgpt_only):,}")
+    out(f"ChatGPT papers with NO specific model named: {len(chatgpt_only_any):,}")
+    out(f"  of these, in methods, experiments or results (ChatGPT-only): {len(chatgpt_only):,}")
 
     out(f"\n--- ChatGPT Mentions by Year ---")
     for year in sorted(chatgpt_by_year.keys()):
@@ -750,41 +591,10 @@ def main():
         out(f"  {year}: {chatgpt_yr:,} / {total_yr:,} papers ({pct:.1f}%)")
 
     # ═══════════════════════════════════════════════════════════════════
-    # SECTION 7: Combined / Summary Numbers
+    # SECTION 5: Exact Names vs Base Model Names
     # ═══════════════════════════════════════════════════════════════════
     out("\n" + "=" * 80)
-    out("SECTION 7: COMBINED / SUMMARY NUMBERS")
-    out("=" * 80)
-
-    # Papers that are non-reproducible: deprecated models + ChatGPT-only
-    non_reproducible = papers_with_deprecated | chatgpt_only
-    out(f"\nTotal papers with deprecated model references: {len(papers_with_deprecated):,}")
-    out(f"Total ChatGPT-only papers (no specific model): {len(chatgpt_only):,}")
-    out(f"Combined non-reproducible papers: {len(non_reproducible):,}")
-    out(f"  (Out of {total_files:,} total papers = {len(non_reproducible)/total_files*100:.1f}%)")
-
-    # Year-over-year trend
-    out(f"\n--- Non-Reproducibility Trend by Year ---")
-    for year in sorted(set(list(year_files.keys()) + list(chatgpt_by_year.keys()))):
-        if not isinstance(year, int):
-            continue
-        total_yr = year_files.get(year, 0)
-        dep_yr = len(papers_deprecated_by_year.get(year, set()))
-        # ChatGPT-only by year
-        chatgpt_only_yr = 0
-        for fp in chatgpt_only:
-            v, y = extract_venue_year(fp)
-            if y == year:
-                chatgpt_only_yr += 1
-        combined_yr = dep_yr + chatgpt_only_yr
-        pct = (combined_yr / total_yr * 100) if total_yr else 0
-        out(f"  {year}: {combined_yr:,} / {total_yr:,} ({pct:.1f}%) [deprecated: {dep_yr:,}, ChatGPT-only: {chatgpt_only_yr:,}]")
-
-    # ═══════════════════════════════════════════════════════════════════
-    # SECTION 8: Exact Names vs Base Model Names
-    # ═══════════════════════════════════════════════════════════════════
-    out("\n" + "=" * 80)
-    out("SECTION 8: EXACT NAMES vs BASE MODEL NAMES")
+    out("SECTION 5: EXACT NAMES vs BASE MODEL NAMES")
     out("=" * 80)
 
     exact_norm = {normalize_keyword(m) for m in EXACT_MODELS}
@@ -856,9 +666,103 @@ def main():
             base_pct = (base_yr / total_yr * 100)
             out(f"  {year}: Exact: {exact_yr:,} ({exact_pct:.1f}%), Base-only: {base_yr:,} ({base_pct:.1f}%)")
 
+    # Base-name-only papers: no exact name anywhere, a base name in methods, experiments or results
+    section_base_names = {}
+    with open(SECTION_NAMES, 'r', encoding='utf-8') as f:
+        for row in csv.DictReader(f):
+            names = ', '.join(row[f'{s}_names'] for s in ('methods', 'experiments', 'results'))
+            section_base_names[paper_by_row[int(row['Paper_Row'])]] = {n for n in names.split(', ') if n in BASE_MODELS}
+    exact_by_norm = {normalize_keyword(m): m for m in EXACT_MODELS}
+
+    def base_only(sections=section_base_names, exact=frozenset(EXACT_MODELS)):
+        """(papers with only a base name, those without a dated version of it in a repository)"""
+        before = {fp for fp in papers_with_kw - papers_with_exact if sections.get(fp)}
+        after = set()
+        for fp in before:
+            repo = {exact_by_norm.get(normalize_keyword(k)) for k in gh_paper_keywords.get(fp, ())} & exact
+            if not sections[fp] & {base_name_of(n) for n in repo}:
+                after.add(fp)
+        return before, after
+
+    base_before, base_after = base_only()
+    papers_base_only = base_after - papers_with_deprecated
+    out(f"\n--- Base Name Only in Methods, Experiments or Results ---")
+    out(f"Papers: {len(base_before):,}")
+    out(f"  recovered by a dated version in a repository: {len(base_before) - len(base_after):,}")
+    out(f"  left: {len(base_after):,}")
+    out(f"  already counted as deprecated: {len(base_after & papers_with_deprecated):,}")
+    out(f"Base-name-only papers: {len(papers_base_only):,}")
+
+    # ═══════════════════════════════════════════════════════════════════
+    # SECTION 6: Non-Reproducible Papers (Table 1)
+    # ═══════════════════════════════════════════════════════════════════
+    out("\n" + "=" * 80)
+    out("SECTION 6: NON-REPRODUCIBLE PAPERS (TABLE 1)")
+    out("=" * 80)
+
+    non_reproducible = papers_with_deprecated | chatgpt_only | papers_base_only
+    by_year = lambda papers, year: sum(file_venue_year[fp][1] == year for fp in papers)
+    out(f"\n{'Year':<6}{'Total':>8}{'Refs':>16}{'Deprecated':>12}{'ChatGPT-only':>14}{'Base-only':>11}{'Non-Repro.':>16}")
+    for year in [*sorted(year_files), 'Total']:
+        n = total_files if year == 'Total' else year_files[year]
+        refs, dep, chat, base, total = (len(p) if year == 'Total' else by_year(p, year) for p in
+                                        (papers_with_kw, papers_with_deprecated, chatgpt_only, papers_base_only, non_reproducible))
+        out(f"{year:<6}{n:>8,}{f'{refs:,} ({refs/n*100:.1f}%)':>16}{dep:>12,}{chat:>14,}{base:>11,}{f'{total:,} ({total/n*100:.1f}%)':>16}")
+
+    out(f"\n--- By Conference ---")
+    for venue in sorted(venue_files):
+        dep, total = (sum(file_venue_year[fp][0] == venue for fp in p) for p in (papers_with_deprecated, non_reproducible))
+        out(f"  {venue}: {dep:,} deprecated, {total:,} non-reproducible ({total/venue_files[venue]*100:.1f}%)")
+
+    out(f"\n--- Other Choices for the Total ---")
+    alive = {m for m in EXACT_MODELS if normalize_keyword(m) not in deprecated_normalized}
+    other = papers_with_deprecated | chatgpt_only | base_only(exact=alive)[1]
+    out(f"  A deprecated version in a repository does not count as recovery: {len(other):,}")
+    with open(SECTION_NAMES, 'r', encoding='utf-8') as f:
+        narrow = {paper_by_row[int(r['Paper_Row'])]: {n for n in f"{r['methods_names']}, {r['experiments_names']}".split(', ') if n in BASE_MODELS}
+                  for r in csv.DictReader(f)}
+    other = papers_with_deprecated | chatgpt_only | base_only(sections=narrow)[1]
+    out(f"  Base names in methods and experiments only, without results: {len(other):,}")
+    out(f"\nPapers with an announced future shutdown that are already non-reproducible: {len(papers_with_future_deprecated & non_reproducible):,}")
+
+    # ═══════════════════════════════════════════════════════════════════
+    # SECTION 7: Census of Deprecated Models
+    # ═══════════════════════════════════════════════════════════════════
+    out("\n" + "=" * 80)
+    out("SECTION 7: CENSUS OF DEPRECATED MODELS")
+    out("=" * 80)
+
+    with open(CENSUS_LABELS, 'r', encoding='utf-8') as f:
+        pairs = list(csv.DictReader(f))
+    classes = ['Methods', 'Methods and Evaluation', 'Evaluation', 'N/A']
+
+    def census_line(name, labels):
+        c = Counter(labels)
+        n, sub = sum(c.values()), c['Methods'] + c['Methods and Evaluation']
+        out(f"  {name}: {n:,} | " + ", ".join(f"{k} {c[k]:,} ({c[k]/n*100:.1f}%)" for k in classes) + f" | substantive {sub:,} ({sub/n*100:.1f}%)")
+
+    # A paper with a methods label and an evaluation label in its pairs counts as both
+    paper_labels = defaultdict(set)
+    for r in pairs:
+        paper_labels[r['Paper']].update(r['Label'].split(' and '))
+    paper_class = ['Methods and Evaluation' if {'Methods', 'Evaluation'} <= p else 'Methods' if 'Methods' in p else 'Evaluation' if 'Evaluation' in p else 'N/A'
+                   for p in paper_labels.values()]
+    out("")
+    census_line("Papers", paper_class)
+    census_line("Pairs", [r['Label'] for r in pairs])
+    top_names = [k for k, _ in Counter(r['Deprecated_Keyword'] for r in pairs).most_common(15)]
+    for title, key, values in (("Year", lambda r: r['Year'], ['2022', '2023', '2024', '2025']),
+                               ("Venue", lambda r: r['Venue'], ['aaai', 'iclr', 'icml', 'neurips']),
+                               ("Provider", lambda r: get_provider(r['Deprecated_Keyword']), ['OpenAI', 'Anthropic', 'Google']),
+                               ("Keyword", lambda r: r['Deprecated_Keyword'], top_names)):
+        out(f"\n--- Pairs by {title} ---")
+        for v in values:
+            census_line(v, [r['Label'] for r in pairs if key(r) == v])
+
     # ═══════════════════════════════════════════════════════════════════
     # Write output
     # ═══════════════════════════════════════════════════════════════════
+    os.makedirs(os.path.dirname(OUTPUT_FILE), exist_ok=True)
     with open(OUTPUT_FILE, 'w', encoding='utf-8') as f:
         f.write('\n'.join(output_lines))
     print(f"\n\nResults saved to: {OUTPUT_FILE}")

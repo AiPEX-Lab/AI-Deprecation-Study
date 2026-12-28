@@ -12,12 +12,10 @@ Reads the labeled stratified-sample CSV and produces:
 
 Usage
 -----
-    python analyze_stratified_sample.py [labeled.csv] [output_dir]
+    python analyze_stratified_sample.py [labels.csv] [output folder]
 
-Default labeled CSV path is `stratified_sample_v1_labeled.csv` next to
-the locked sample. If that file does not exist yet, the script falls
-back to the locked sample (which has empty Labels) and prints what the
-analysis would look like once labeling is complete.
+By default, the labels in audit/audit_labels_final.csv are joined by Sample_ID to the strata
+and weights in audit/audit_locked_sample.csv.
 """
 import csv
 import os
@@ -26,12 +24,14 @@ import math
 import random
 import statistics
 from collections import defaultdict, Counter
+from pathlib import Path
 
 csv.field_size_limit(sys.maxsize)
 
-DEFAULT_LABELED = "<results>/stratified_sample_v1_labeled.csv"
-LOCKED_SAMPLE   = "<results>/stratified_sample_v1.csv"
-DEFAULT_OUT_DIR = "<analysis>/results"
+ROOT            = Path(__file__).resolve().parents[1]
+DEFAULT_LABELED = ROOT / "audit" / "audit_labels_final.csv"
+LOCKED_SAMPLE   = ROOT / "audit" / "audit_locked_sample.csv"
+DEFAULT_OUT_DIR = ROOT / "results"
 SEED = 42
 N_BOOTSTRAP = 10000
 CLASSES = ['Methods', 'Evaluation', 'Methods and Evaluation', 'N/A']
@@ -39,10 +39,13 @@ SUBSTANTIVE = {'Methods', 'Methods and Evaluation'}
 
 
 def load_labeled(path):
+    with open(LOCKED_SAMPLE, 'r', encoding='utf-8') as f:
+        sample = {r['Sample_ID']: r for r in csv.DictReader(f)}
     rows = []
     with open(path, 'r', encoding='utf-8') as f:
         reader = csv.DictReader(f)
         for r in reader:
+            r = {**sample[r['Sample_ID']], **r}
             r['Stratum_Population_Size'] = int(r['Stratum_Population_Size'])
             r['Stratum_Sample_Size'] = int(r['Stratum_Sample_Size'])
             r['Inclusion_Probability'] = float(r['Inclusion_Probability'])
@@ -123,12 +126,6 @@ def main():
     labeled_csv = sys.argv[1] if len(sys.argv) > 1 else DEFAULT_LABELED
     out_dir = sys.argv[2] if len(sys.argv) > 2 else DEFAULT_OUT_DIR
 
-    if not os.path.exists(labeled_csv):
-        print(f"Labeled file not found: {labeled_csv}")
-        print(f"Falling back to locked sample (will report 0% for all classes "
-              f"because Labels are blank pre-labeling).")
-        labeled_csv = LOCKED_SAMPLE
-
     rows = load_labeled(labeled_csv)
     print(f"Loaded {len(rows)} rows from {labeled_csv}")
     labeled_rows = [r for r in rows if r.get('Label', '').strip()]
@@ -141,7 +138,7 @@ def main():
 
     out_lines = []
     out_lines.append(f"STRATIFIED AUDIT RESULTS")
-    out_lines.append(f"Source: {labeled_csv}")
+    out_lines.append(f"Source: {Path(labeled_csv).name}")
     out_lines.append(f"Total rows: {len(rows)} (labeled: {len(labeled_rows)})")
     out_lines.append(f"Bootstrap resamples: {N_BOOTSTRAP}, seed: {SEED}")
     out_lines.append("")
@@ -186,6 +183,7 @@ def main():
 
     out_text = '\n'.join(out_lines)
     out_path = os.path.join(out_dir, "stratified_audit_results.txt")
+    os.makedirs(out_dir, exist_ok=True)
     with open(out_path, 'w', encoding='utf-8') as f:
         f.write(out_text)
     print(out_text)

@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 """
-For the 947 (paper, already-deprecated-keyword) pairs that are not yet
-labeled by the stratified audit, extract:
+For every pair of a paper and an already-deprecated model name, extract:
   - Combined_Windows  -- 50-words-before/50-words-after each occurrence
                          of the deprecated keyword in the paper, excluding
                          the references section.
@@ -9,20 +8,27 @@ labeled by the stratified audit, extract:
                          appeared, truncated to 1,500 words centered on
                          the first keyword occurrence per section.
 
-Output: PDFAnalysis/results/deprecation_pairs_to_label.csv
+The final labels are in census/deprecation_labels_final.csv.
+
+Usage: python extract_deprecation_evidence.py [markdown folder]
+Output: results/deprecation_pairs_to_label.csv
 """
 import csv
 import os
 import re
 import string
 import sys
-from collections import defaultdict
+from multiprocessing import Pool
+from pathlib import Path
+
+from md_processor import search_keywords_in_markdown
 
 csv.field_size_limit(sys.maxsize)
 
-UNIVERSE_CSV = "<results>/already_deprecated_pairs.csv"
-AUDIT_CSV    = "<results>/stratified_sample_v1_final.csv"
-OUT_CSV      = "<results>/deprecation_pairs_to_label.csv"
+ROOT      = Path(__file__).resolve().parents[1]
+MD_DIR    = ROOT / "markdown"
+NAME_LIST = ROOT / "keywords" / "model_names_294.csv"
+OUT_CSV   = ROOT / "results" / "deprecation_pairs_to_label.csv"
 
 WINDOW_WORDS         = 50
 MAX_WINDOWS_PER_PAIR = 8
@@ -182,111 +188,47 @@ def process_paper(md_path, keyword):
     return (title, combined, sections_hit_str, rich, n_windows)
 
 
+def deprecated_pairs(md_path):
+    """One row for each already-deprecated name in the paper."""
+    found = search_keywords_in_markdown(md_path, DEPRECATED)['matches']
+    folder = Path(md_path).parent.name
+    m = re.match(r'(aaai|iclr|icml|neurips)_(\d{4})', folder + '_', re.IGNORECASE) or \
+        re.match(r'(aaai|iclr|icml|neurips)_?(\d{4})', Path(md_path).stem, re.IGNORECASE)
+    rows = []
+    for name in (match['keyword'] for match in found):
+        title, combined, sections_hit, rich, n_win = process_paper(md_path, name)
+        rows.append({
+            'File': f"{folder}/{Path(md_path).stem}", 'Paper_Title': title,
+            'Year': m.group(2) if m else '', 'Venue': m.group(1).lower() if m else '',
+            'Deprecated_Keyword': name, 'Sections_Hit': sections_hit, 'Window_Count': n_win,
+            'Combined_Windows': combined, 'Rich_Evidence': rich, 'Label': '', 'Reasoning': '',
+        })
+    return rows
+
+
+with open(NAME_LIST, encoding='utf-8') as f:
+    DEPRECATED = [r['normalized_name'] for r in csv.DictReader(f) if r['shut_down_by_2026_02_13'] == 'yes']
+
+
 def main():
-    # Universe: all 1,008 already-dep pairs
-    universe = []
-    with open(UNIVERSE_CSV) as f:
-        for r in csv.DictReader(f):
-            universe.append(r)
-    print(f"Universe (already-deprecated pairs): {len(universe)}")
-
-    # Subtract pairs already labeled by audit
-    audit_labeled = {}
-    with open(AUDIT_CSV) as f:
-        for r in csv.DictReader(f):
-            key = (r['File_Path'], norm(r['Sampled_Keyword']))
-            audit_labeled[key] = {
-                'Audit_Label':     r['Final_Label'],
-                'Audit_Reasoning': r.get('Rich_Reasoning') or r.get('LLM_Reasoning', ''),
-            }
-
-    new_pairs = []
-    reuse = []
-    for r in universe:
-        key = (r['File'], norm(r['Deprecated_Keyword']))
-        if key in audit_labeled:
-            r['Audit_Reusable'] = 'YES'
-            r['Audit_Label']     = audit_labeled[key]['Audit_Label']
-            r['Audit_Reasoning'] = audit_labeled[key]['Audit_Reasoning']
-            reuse.append(r)
-        else:
-            r['Audit_Reusable'] = ''
-            r['Audit_Label']     = ''
-            r['Audit_Reasoning'] = ''
-            new_pairs.append(r)
-
-    print(f"  reusable from audit: {len(reuse)}")
-    print(f"  new pairs to label:  {len(new_pairs)}")
-
-    # Process each new pair: extract windows + rich evidence
-    all_rows = []
-    for i, r in enumerate(new_pairs, 1):
-        if i % 100 == 0:
-            print(f"  extracted {i}/{len(new_pairs)}")
-        title, combined, sections_hit, rich, n_win = process_paper(
-            r['File'], r['Deprecated_Keyword']
-        )
-        r['Paper_Title']       = title
-        r['Combined_Windows']  = combined
-        r['Sections_Hit']      = sections_hit
-        r['Rich_Evidence']     = rich
-        r['Window_Count']      = n_win
-        r['Label']             = ''
-        r['Reasoning']         = ''
-        r['Reviewer']          = ''
-        all_rows.append(r)
-
-    # Also include reusable audit rows (so the output is the full 1,008-pair file)
-    # but mark them as reused so we don't relabel.
-    for r in reuse:
-        # We still extract windows for these rows so reviewers can verify
-        title, combined, sections_hit, rich, n_win = process_paper(
-            r['File'], r['Deprecated_Keyword']
-        )
-        r['Paper_Title']       = title
-        r['Combined_Windows']  = combined
-        r['Sections_Hit']      = sections_hit
-        r['Rich_Evidence']     = rich
-        r['Window_Count']      = n_win
-        r['Label']             = r.get('Audit_Label', '')
-        r['Reasoning']         = r.get('Audit_Reasoning', '')
-        r['Reviewer']          = 'audit_v1'
-        all_rows.append(r)
+    md_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else MD_DIR
+    files = sorted(str(p) for p in md_dir.rglob('*.md'))
+    with Pool() as pool:
+        all_rows = [r for rows in pool.imap(deprecated_pairs, files, chunksize=20) for r in rows]
+    if not all_rows:
+        sys.exit(f"No Markdown files with deprecated names found in {md_dir}")
 
     # Stable sort
     all_rows.sort(key=lambda x: (x['Year'], x['Venue'], x['Deprecated_Keyword'],
                                   x['File']))
-    for i, r in enumerate(all_rows, start=1):
-        r['Pair_ID'] = f"D{i:04d}"
-
-    out_fields = [
-        'Pair_ID', 'Paper_Title', 'Year', 'Venue', 'Deprecated_Keyword',
-        'Sections_Hit', 'Window_Count',
-        'Combined_Windows', 'Rich_Evidence',
-        'Audit_Reusable', 'Audit_Label', 'Audit_Reasoning',
-        'Label', 'Reasoning', 'Reviewer',
-        'File',
-    ]
-
+    OUT_CSV.parent.mkdir(exist_ok=True)
     with open(OUT_CSV, 'w', newline='', encoding='utf-8') as f:
-        writer = csv.DictWriter(f, fieldnames=out_fields)
+        writer = csv.DictWriter(f, fieldnames=list(all_rows[0]))
         writer.writeheader()
         writer.writerows(all_rows)
 
-    print(f"\nWrote {OUT_CSV}")
-    print(f"  Total pairs: {len(all_rows)}")
-    print(f"  New (need labeling): {len(new_pairs)}")
-    print(f"  Pre-labeled from audit: {len(reuse)}")
-
-    # Stats on new pairs
-    no_window = sum(1 for r in new_pairs if int(r.get('Window_Count', 0)) == 0)
-    print(f"  New pairs with no extractable window: {no_window}")
-    if word_counts := [int(r['Window_Count']) for r in new_pairs if int(r.get('Window_Count', 0)) > 0]:
-        word_counts.sort()
-        print(f"  Windows-per-pair distribution:")
-        print(f"    median: {word_counts[len(word_counts)//2]}, "
-              f"mean: {sum(word_counts)/len(word_counts):.1f}, "
-              f"max: {word_counts[-1]}")
+    print(f"Wrote {OUT_CSV}")
+    print(f"  Total pairs: {len(all_rows)} in {len({r['File'] for r in all_rows})} papers")
 
 
 if __name__ == '__main__':

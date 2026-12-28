@@ -2,11 +2,14 @@
 """
 Search for 'ChatGPT' mentions in markdown files, broken down by paper section.
 Case-insensitive search.
+
+Usage: python search_chatgpt_by_section.py [markdown folder] [output folder]
 """
 import os
 import re
 import csv
 import json
+import sys
 from pathlib import Path
 from datetime import datetime
 from typing import List, Dict, Tuple
@@ -257,8 +260,9 @@ def save_summary_report(results: List[Dict], output_file: str, md_directory: str
 
 def main():
     # Configuration
-    MD_DIR = "<root>/docling_extraction/output"
-    OUTPUT_DIR = "<analysis>/results"
+    ROOT = Path(__file__).resolve().parents[1]
+    MD_DIR = sys.argv[1] if len(sys.argv) > 1 else str(ROOT / "markdown")
+    OUTPUT_DIR = sys.argv[2] if len(sys.argv) > 2 else str(ROOT / "results")
 
     num_workers = cpu_count()
 

@@ -2,11 +2,14 @@
 """
 Search for general LLM/VLM terms in abstract and title sections only of markdown files.
 This helps identify papers that are generally about LLMs/VLMs.
+
+Usage: python search_abstract_title.py [markdown folder] [output folder]
 """
 import os
 import re
 import csv
 import json
+import sys
 import string
 from pathlib import Path
 from datetime import datetime
@@ -338,9 +341,10 @@ def save_summary_report(results: List[Dict], keywords: List[str], output_file: s
 
 def main():
     # Configuration
-    MD_DIR = "<root>/docling_extraction/output"
-    KEYWORDS_FILE = "<analysis>/config/general_llm_terms.txt"
-    OUTPUT_DIR = "<analysis>/results"
+    ROOT = Path(__file__).resolve().parents[1]
+    MD_DIR = sys.argv[1] if len(sys.argv) > 1 else str(ROOT / "markdown")
+    KEYWORDS_FILE = str(ROOT / "keywords" / "general_llm_terms.txt")
+    OUTPUT_DIR = sys.argv[2] if len(sys.argv) > 2 else str(ROOT / "results")
 
     num_workers = cpu_count()
 
